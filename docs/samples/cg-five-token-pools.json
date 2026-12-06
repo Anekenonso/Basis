@@ -1,0 +1,67 @@
+[
+  {
+    "symbol": "NVDAx",
+    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+    "poolCountPage1": 20,
+    "totalReserveUsd": 4507861,
+    "top1ReserveUsd": 2362284,
+    "top1SharePct": 52.4,
+    "top3Dexes": [
+      "raydium-clmm",
+      "raydium-clmm",
+      "raydium"
+    ]
+  },
+  {
+    "symbol": "NVDAon",
+    "mint": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo",
+    "poolCountPage1": 5,
+    "totalReserveUsd": 11023,
+    "top1ReserveUsd": 6923,
+    "top1SharePct": 62.8,
+    "top3Dexes": [
+      "meteora",
+      "meteora",
+      "manifest"
+    ]
+  },
+  {
+    "symbol": "TSLAx",
+    "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+    "poolCountPage1": 20,
+    "totalReserveUsd": 2807097,
+    "top1ReserveUsd": 2039424,
+    "top1SharePct": 72.7,
+    "top3Dexes": [
+      "raydium-clmm",
+      "raydium-clmm",
+      "orca"
+    ]
+  },
+  {
+    "symbol": "TSLAon",
+    "mint": "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo",
+    "poolCountPage1": 4,
+    "totalReserveUsd": 2917,
+    "top1ReserveUsd": 2152,
+    "top1SharePct": 73.8,
+    "top3Dexes": [
+      "meteora",
+      "meteora",
+      "manifest"
+    ]
+  },
+  {
+    "symbol": "SPYx",
+    "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+    "poolCountPage1": 20,
+    "totalReserveUsd": 4156310,
+    "top1ReserveUsd": 1949666,
+    "top1SharePct": 46.9,
+    "top3Dexes": [
+      "raydium-clmm",
+      "raydium-clmm",
+      "raydium-clmm"
+    ]
+  }
+]

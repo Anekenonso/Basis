@@ -1,0 +1,941 @@
+{
+  "generatedAt": "2026-12-06T19:48:39.417Z",
+  "tokens": {
+    "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+      "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "tokenSymbol": "nvdax",
+      "rwaSymbol": "nvda",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.001701196801074",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo": {
+      "mint": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo",
+      "tokenSymbol": "nvdaon",
+      "rwaSymbol": "nvda",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0028331738274692",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": {
+      "mint": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv",
+      "tokenSymbol": "nvda",
+      "rwaSymbol": "nvda",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.001117004322444",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "6yqHep7MGiy3tTkQv54BkjiATGdVszWZCp36j1VPCsF3": {
+      "mint": "6yqHep7MGiy3tTkQv54BkjiATGdVszWZCp36j1VPCsF3",
+      "tokenSymbol": "nvda",
+      "rwaSymbol": "nvda",
+      "issuerId": "securitize-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://securitize.io"
+    },
+    "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1": {
+      "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+      "tokenSymbol": "crclx",
+      "rwaSymbol": "crcl",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "6xHEyem9hmkGtVq6XGCiQUGpPsHBaoYuYdFNZa5ondo": {
+      "mint": "6xHEyem9hmkGtVq6XGCiQUGpPsHBaoYuYdFNZa5ondo",
+      "tokenSymbol": "crclon",
+      "rwaSymbol": "crcl",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "8NxJNxfZKW2ST1ZmNbthRoHbXB9yB4Gi7V7vVV3KH38h": {
+      "mint": "8NxJNxfZKW2ST1ZmNbthRoHbXB9yB4Gi7V7vVV3KH38h",
+      "tokenSymbol": "crcl",
+      "rwaSymbol": "crcl",
+      "issuerId": "securitize-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://securitize.io"
+    },
+    "CRCL4kkDNmBCRjfrKJGqSnx7UsboEnjFpTTEvs5KmNmi": {
+      "mint": "CRCL4kkDNmBCRjfrKJGqSnx7UsboEnjFpTTEvs5KmNmi",
+      "tokenSymbol": "crcl",
+      "rwaSymbol": "crcl",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8": {
+      "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "tokenSymbol": "spcxx",
+      "rwaSymbol": "spcx",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Pre-IPO/private asset; no public US reference",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "wzAyQTorWyoVXuJKj2x8EqKEGJpS13z6EWE9z5Aondo": {
+      "mint": "wzAyQTorWyoVXuJKj2x8EqKEGJpS13z6EWE9z5Aondo",
+      "tokenSymbol": "spcxon",
+      "rwaSymbol": "spcx",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Pre-IPO/private asset; no public US reference",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
+      "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+      "tokenSymbol": "spcx",
+      "rwaSymbol": "spcx",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Pre-IPO/private asset; no public US reference",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "CkZoZ5vu2uuayHzJgavBjARyEeGrTMWMmbbt867jAFrj": {
+      "mint": "CkZoZ5vu2uuayHzJgavBjARyEeGrTMWMmbbt867jAFrj",
+      "tokenSymbol": "spcx",
+      "rwaSymbol": "spcx",
+      "issuerId": "securitize-ecosystem",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Pre-IPO/private asset; no public US reference",
+      "sourceUrl": "https://securitize.io"
+    },
+    "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W": {
+      "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+      "tokenSymbol": "spyx",
+      "rwaSymbol": "spy",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0057321559499792",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "k18WJUULWheRkSpSquYGdNNmtuE2Vbw1hpuUi92ondo": {
+      "mint": "k18WJUULWheRkSpSquYGdNNmtuE2Vbw1hpuUi92ondo",
+      "tokenSymbol": "spyon",
+      "rwaSymbol": "spy",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0094730727840426",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "SPYBo66VJPFjh1pXMb9Le53kDYWTK1zzYVDeVRWtsbi": {
+      "mint": "SPYBo66VJPFjh1pXMb9Le53kDYWTK1zzYVDeVRWtsbi",
+      "tokenSymbol": "spy",
+      "rwaSymbol": "spy",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": {
+      "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+      "tokenSymbol": "googlx",
+      "rwaSymbol": "googl",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0023772500603487",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo": {
+      "mint": "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo",
+      "tokenSymbol": "googlon",
+      "rwaSymbol": "googl",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0024603266374352",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "GooGLMvZtJZXHdNZy95RUrAMCCKxV6ghK3qE5ddBgVm5": {
+      "mint": "GooGLMvZtJZXHdNZy95RUrAMCCKxV6ghK3qE5ddBgVm5",
+      "tokenSymbol": "googl",
+      "rwaSymbol": "googl",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0005396121901573",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "2qXFRgxeYUkc19JBAzRvZZReAhVTWFd31m9qM2C3a2GK": {
+      "mint": "2qXFRgxeYUkc19JBAzRvZZReAhVTWFd31m9qM2C3a2GK",
+      "tokenSymbol": "googl",
+      "rwaSymbol": "googl",
+      "issuerId": "securitize-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://securitize.io"
+    },
+    "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ": {
+      "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+      "tokenSymbol": "qqqx",
+      "rwaSymbol": "qqq",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0027250296551051",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "HrYNm6jTQ71LoFphjVKBTdAE4uja7WsmLG8VxB8ondo": {
+      "mint": "HrYNm6jTQ71LoFphjVKBTdAE4uja7WsmLG8VxB8ondo",
+      "tokenSymbol": "qqqon",
+      "rwaSymbol": "qqq",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0040824301802083",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "QQQvDYxG7g11Rr4rnaJqDddmP9ocH74YhE3mDaG37R9": {
+      "mint": "QQQvDYxG7g11Rr4rnaJqDddmP9ocH74YhE3mDaG37R9",
+      "tokenSymbol": "qqq",
+      "rwaSymbol": "qqq",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH": {
+      "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
+      "tokenSymbol": "strcx",
+      "rwaSymbol": "strc",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.1107874769543729",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "y6kSRF4i9tfMMjZziPHtQE1PeUS6bWEHTzZMFgXondo": {
+      "mint": "y6kSRF4i9tfMMjZziPHtQE1PeUS6bWEHTzZMFgXondo",
+      "tokenSymbol": "strcon",
+      "rwaSymbol": "strc",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.077048554477006",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "STRCfnmWSabEJzhJdT1zNYv1Aub82Zf1JqeyzCHCsPT": {
+      "mint": "STRCfnmWSabEJzhJdT1zNYv1Aub82Zf1JqeyzCHCsPT",
+      "tokenSymbol": "strc",
+      "rwaSymbol": "strc",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ": {
+      "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+      "tokenSymbol": "mstrx",
+      "rwaSymbol": "mstr",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "FSz4ouiqXpHuGPcpacZfTzbMjScoj5FfzHkiyu2ondo": {
+      "mint": "FSz4ouiqXpHuGPcpacZfTzbMjScoj5FfzHkiyu2ondo",
+      "tokenSymbol": "mstron",
+      "rwaSymbol": "mstr",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz": {
+      "mint": "MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz",
+      "tokenSymbol": "mstr",
+      "rwaSymbol": "mstr",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
+      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "tokenSymbol": "tslax",
+      "rwaSymbol": "tsla",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo": {
+      "mint": "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo",
+      "tokenSymbol": "tslaon",
+      "rwaSymbol": "tsla",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S": {
+      "mint": "TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S",
+      "tokenSymbol": "tsla",
+      "rwaSymbol": "tsla",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "HMgreFGFGZswE8L2zF2hNeWaSunwFAV93gWiTB9tjFUv": {
+      "mint": "HMgreFGFGZswE8L2zF2hNeWaSunwFAV93gWiTB9tjFUv",
+      "tokenSymbol": "tsla",
+      "rwaSymbol": "tsla",
+      "issuerId": "securitize-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://securitize.io"
+    },
+    "Fz9edBpaURPPzpKVRR1A8PENYDEgHqwx5D5th28ondo": {
+      "mint": "Fz9edBpaURPPzpKVRR1A8PENYDEgHqwx5D5th28ondo",
+      "tokenSymbol": "muon",
+      "rwaSymbol": "mu",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0012311616805454",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1": {
+      "mint": "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1",
+      "tokenSymbol": "mu",
+      "rwaSymbol": "mu",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0001831862983042",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "XsQLZycSZ7QnBBdBXQaTbQdiUcbRqjNJgyBGAMzhHav": {
+      "mint": "XsQLZycSZ7QnBBdBXQaTbQdiUcbRqjNJgyBGAMzhHav",
+      "tokenSymbol": "mux",
+      "rwaSymbol": "mu",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0004015986353854",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "isRSJECP9yFPv9YejzGUdjzAGHbF2x5DpVeDqAiondo": {
+      "mint": "isRSJECP9yFPv9YejzGUdjzAGHbF2x5DpVeDqAiondo",
+      "tokenSymbol": "soxlon",
+      "rwaSymbol": "soxl",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0004694120619337",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "SoXLRsBe4uEwGPqqXsyaWJe8ecTpf5YMYtFgxwRU88n": {
+      "mint": "SoXLRsBe4uEwGPqqXsyaWJe8ecTpf5YMYtFgxwRU88n",
+      "tokenSymbol": "soxl",
+      "rwaSymbol": "soxl",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "XsdZDkoMdUb6iKDAKKappuM7C1Q2HmTqC8jNujbfmCu": {
+      "mint": "XsdZDkoMdUb6iKDAKKappuM7C1Q2HmTqC8jNujbfmCu",
+      "tokenSymbol": "soxlx",
+      "rwaSymbol": "soxl",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL": {
+      "mint": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL",
+      "tokenSymbol": "antx",
+      "rwaSymbol": "ant",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Pre-IPO/private asset; no public US reference",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo": {
+      "mint": "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo",
+      "tokenSymbol": "anton",
+      "rwaSymbol": "ant",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Pre-IPO/private asset; no public US reference",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM": {
+      "mint": "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM",
+      "tokenSymbol": "intcx",
+      "rwaSymbol": "intc",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "cJpUMp5R7rZ6fGeLHbHhrRuJzK9mkyKDjZqNpT3ondo": {
+      "mint": "cJpUMp5R7rZ6fGeLHbHhrRuJzK9mkyKDjZqNpT3ondo",
+      "tokenSymbol": "intcon",
+      "rwaSymbol": "intc",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "iNTCy1qTsUEZQe3DSocLz1ZXXai34Gdw8THQh5rxFaF": {
+      "mint": "iNTCy1qTsUEZQe3DSocLz1ZXXai34Gdw8THQh5rxFaF",
+      "tokenSymbol": "intc",
+      "rwaSymbol": "intc",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "CqW2pd6dCPG9xKZfAsTovzDsMmAGKJSDBNcwM96ondo": {
+      "mint": "CqW2pd6dCPG9xKZfAsTovzDsMmAGKJSDBNcwM96ondo",
+      "tokenSymbol": "ivvon",
+      "rwaSymbol": "ivv",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0103779569581912",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "DiRshqNDE68bWbGdLHm1GwQ76MvWQG3af6w1NdQondo": {
+      "mint": "DiRshqNDE68bWbGdLHm1GwQ76MvWQG3af6w1NdQondo",
+      "tokenSymbol": "nbison",
+      "rwaSymbol": "nbis",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "NBiSF3UaVUFtRzHwAfxyHsBCAZWGEKnMpewAE4oh7BG": {
+      "mint": "NBiSF3UaVUFtRzHwAfxyHsBCAZWGEKnMpewAE4oh7BG",
+      "tokenSymbol": "nbis",
+      "rwaSymbol": "nbis",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "Xsii5eERa2sKFyTHQqdYxpxL5xoUSLVurzHeqBEMBho": {
+      "mint": "Xsii5eERa2sKFyTHQqdYxpxL5xoUSLVurzHeqBEMBho",
+      "tokenSymbol": "nbisx",
+      "rwaSymbol": "nbis",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp": {
+      "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
+      "tokenSymbol": "aaplx",
+      "rwaSymbol": "aapl",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0032690125398187",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "123mYEnRLM2LLYsJW3K6oyYh8uP1fngj732iG638ondo": {
+      "mint": "123mYEnRLM2LLYsJW3K6oyYh8uP1fngj732iG638ondo",
+      "tokenSymbol": "aaplon",
+      "rwaSymbol": "aapl",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0039083015136119",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "AAPLEDt8RpzPgXyhvFzkMBofvFSQw9gpeMCoUdPdLnB8": {
+      "mint": "AAPLEDt8RpzPgXyhvFzkMBofvFSQw9gpeMCoUdPdLnB8",
+      "tokenSymbol": "aapl",
+      "rwaSymbol": "aapl",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0005319627819464",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "3J7XcwApkHKUKnNL6bbrA5pmFhCKZ3RB9VG63aAukBzD": {
+      "mint": "3J7XcwApkHKUKnNL6bbrA5pmFhCKZ3RB9VG63aAukBzD",
+      "tokenSymbol": "aapl",
+      "rwaSymbol": "aapl",
+      "issuerId": "securitize-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://securitize.io"
+    },
+    "8jo8yuaQj2t48rKKUy5V7txxVihDo1Ayb2HvuBwSisS3": {
+      "mint": "8jo8yuaQj2t48rKKUy5V7txxVihDo1Ayb2HvuBwSisS3",
+      "tokenSymbol": "preopai",
+      "rwaSymbol": "openai",
+      "issuerId": "republic-tokenized-pre-ipo-assets",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Pre-IPO/private asset; no public US reference",
+      "sourceUrl": "https://republic.com"
+    },
+    "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": {
+      "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
+      "tokenSymbol": "openai",
+      "rwaSymbol": "openai",
+      "issuerId": "prestocks-ecosystem",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Pre-IPO/private asset; no public US reference",
+      "sourceUrl": "https://prestocks.com"
+    },
+    "oPAiAikWTaFj9RYoRFD35ccfwhnMcB3ThgBZRHSkjTZ": {
+      "mint": "oPAiAikWTaFj9RYoRFD35ccfwhnMcB3ThgBZRHSkjTZ",
+      "tokenSymbol": "topenai",
+      "rwaSymbol": "openai",
+      "issuerId": "tessera-tokenized-pre-ipo-assets",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Pre-IPO/private asset; no public US reference",
+      "sourceUrl": "https://tessera.xyz"
+    },
+    "fDxs5y12E7x7jBwCKBXGqt71uJmCWsAQ3Srkte6ondo": {
+      "mint": "fDxs5y12E7x7jBwCKBXGqt71uJmCWsAQ3Srkte6ondo",
+      "tokenSymbol": "metaon",
+      "rwaSymbol": "meta",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0028269183053495",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu": {
+      "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+      "tokenSymbol": "metax",
+      "rwaSymbol": "meta",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.002298265651938",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "METAaH6MMZZgy2CTEJq3QdNi7AFVTV3NxHFBfFgLEDd": {
+      "mint": "METAaH6MMZZgy2CTEJq3QdNi7AFVTV3NxHFBfFgLEDd",
+      "tokenSymbol": "meta",
+      "rwaSymbol": "meta",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "3jVWyof7Ks14Kpd4GmKk6c8ktErxPMEwD9XR2VfJKeu1": {
+      "mint": "3jVWyof7Ks14Kpd4GmKk6c8ktErxPMEwD9XR2VfJKeu1",
+      "tokenSymbol": "meta",
+      "rwaSymbol": "meta",
+      "issuerId": "securitize-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://securitize.io"
+    },
+    "XsnhgGRQwhExfS2bmWzR6EYddKGPRGDEjeJsatkmKqU": {
+      "mint": "XsnhgGRQwhExfS2bmWzR6EYddKGPRGDEjeJsatkmKqU",
+      "tokenSymbol": "skhyx",
+      "rwaSymbol": "skhy",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Non-US equity (KRX); no free US reference",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3": {
+      "mint": "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3",
+      "tokenSymbol": "skhy",
+      "rwaSymbol": "skhy",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Non-US equity (KRX); no free US reference",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "Huyb2fyDDjSuDKCRWsN9ci2rmcgPo6NFiLbx9ZDondo": {
+      "mint": "Huyb2fyDDjSuDKCRWsN9ci2rmcgPo6NFiLbx9ZDondo",
+      "tokenSymbol": "skhyon",
+      "rwaSymbol": "skhy",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Non-US equity (KRX); no free US reference",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg": {
+      "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
+      "tokenSymbol": "amznx",
+      "rwaSymbol": "amzn",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "14Tqdo8V1FhzKsE3W2pFsZCzYPQxxupXRcqw9jv6ondo": {
+      "mint": "14Tqdo8V1FhzKsE3W2pFsZCzYPQxxupXRcqw9jv6ondo",
+      "tokenSymbol": "amznon",
+      "rwaSymbol": "amzn",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "AMZNw7cwU9L9c7ewZXxTws2PwQYxBGm2Rxg3FLDBJz9B": {
+      "mint": "AMZNw7cwU9L9c7ewZXxTws2PwQYxBGm2Rxg3FLDBJz9B",
+      "tokenSymbol": "amzn",
+      "rwaSymbol": "amzn",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "8kVtvtb8cj512xeweEchkNVUccvcXq2Yo7CvDPZpytBP": {
+      "mint": "8kVtvtb8cj512xeweEchkNVUccvcXq2Yo7CvDPZpytBP",
+      "tokenSymbol": "amzn",
+      "rwaSymbol": "amzn",
+      "issuerId": "securitize-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://securitize.io"
+    },
+    "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu": {
+      "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
+      "tokenSymbol": "coinx",
+      "rwaSymbol": "coin",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "5u6KDiNJXxX4rGMfYT4BApZQC5CuDNrG6MHkwp1ondo": {
+      "mint": "5u6KDiNJXxX4rGMfYT4BApZQC5CuDNrG6MHkwp1ondo",
+      "tokenSymbol": "coinon",
+      "rwaSymbol": "coin",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "CoiNzDC8qN2NiBy4ExBPHyVRFNq8J3Pvubq4HurSiVNq": {
+      "mint": "CoiNzDC8qN2NiBy4ExBPHyVRFNq8J3Pvubq4HurSiVNq",
+      "tokenSymbol": "coin",
+      "rwaSymbol": "coin",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "XsjQP3iMAaQ3kQScQKthQpx9ALRbjKAjQtHg6TFomoc": {
+      "mint": "XsjQP3iMAaQ3kQScQKthQpx9ALRbjKAjQtHg6TFomoc",
+      "tokenSymbol": "tqqqx",
+      "rwaSymbol": "tqqq",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Quarantined: Token-2022 scaledUiAmountConfig multiplier=2.008976295242212 (split/ratio outlier)",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "14W1itEkV7k1W819mLSknFTaMmkCtPokbF2tRkPUondo": {
+      "mint": "14W1itEkV7k1W819mLSknFTaMmkCtPokbF2tRkPUondo",
+      "tokenSymbol": "tqqqon",
+      "rwaSymbol": "tqqq",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0040316313703126",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "HjrN6ChZK2QRL6hMXayjGPLFvxhgjwKEy135VRjondo": {
+      "mint": "HjrN6ChZK2QRL6hMXayjGPLFvxhgjwKEy135VRjondo",
+      "tokenSymbol": "sgovon",
+      "rwaSymbol": "sgov",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0279479839285097",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "XsYD72ntjj7ZwoFDZCDmN2gamTcLpnywqvG7PQN5vCN": {
+      "mint": "XsYD72ntjj7ZwoFDZCDmN2gamTcLpnywqvG7PQN5vCN",
+      "tokenSymbol": "sgovx",
+      "rwaSymbol": "sgov",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0170111502394308",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "iy11ytbSGcUnrjE6Lfv78TFqxKyUESfku1FugS9ondo": {
+      "mint": "iy11ytbSGcUnrjE6Lfv78TFqxKyUESfku1FugS9ondo",
+      "tokenSymbol": "slvon",
+      "rwaSymbol": "slv",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "XsxAd6okt8y1RRK6gNg7iJaqiWNiq5Md5EDf3ZrF2dm": {
+      "mint": "XsxAd6okt8y1RRK6gNg7iJaqiWNiq5Md5EDf3ZrF2dm",
+      "tokenSymbol": "slvx",
+      "rwaSymbol": "slv",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "keybg184d4vyXeQdFqs4o99YsMg7xBthxTJ6Ky3ondo": {
+      "mint": "keybg184d4vyXeQdFqs4o99YsMg7xBthxTJ6Ky3ondo",
+      "tokenSymbol": "tsmon",
+      "rwaSymbol": "tsm",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0113423361202458",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "XsafvsGtzFqqHgTnA3aPC83EAMkacU5mcGtcSayhpVV": {
+      "mint": "XsafvsGtzFqqHgTnA3aPC83EAMkacU5mcGtcSayhpVV",
+      "tokenSymbol": "tsmx",
+      "rwaSymbol": "tsm",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.004065035082054",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "hWfiw4mcxT8rnNFkk6fsCQSxoxgZ9yVhB6tyeVcondo": {
+      "mint": "hWfiw4mcxT8rnNFkk6fsCQSxoxgZ9yVhB6tyeVcondo",
+      "tokenSymbol": "gldon",
+      "rwaSymbol": "gld",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re": {
+      "mint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+      "tokenSymbol": "gldx",
+      "rwaSymbol": "gld",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX": {
+      "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
+      "tokenSymbol": "msftx",
+      "rwaSymbol": "msft",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0059033904787456",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "FRmH6iRkMr33DLG6zVLR7EM4LojBFAuq6NtFzG6ondo": {
+      "mint": "FRmH6iRkMr33DLG6zVLR7EM4LojBFAuq6NtFzG6ondo",
+      "tokenSymbol": "msfton",
+      "rwaSymbol": "msft",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.007075889996227",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "6V4gLu7aC63e6CTEJXu71wtx5FMrZ3FQoST7UXXqgPuQ": {
+      "mint": "6V4gLu7aC63e6CTEJXu71wtx5FMrZ3FQoST7UXXqgPuQ",
+      "tokenSymbol": "msft",
+      "rwaSymbol": "msft",
+      "issuerId": "securitize-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://securitize.io"
+    },
+    "5VzwKkvynPJzcgwhBe7ESEyNgqMbo15yBu7Sehssd9ED": {
+      "mint": "5VzwKkvynPJzcgwhBe7ESEyNgqMbo15yBu7Sehssd9ED",
+      "tokenSymbol": "secz",
+      "rwaSymbol": "secz",
+      "issuerId": "securitize-ecosystem",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Pre-IPO/private asset; no public US reference",
+      "sourceUrl": "https://securitize.io"
+    },
+    "FovBwhoV5KQjZCdhoM6jgXYwXLX3F8vgAfvmLH7ondo": {
+      "mint": "FovBwhoV5KQjZCdhoM6jgXYwXLX3F8vgAfvmLH7ondo",
+      "tokenSymbol": "mrvlon",
+      "rwaSymbol": "mrvl",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0016371705128424",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "XsuxRGDzbLjnJ72v74b7p9VY6N66uYgTCyfwwRjVCJA": {
+      "mint": "XsuxRGDzbLjnJ72v74b7p9VY6N66uYgTCyfwwRjVCJA",
+      "tokenSymbol": "mrvlx",
+      "rwaSymbol": "mrvl",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0016650410248724",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo": {
+      "mint": "MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo",
+      "tokenSymbol": "mrvl",
+      "rwaSymbol": "mrvl",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0001218285163163",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "Xs2LakxmT2YycpcxRDCJ7crPbFf91JKdAAWnfzANFmt": {
+      "mint": "Xs2LakxmT2YycpcxRDCJ7crPbFf91JKdAAWnfzANFmt",
+      "tokenSymbol": "korux",
+      "rwaSymbol": "koru",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": {
+      "mint": "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo",
+      "tokenSymbol": "avgox",
+      "rwaSymbol": "avgo",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0048837684862768",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "1FWZtdWN7y38BSXGzbs8D6Shk88oL9atDNgbVz9ondo": {
+      "mint": "1FWZtdWN7y38BSXGzbs8D6Shk88oL9atDNgbVz9ondo",
+      "tokenSymbol": "avgoon",
+      "rwaSymbol": "avgo",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0064144944280127",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD": {
+      "mint": "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD",
+      "tokenSymbol": "avgo",
+      "rwaSymbol": "avgo",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "bdh3njeo19d2TBLAKTGvCWdSoArfVw8uZBAJHY4ondo": {
+      "mint": "bdh3njeo19d2TBLAKTGvCWdSoArfVw8uZBAJHY4ondo",
+      "tokenSymbol": "himson",
+      "rwaSymbol": "hims",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx": {
+      "mint": "HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx",
+      "tokenSymbol": "hims",
+      "rwaSymbol": "hims",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "XsprHSJzwz3qmHcEf7j7WcUk6hMUL4sPLuAdWaSY1oh": {
+      "mint": "XsprHSJzwz3qmHcEf7j7WcUk6hMUL4sPLuAdWaSY1oh",
+      "tokenSymbol": "himsx",
+      "rwaSymbol": "hims",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "KaSLSWByKy6b9FrCYXPEJoHmLpuFZtTCJk1F1Z9ondo": {
+      "mint": "KaSLSWByKy6b9FrCYXPEJoHmLpuFZtTCJk1F1Z9ondo",
+      "tokenSymbol": "tlton",
+      "rwaSymbol": "tlt",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.05674564983064",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "XsXcJ6GZ9kVnjqGsjBnktRcuwMBmvKWh8S93RefZ1rF": {
+      "mint": "XsXcJ6GZ9kVnjqGsjBnktRcuwMBmvKWh8S93RefZ1rF",
+      "tokenSymbol": "amdx",
+      "rwaSymbol": "amd",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "14diAn5z8kjrKwSC8WLqvBqqe5YmihJhjxRxd8Z6ondo": {
+      "mint": "14diAn5z8kjrKwSC8WLqvBqqe5YmihJhjxRxd8Z6ondo",
+      "tokenSymbol": "amdon",
+      "rwaSymbol": "amd",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES": {
+      "mint": "AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES",
+      "tokenSymbol": "amd",
+      "rwaSymbol": "amd",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://backpack.exchange"
+    },
+    "MYXqkDYbzr7vjXAz2BapR4AiYRXzoikGirrLoRzondo": {
+      "mint": "MYXqkDYbzr7vjXAz2BapR4AiYRXzoikGirrLoRzondo",
+      "tokenSymbol": "bmnron",
+      "rwaSymbol": "bmnr",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "XsrBCwaH8c46xiqXBChzobgufRKxQxAWUWbndgBNzFn": {
+      "mint": "XsrBCwaH8c46xiqXBChzobgufRKxQxAWUWbndgBNzFn",
+      "tokenSymbol": "bmnrx",
+      "rwaSymbol": "bmnr",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "C9J9vZ8N79GzzxFoRkPWCkGtMKU8akg4FhUk4r9ondo": {
+      "mint": "C9J9vZ8N79GzzxFoRkPWCkGtMKU8akg4FhUk4r9ondo",
+      "tokenSymbol": "iefaon",
+      "rwaSymbol": "iefa",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.024997734733862",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "XsjFwUPiLofddX5cWFHW35GCbXcSu1BCUGfxoQAQjeL": {
+      "mint": "XsjFwUPiLofddX5cWFHW35GCbXcSu1BCUGfxoQAQjeL",
+      "tokenSymbol": "orclx",
+      "rwaSymbol": "orcl",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.009318667481834",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "GmDADFpfwjfzZq9MfCafMDTS69MgVjtzD7Fd9a4ondo": {
+      "mint": "GmDADFpfwjfzZq9MfCafMDTS69MgVjtzD7Fd9a4ondo",
+      "tokenSymbol": "orclon",
+      "rwaSymbol": "orcl",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0105254076566088",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "Xswbpc8UqU6e1j9QZEWCjBMjyvz4twqD7PCy6j2e7jj": {
+      "mint": "Xswbpc8UqU6e1j9QZEWCjBMjyvz4twqD7PCy6j2e7jj",
+      "tokenSymbol": "sndkx",
+      "rwaSymbol": "sndk",
+      "issuerId": "xstocks-ecosystem",
+      "unitStatus": "VERIFIED",
+      "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
+      "sourceUrl": "https://xstocks.com"
+    },
+    "EJmUVvDqAdfH5zEohkdS4234bi3c6iunqEMobjmondo": {
+      "mint": "EJmUVvDqAdfH5zEohkdS4234bi3c6iunqEMobjmondo",
+      "tokenSymbol": "sndkon",
+      "rwaSymbol": "sndk",
+      "issuerId": "ondo-tokenized-assets",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Quarantined: Token-2022 scaledUiAmountConfig multiplier=8 (split/ratio outlier)",
+      "sourceUrl": "https://ondo.finance"
+    },
+    "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH": {
+      "mint": "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
+      "tokenSymbol": "sndk",
+      "rwaSymbol": "sndk",
+      "issuerId": "backpack-securities-ecosystem",
+      "unitStatus": "UNVERIFIED",
+      "unitNote": "Quarantined: Token-2022 scaledUiAmountConfig multiplier=8.000000558310388 (split/ratio outlier)",
+      "sourceUrl": "https://backpack.exchange"
+    }
+  }
+}

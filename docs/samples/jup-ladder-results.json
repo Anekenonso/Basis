@@ -1,0 +1,1310 @@
+[
+  {
+    "symbol": "NVDAx",
+    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+    "decimals": 8,
+    "cgPriceUsd": 141.2642503589,
+    "buys": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 141.5356,
+        "priceImpactPct": "0",
+        "dexes": [
+          "BisonFi",
+          "Raydium CLMM",
+          "Meteora DLMM"
+        ],
+        "latencyMs": 806
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 141.5465,
+        "priceImpactPct": "0.0007399905824550811783291106",
+        "dexes": [
+          "BisonFi",
+          "Raydium CLMM",
+          "Raydium CLMM",
+          "Meteora DLMM"
+        ],
+        "latencyMs": 228
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 141.7498,
+        "priceImpactPct": "0.0021727572652664257056995634",
+        "dexes": [
+          "BisonFi",
+          "Raydium CLMM",
+          "Raydium CLMM",
+          "Meteora DLMM"
+        ],
+        "latencyMs": 242
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 142.0168,
+        "priceImpactPct": "0.004048673354903173990554365",
+        "dexes": [
+          "BisonFi",
+          "Raydium CLMM",
+          "Meteora DLMM",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 230
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 142.0987,
+        "priceImpactPct": "0.0046233422806928364586082169",
+        "dexes": [
+          "Raydium CLMM",
+          "BisonFi",
+          "Raydium CLMM",
+          "GoonFi V2"
+        ],
+        "latencyMs": 215
+      }
+    ],
+    "sells": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 141.4627,
+        "priceImpactPct": "0.0030822794258483525824279646",
+        "dexes": [
+          "GoonFi V2"
+        ],
+        "latencyMs": 240
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 141.4039,
+        "priceImpactPct": "0.0002679538121508296964184219",
+        "dexes": [
+          "Byreal",
+          "Raydium CLMM",
+          "Meteora DLMM"
+        ],
+        "latencyMs": 249
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 141.2328,
+        "priceImpactPct": "0.0014775262653858242853658119",
+        "dexes": [
+          "Raydium CLMM",
+          "Meteora DLMM",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 220
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 141.3274,
+        "priceImpactPct": "0.0008082895929092784619329186",
+        "dexes": [
+          "Meteora DLMM",
+          "Raydium CLMM",
+          "Raydium CLMM",
+          "GoonFi V2"
+        ],
+        "latencyMs": 269
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 141.2326,
+        "priceImpactPct": "0.0016783344878580462064535781",
+        "dexes": [
+          "GoonFi V2",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 224
+      }
+    ]
+  },
+  {
+    "symbol": "SPYx",
+    "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+    "decimals": 8,
+    "cgPriceUsd": 737.4474813279,
+    "buys": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 735.8645,
+        "priceImpactPct": "0.0002657208843882177390505911",
+        "dexes": [
+          "Raydium CLMM"
+        ],
+        "latencyMs": 192
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 735.997,
+        "priceImpactPct": "0.000445709645330375612037267",
+        "dexes": [
+          "Byreal",
+          "Scorch",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 213
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 736.5763,
+        "priceImpactPct": "0.0013866972129682492019694825",
+        "dexes": [
+          "Byreal",
+          "Raydium CLMM",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 269
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 737.2675,
+        "priceImpactPct": "0.0023228197437278109833936666",
+        "dexes": [
+          "Byreal",
+          "Raydium CLMM",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 196
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 738.3497,
+        "priceImpactPct": "0.0039342434470584940293812093",
+        "dexes": [
+          "Raydium CLMM",
+          "Byreal",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 202
+      }
+    ],
+    "sells": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 735.5079,
+        "priceImpactPct": "0.0002188516667697262678837631",
+        "dexes": [
+          "Raydium CLMM"
+        ],
+        "latencyMs": 214
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 735.2588,
+        "priceImpactPct": "0.0004026127055547170048356899",
+        "dexes": [
+          "Raydium CLMM",
+          "Scorch",
+          "Deriverse",
+          "Byreal"
+        ],
+        "latencyMs": 262
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 734.8685,
+        "priceImpactPct": "0.0009332056520766339061546745",
+        "dexes": [
+          "Byreal",
+          "Raydium CLMM",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 415
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 734.2578,
+        "priceImpactPct": "0.0017634793559487668504170731",
+        "dexes": [
+          "Byreal",
+          "Raydium CLMM",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 222
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 733.344,
+        "priceImpactPct": "0.0028564810751469043359221371",
+        "dexes": [
+          "Raydium CLMM",
+          "Raydium CLMM",
+          "Byreal"
+        ],
+        "latencyMs": 203
+      }
+    ]
+  },
+  {
+    "symbol": "CRCLx",
+    "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+    "decimals": 8,
+    "cgPriceUsd": 44.5411349667,
+    "buys": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 44.4143,
+        "priceImpactPct": "0.000894622464099786896404612",
+        "dexes": [
+          "Scorch",
+          "Whirlpool",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 225
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 44.4332,
+        "priceImpactPct": "0.0013188835368355149969629223",
+        "dexes": [
+          "Whirlpool",
+          "Raydium CLMM",
+          "Raydium CLMM",
+          "Scorch"
+        ],
+        "latencyMs": 217
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 44.4957,
+        "priceImpactPct": "0.0027213191621119230148252785",
+        "dexes": [
+          "BisonFi",
+          "Raydium CLMM",
+          "Scorch",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 213
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 44.5722,
+        "priceImpactPct": "0.0044331294814201607580538698",
+        "dexes": [
+          "Scorch",
+          "Raydium CLMM",
+          "BisonFi",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 217
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 44.7056,
+        "priceImpactPct": "0.0074044989633988085205199497",
+        "dexes": [
+          "Scorch",
+          "Raydium CLMM",
+          "BisonFi",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 201
+      }
+    ],
+    "sells": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 44.3642,
+        "priceImpactPct": "0.000233922971398828930843571",
+        "dexes": [
+          "Raydium CLMM"
+        ],
+        "latencyMs": 209
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 44.3573,
+        "priceImpactPct": "0.0003888855980850285389399038",
+        "dexes": [
+          "Scorch",
+          "Deriverse",
+          "Archer",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 205
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 44.3099,
+        "priceImpactPct": "0.0014571648471570363931446732",
+        "dexes": [
+          "Scorch",
+          "Deriverse",
+          "Raydium CLMM",
+          "Hadron"
+        ],
+        "latencyMs": 239
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 44.2046,
+        "priceImpactPct": "0.0038307668012202458880909914",
+        "dexes": [
+          "Hadron",
+          "Scorch",
+          "Deriverse",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 233
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 44.0599,
+        "priceImpactPct": "0.0070914450089076250601420896",
+        "dexes": [
+          "Raydium CLMM",
+          "BisonFi",
+          "Raydium CLMM",
+          "Scorch"
+        ],
+        "latencyMs": 203
+      }
+    ]
+  },
+  {
+    "symbol": "TSLAx",
+    "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+    "decimals": 8,
+    "cgPriceUsd": 415.1240780906,
+    "buys": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 414.2868,
+        "priceImpactPct": "0.000570347523773658815621634",
+        "dexes": [
+          "Denali",
+          "Meteora DLMM"
+        ],
+        "latencyMs": 200
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 414.3476,
+        "priceImpactPct": "0.0007169462553930193677094234",
+        "dexes": [
+          "Whirlpool",
+          "Denali",
+          "Meteora DLMM"
+        ],
+        "latencyMs": 214
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 414.7462,
+        "priceImpactPct": "0.0016773381222687841477179973",
+        "dexes": [
+          "Hadron",
+          "Raydium CLMM",
+          "Whirlpool"
+        ],
+        "latencyMs": 190
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 415.4059,
+        "priceImpactPct": "0.0032627119409694878521463875",
+        "dexes": [
+          "Raydium CLMM",
+          "Whirlpool",
+          "Whirlpool",
+          "Meteora DLMM"
+        ],
+        "latencyMs": 244
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 415.3039,
+        "priceImpactPct": "0.0030179235270056434198224316",
+        "dexes": [
+          "Denali",
+          "Meteora DLMM",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 207
+      }
+    ],
+    "sells": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 413.6452,
+        "priceImpactPct": "0.0009790195347026870864410889",
+        "dexes": [
+          "Raydium CLMM"
+        ],
+        "latencyMs": 221
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 413.5983,
+        "priceImpactPct": "0.0010923201759206458284851275",
+        "dexes": [
+          "Raydium CLMM",
+          "Hadron",
+          "Whirlpool"
+        ],
+        "latencyMs": 284
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 413.4719,
+        "priceImpactPct": "0.0013974821228417861421448851",
+        "dexes": [
+          "Hadron",
+          "Meteora DLMM",
+          "Denali",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 198
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 412.7808,
+        "priceImpactPct": "0.003066682227714062812723355",
+        "dexes": [
+          "Raydium CLMM",
+          "Hadron",
+          "Meteora DLMM",
+          "Denali"
+        ],
+        "latencyMs": 206
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 412.0927,
+        "priceImpactPct": "0.0047284785937093035243263389",
+        "dexes": [
+          "Hadron",
+          "Raydium CLMM",
+          "Meteora DLMM",
+          "Denali"
+        ],
+        "latencyMs": 224
+      }
+    ]
+  },
+  {
+    "symbol": "QQQx",
+    "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+    "decimals": 8,
+    "cgPriceUsd": 662.4571967988,
+    "buys": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 662.1088,
+        "priceImpactPct": "0.0020470277859068135950514167",
+        "dexes": [
+          "Raydium CLMM"
+        ],
+        "latencyMs": 208
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 662.1437,
+        "priceImpactPct": "0.0020995642942369586863024321",
+        "dexes": [
+          "Raydium CLMM",
+          "Byreal",
+          "Whirlpool"
+        ],
+        "latencyMs": 216
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 662.6404,
+        "priceImpactPct": "0.0028475563831372959709684589",
+        "dexes": [
+          "Raydium CLMM",
+          "Whirlpool",
+          "Raydium CLMM",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 215
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 663.6368,
+        "priceImpactPct": "0.0043255240660671608884023023",
+        "dexes": [
+          "Raydium CLMM",
+          "Whirlpool",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 232
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 665.1245,
+        "priceImpactPct": "0.0065524972169864210677958786",
+        "dexes": [
+          "Raydium CLMM",
+          "Whirlpool",
+          "Raydium CLMM",
+          "Byreal"
+        ],
+        "latencyMs": 226
+      }
+    ],
+    "sells": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 660.7189,
+        "priceImpactPct": "0.000052317931319081131000849",
+        "dexes": [
+          "Raydium CLMM"
+        ],
+        "latencyMs": 235
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 660.6322,
+        "priceImpactPct": "0.0001835322853033205967512357",
+        "dexes": [
+          "Whirlpool",
+          "Raydium CLMM",
+          "PancakeSwap",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 221
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 660.1295,
+        "priceImpactPct": "0.0009637519346335572193329408",
+        "dexes": [
+          "Whirlpool",
+          "Raydium CLMM",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 222
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 659.2204,
+        "priceImpactPct": "0.002339456844639993723846946",
+        "dexes": [
+          "Whirlpool",
+          "Raydium CLMM",
+          "Byreal",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 214
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 657.6869,
+        "priceImpactPct": "0.0046603594858961189798395612",
+        "dexes": [
+          "Whirlpool",
+          "Raydium CLMM",
+          "Byreal",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 226
+      }
+    ]
+  },
+  {
+    "symbol": "GOOGLx",
+    "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+    "decimals": 8,
+    "cgPriceUsd": 290.0118488561,
+    "buys": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 288.0136,
+        "priceImpactPct": "0.001443037185845721952694427",
+        "dexes": [
+          "Whirlpool"
+        ],
+        "latencyMs": 215
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 288.0779,
+        "priceImpactPct": "0.0016656869545698516863206518",
+        "dexes": [
+          "Hadron",
+          "Whirlpool"
+        ],
+        "latencyMs": 272
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 288.1929,
+        "priceImpactPct": "0.0020642544001393861131470206",
+        "dexes": [
+          "Hadron",
+          "Whirlpool",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 216
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 288.6856,
+        "priceImpactPct": "0.0037671951121368277055924578",
+        "dexes": [
+          "Hadron",
+          "Whirlpool",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 218
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 289.8435,
+        "priceImpactPct": "0.0077472582426224938731382399",
+        "dexes": [
+          "Raydium CLMM",
+          "Whirlpool",
+          "Hadron"
+        ],
+        "latencyMs": 195
+      }
+    ],
+    "sells": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 287.5979,
+        "priceImpactPct": "0.0000005562427847361265655822",
+        "dexes": [
+          "Hadron"
+        ],
+        "latencyMs": 222
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 287.5883,
+        "priceImpactPct": "0.0000339637993699601240011052",
+        "dexes": [
+          "Hadron",
+          "Whirlpool"
+        ],
+        "latencyMs": 223
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 287.0137,
+        "priceImpactPct": "0.0020318026666535504530626678",
+        "dexes": [
+          "Whirlpool",
+          "Hadron",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 220
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 286.086,
+        "priceImpactPct": "0.0052574172343704442133304854",
+        "dexes": [
+          "Hadron",
+          "Whirlpool",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 245
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 284.1834,
+        "priceImpactPct": "0.0118730106472659598093600598",
+        "dexes": [
+          "Whirlpool",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 212
+      }
+    ]
+  },
+  {
+    "symbol": "META",
+    "mint": "METAaH6MMZZgy2CTEJq3QdNi7AFVTV3NxHFBfFgLEDd",
+    "decimals": 6,
+    "cgPriceUsd": 626.2110973303,
+    "buys": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 626.316,
+        "priceImpactPct": "0.0004047424392380828926748771",
+        "dexes": [
+          "Hadron",
+          "Whirlpool"
+        ],
+        "latencyMs": 232
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 626.4151,
+        "priceImpactPct": "0.0005628232330899719145255406",
+        "dexes": [
+          "Hadron",
+          "Whirlpool",
+          "Meteora DLMM Pro",
+          "Whirlpool"
+        ],
+        "latencyMs": 208
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 626.7432,
+        "priceImpactPct": "0.0010860863123034722886355783",
+        "dexes": [
+          "Whirlpool",
+          "Hadron",
+          "Whirlpool",
+          "Meteora DLMM Pro"
+        ],
+        "latencyMs": 206
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 627.041,
+        "priceImpactPct": "0.0015604288638671247096073552",
+        "dexes": [
+          "Denali",
+          "Whirlpool",
+          "Hadron",
+          "Meteora DLMM Pro"
+        ],
+        "latencyMs": 252
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 630.5127,
+        "priceImpactPct": "0.007057946720868402688905814",
+        "dexes": [
+          "Denali",
+          "Whirlpool",
+          "Hadron",
+          "Meteora DLMM Pro"
+        ],
+        "latencyMs": 253
+      }
+    ],
+    "sells": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 624.1339,
+        "priceImpactPct": "0.0030805400138611291521310677",
+        "dexes": [
+          "Whirlpool"
+        ],
+        "latencyMs": 186
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 624.9749,
+        "priceImpactPct": "0.0017372704962615704141931297",
+        "dexes": [
+          "Denali"
+        ],
+        "latencyMs": 201
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 623.5738,
+        "priceImpactPct": "0.0039751758856558189593307767",
+        "dexes": [
+          "Whirlpool",
+          "Whirlpool",
+          "Hadron",
+          "Denali"
+        ],
+        "latencyMs": 239
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 620.8507,
+        "priceImpactPct": "0.0083247696078774568304338486",
+        "dexes": [
+          "Whirlpool",
+          "Hadron",
+          "Whirlpool",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 207
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 621.9658,
+        "priceImpactPct": "0.0065436933168661041659043707",
+        "dexes": [
+          "Whirlpool",
+          "Whirlpool",
+          "Hadron",
+          "Denali"
+        ],
+        "latencyMs": 198
+      }
+    ]
+  },
+  {
+    "symbol": "METAx",
+    "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+    "decimals": 8,
+    "cgPriceUsd": 628.0426073833,
+    "buys": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 627.2513,
+        "priceImpactPct": "0",
+        "dexes": [
+          "Hadron"
+        ],
+        "latencyMs": 298
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 627.3148,
+        "priceImpactPct": "0",
+        "dexes": [
+          "Hadron"
+        ],
+        "latencyMs": 207
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 627.7828,
+        "priceImpactPct": "0",
+        "dexes": [
+          "Whirlpool",
+          "Whirlpool",
+          "Hadron",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 215
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 629.395,
+        "priceImpactPct": "0.0022634929416410562687450256",
+        "dexes": [
+          "Whirlpool",
+          "Whirlpool",
+          "Hadron",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 211
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 632.6827,
+        "priceImpactPct": "0.00744823845794275796221057",
+        "dexes": [
+          "Hadron",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 211
+      }
+    ],
+    "sells": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 625.913,
+        "priceImpactPct": "0.0032754198089725132700608317",
+        "dexes": [
+          "Whirlpool",
+          "Denali"
+        ],
+        "latencyMs": 203
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 625.8194,
+        "priceImpactPct": "0.0034252985306115786189292235",
+        "dexes": [
+          "Whirlpool",
+          "Denali",
+          "Hadron"
+        ],
+        "latencyMs": 227
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 625.4059,
+        "priceImpactPct": "0.004083774072728364678280645",
+        "dexes": [
+          "Raydium CLMM",
+          "Hadron",
+          "Whirlpool",
+          "Whirlpool"
+        ],
+        "latencyMs": 210
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 624.9255,
+        "priceImpactPct": "0.0048487715876915991880743444",
+        "dexes": [
+          "Whirlpool",
+          "Meteora DLMM Pro",
+          "Denali",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 219
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 622.62,
+        "priceImpactPct": "0.0085201463129640365539401093",
+        "dexes": [
+          "Raydium CLMM",
+          "Whirlpool",
+          "Meteora DLMM Pro",
+          "Denali"
+        ],
+        "latencyMs": 235
+      }
+    ]
+  },
+  {
+    "symbol": "GLDx",
+    "mint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+    "decimals": 8,
+    "cgPriceUsd": 349.1333584731,
+    "buys": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 348.5922,
+        "priceImpactPct": "0.000123871501861205808995371",
+        "dexes": [
+          "Whirlpool"
+        ],
+        "latencyMs": 190
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 348.7215,
+        "priceImpactPct": "0.0004945690730267410722090032",
+        "dexes": [
+          "Scorch",
+          "Whirlpool",
+          "Whirlpool"
+        ],
+        "latencyMs": 251
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 349.1991,
+        "priceImpactPct": "0.0018615190897388982083237132",
+        "dexes": [
+          "BisonFi",
+          "Whirlpool",
+          "Whirlpool",
+          "Whirlpool",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 212
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 350.1026,
+        "priceImpactPct": "0.0044375946614304665577842441",
+        "dexes": [
+          "Raydium CLMM",
+          "Whirlpool",
+          "BisonFi",
+          "Meteora DLMM"
+        ],
+        "latencyMs": 250
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 351.8037,
+        "priceImpactPct": "0.0092515097892704330667917977",
+        "dexes": [
+          "Whirlpool",
+          "Raydium CLMM",
+          "BisonFi",
+          "Meteora DLMM"
+        ],
+        "latencyMs": 276
+      }
+    ],
+    "sells": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 348.2221,
+        "priceImpactPct": "0.0009378638564093292082110068",
+        "dexes": [
+          "Whirlpool"
+        ],
+        "latencyMs": 197
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 348.1417,
+        "priceImpactPct": "0.0011686974372391263396042727",
+        "dexes": [
+          "Raydium CLMM",
+          "Meteora DLMM Pro",
+          "Deriverse",
+          "Whirlpool"
+        ],
+        "latencyMs": 207
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 347.6427,
+        "priceImpactPct": "0.0026002229462285050654500714",
+        "dexes": [
+          "Whirlpool",
+          "Manifest",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 192
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 346.3571,
+        "priceImpactPct": "0.0062885824638703276516552764",
+        "dexes": [
+          "Raydium CLMM",
+          "Whirlpool"
+        ],
+        "latencyMs": 246
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 343.8884,
+        "priceImpactPct": "0.0133714417619260607194614338",
+        "dexes": [
+          "Whirlpool",
+          "BisonFi",
+          "Raydium CLMM",
+          "Whirlpool"
+        ],
+        "latencyMs": 205
+      }
+    ]
+  },
+  {
+    "symbol": "NVDA",
+    "mint": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv",
+    "decimals": 6,
+    "cgPriceUsd": 142.1309459253,
+    "buys": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 141.5105,
+        "priceImpactPct": "0",
+        "dexes": [
+          "Hadron",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 177
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 141.5474,
+        "priceImpactPct": "0.0000691482439209715524318365",
+        "dexes": [
+          "Hadron",
+          "Raydium CLMM",
+          "GoonFi V2",
+          "Whirlpool"
+        ],
+        "latencyMs": 211
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 141.6181,
+        "priceImpactPct": "0.0005679693733072805211756524",
+        "dexes": [
+          "GoonFi V2",
+          "Whirlpool",
+          "Meteora DLMM",
+          "Raydium CLMM"
+        ],
+        "latencyMs": 241
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 141.8029,
+        "priceImpactPct": "0.0018707724605570591966737877",
+        "dexes": [
+          "Raydium CLMM",
+          "GoonFi V2",
+          "Whirlpool",
+          "Meteora DLMM"
+        ],
+        "latencyMs": 221
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 142.5753,
+        "priceImpactPct": "0.0072780625734763933086937269",
+        "dexes": [
+          "BisonFi",
+          "Raydium CLMM",
+          "GoonFi V2",
+          "Whirlpool",
+          "Whirlpool"
+        ],
+        "latencyMs": 206
+      }
+    ],
+    "sells": [
+      {
+        "usd": 500,
+        "ok": true,
+        "effPrice": 141.4816,
+        "priceImpactPct": "0.0003959303540657861077243207",
+        "dexes": [
+          "Meteora DLMM",
+          "GoonFi V2"
+        ],
+        "latencyMs": 191
+      },
+      {
+        "usd": 2000,
+        "ok": true,
+        "effPrice": 141.4656,
+        "priceImpactPct": "0.000508892883851691751047718",
+        "dexes": [
+          "Whirlpool",
+          "Meteora DLMM",
+          "GoonFi V2"
+        ],
+        "latencyMs": 249
+      },
+      {
+        "usd": 10000,
+        "ok": true,
+        "effPrice": 141.3879,
+        "priceImpactPct": "0.0010581928239969183874112806",
+        "dexes": [
+          "Whirlpool",
+          "Meteora DLMM",
+          "Whirlpool",
+          "GoonFi V2"
+        ],
+        "latencyMs": 194
+      },
+      {
+        "usd": 25000,
+        "ok": true,
+        "effPrice": 141.2933,
+        "priceImpactPct": "0.0017266797743823600077549231",
+        "dexes": [
+          "Raydium CLMM",
+          "Whirlpool",
+          "Meteora DLMM",
+          "GoonFi V2"
+        ],
+        "latencyMs": 233
+      },
+      {
+        "usd": 50000,
+        "ok": true,
+        "effPrice": 140.2924,
+        "priceImpactPct": "0.0087982575049035832053204589",
+        "dexes": [
+          "Raydium CLMM",
+          "BisonFi",
+          "Meteora DLMM",
+          "GoonFi V2"
+        ],
+        "latencyMs": 220
+      }
+    ]
+  }
+]

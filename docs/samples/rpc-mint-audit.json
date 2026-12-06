@@ -1,0 +1,3254 @@
+[
+  {
+    "tokenSymbol": "nvdax",
+    "rwaSymbol": "nvda",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.001701196801074",
+        "newMultiplier": "1.0028200945446666",
+        "newMultiplierEffectiveTimestamp": 1796175000
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 4056797,
+    "cgPriceUsd": 141.2642503589,
+    "rawBasisBps": 176.8
+  },
+  {
+    "tokenSymbol": "nvdaon",
+    "rwaSymbol": "nvda",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0028331738274692",
+        "newMultiplier": "1.0028331738274692",
+        "newMultiplierEffectiveTimestamp": 1796173444
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 1629,
+    "cgPriceUsd": 126.0303500552,
+    "rawBasisBps": -920.7
+  },
+  {
+    "tokenSymbol": "nvda",
+    "rwaSymbol": "nvda",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "FYpBQQogCrLhsJF9j22XkMngQekjX41weHbEZvktwzov",
+        "multiplier": "1.001117004322444",
+        "newMultiplier": "1.001117004322444",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 910035,
+    "cgPriceUsd": 142.1309459253,
+    "rawBasisBps": 239.2
+  },
+  {
+    "tokenSymbol": "nvda",
+    "rwaSymbol": "nvda",
+    "issuerId": "securitize-ecosystem",
+    "mint": "6yqHep7MGiy3tTkQv54BkjiATGdVszWZCp36j1VPCsF3",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "permanentDelegate",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "Ui3bQKRdTzNRv21sPuXTgmzuz4dLh3sH3B9Y5sxapSR",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "crclx",
+    "rwaSymbol": "crcl",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 2499615,
+    "cgPriceUsd": 44.5411349667,
+    "rawBasisBps": -35.5
+  },
+  {
+    "tokenSymbol": "crclon",
+    "rwaSymbol": "crcl",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "6xHEyem9hmkGtVq6XGCiQUGpPsHBaoYuYdFNZa5ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1789754055
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "crcl",
+    "rwaSymbol": "crcl",
+    "issuerId": "securitize-ecosystem",
+    "mint": "8NxJNxfZKW2ST1ZmNbthRoHbXB9yB4Gi7V7vVV3KH38h",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "permanentDelegate",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "Ui3bQKRdTzNRv21sPuXTgmzuz4dLh3sH3B9Y5sxapSR",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "crcl",
+    "rwaSymbol": "crcl",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "CRCL4kkDNmBCRjfrKJGqSnx7UsboEnjFpTTEvs5KmNmi",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "BMKgBuHLq9sFanNYXzozXpDQDK6FrsTisZLp8iFMrBHi",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "spcxx",
+    "rwaSymbol": "spcx",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 2127144,
+    "cgPriceUsd": 131.9205754417,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "spcxon",
+    "rwaSymbol": "spcx",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "wzAyQTorWyoVXuJKj2x8EqKEGJpS13z6EWE9z5Aondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1792155555
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "spcx",
+    "rwaSymbol": "spcx",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "HK6jF79duLLLfCMRQFBSgo6CgQ5mF4tFMFU7CmKcXctZ",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 4362412,
+    "cgPriceUsd": 133.731129205,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "spcx",
+    "rwaSymbol": "spcx",
+    "issuerId": "securitize-ecosystem",
+    "mint": "CkZoZ5vu2uuayHzJgavBjARyEeGrTMWMmbbt867jAFrj",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "permanentDelegate",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "Ui3bQKRdTzNRv21sPuXTgmzuz4dLh3sH3B9Y5sxapSR",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "spyx",
+    "rwaSymbol": "spy",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0057321559499792",
+        "newMultiplier": "1.007474126658766",
+        "newMultiplierEffectiveTimestamp": 1793454300
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 2572647,
+    "cgPriceUsd": 737.4474813279,
+    "rawBasisBps": 128.7
+  },
+  {
+    "tokenSymbol": "spyon",
+    "rwaSymbol": "spy",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "k18WJUULWheRkSpSquYGdNNmtuE2Vbw1hpuUi92ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0094730727840426",
+        "newMultiplier": "1.0094730727840426",
+        "newMultiplierEffectiveTimestamp": 1792155555
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 4447,
+    "cgPriceUsd": 737.2445233419,
+    "rawBasisBps": 125.9
+  },
+  {
+    "tokenSymbol": "spy",
+    "rwaSymbol": "spy",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "SPYBo66VJPFjh1pXMb9Le53kDYWTK1zzYVDeVRWtsbi",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "DRABw25HE4p2RQSG9QPEUGjRCfSR7NsnDgH7ZWhuruU5",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 118611,
+    "cgPriceUsd": 730.1322361456,
+    "rawBasisBps": 28.2
+  },
+  {
+    "tokenSymbol": "googlx",
+    "rwaSymbol": "googl",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0023772500603487",
+        "newMultiplier": "1.0029181453141018",
+        "newMultiplierEffectiveTimestamp": 1796434200
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 1402480,
+    "cgPriceUsd": 290.0118488561,
+    "rawBasisBps": 161.9
+  },
+  {
+    "tokenSymbol": "googlon",
+    "rwaSymbol": "googl",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0024603266374352",
+        "newMultiplier": "1.0024603266374352",
+        "newMultiplierEffectiveTimestamp": 1789754055
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 3255,
+    "cgPriceUsd": 285.8542596717,
+    "rawBasisBps": 16.3
+  },
+  {
+    "tokenSymbol": "googl",
+    "rwaSymbol": "googl",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "GooGLMvZtJZXHdNZy95RUrAMCCKxV6ghK3qE5ddBgVm5",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "5F2gKYeRMwZQ1cvUo4NRedUY5CBs9znanVVgj98UQ5nQ",
+        "multiplier": "1.0005396121901573",
+        "newMultiplier": "1.0005396121901573",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 227369,
+    "cgPriceUsd": 287.1038082,
+    "rawBasisBps": 60.1
+  },
+  {
+    "tokenSymbol": "googl",
+    "rwaSymbol": "googl",
+    "issuerId": "securitize-ecosystem",
+    "mint": "2qXFRgxeYUkc19JBAzRvZZReAhVTWFd31m9qM2C3a2GK",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "permanentDelegate",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "Ui3bQKRdTzNRv21sPuXTgmzuz4dLh3sH3B9Y5sxapSR",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "qqqx",
+    "rwaSymbol": "qqq",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0027250296551051",
+        "newMultiplier": "1.0034560758968376",
+        "newMultiplierEffectiveTimestamp": 1789858800
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 1703705,
+    "cgPriceUsd": 662.4571967988,
+    "rawBasisBps": 123
+  },
+  {
+    "tokenSymbol": "qqqon",
+    "rwaSymbol": "qqq",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "HrYNm6jTQ71LoFphjVKBTdAE4uja7WsmLG8VxB8ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0040824301802083",
+        "newMultiplier": "1.0040824301802083",
+        "newMultiplierEffectiveTimestamp": 1789949045
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "qqq",
+    "rwaSymbol": "qqq",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "QQQvDYxG7g11Rr4rnaJqDddmP9ocH74YhE3mDaG37R9",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "6J33TC7swgokPKkYUYt43vrGVCGuMWh1TR97Z2XwCCM3",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 427950,
+    "cgPriceUsd": 659.7412563504,
+    "rawBasisBps": 81.5
+  },
+  {
+    "tokenSymbol": "strcx",
+    "rwaSymbol": "strc",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.1107874769543729",
+        "newMultiplier": "1.1111702431421877",
+        "newMultiplierEffectiveTimestamp": 1796434200
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 124326,
+    "cgPriceUsd": 98.4364168239,
+    "rawBasisBps": 1306.7
+  },
+  {
+    "tokenSymbol": "strcon",
+    "rwaSymbol": "strc",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "y6kSRF4i9tfMMjZziPHtQE1PeUS6bWEHTzZMFgXondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.077048554477006",
+        "newMultiplier": "1.077048554477006",
+        "newMultiplierEffectiveTimestamp": 1796346245
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "strc",
+    "rwaSymbol": "strc",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "STRCfnmWSabEJzhJdT1zNYv1Aub82Zf1JqeyzCHCsPT",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "GUjVe2VCjkbTkskdJP8VG4M83rdXcNqvpKyjqvmTCpQh",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "mstrx",
+    "rwaSymbol": "mstr",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 733714,
+    "cgPriceUsd": 62.7642437726,
+    "rawBasisBps": -254
+  },
+  {
+    "tokenSymbol": "mstron",
+    "rwaSymbol": "mstr",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "FSz4ouiqXpHuGPcpacZfTzbMjScoj5FfzHkiyu2ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1788344044
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "mstr",
+    "rwaSymbol": "mstr",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "BQ27XhAatVvhHqMCKbfDXaq1Yj7UxDpJm1gDhn8kon2N",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 126396,
+    "cgPriceUsd": 62.2590855001,
+    "rawBasisBps": -332.4
+  },
+  {
+    "tokenSymbol": "tslax",
+    "rwaSymbol": "tsla",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 1727022,
+    "cgPriceUsd": 415.1240780906,
+    "rawBasisBps": 109
+  },
+  {
+    "tokenSymbol": "tslaon",
+    "rwaSymbol": "tsla",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1792155555
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 1967,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "tsla",
+    "rwaSymbol": "tsla",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "4HAAPwMQuawnhU2dDRQD9UXLKBEebd4riv5ATUZUcRTa",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 436060,
+    "cgPriceUsd": 415.2961873647,
+    "rawBasisBps": 113.1
+  },
+  {
+    "tokenSymbol": "tsla",
+    "rwaSymbol": "tsla",
+    "issuerId": "securitize-ecosystem",
+    "mint": "HMgreFGFGZswE8L2zF2hNeWaSunwFAV93gWiTB9tjFUv",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "permanentDelegate",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "Ui3bQKRdTzNRv21sPuXTgmzuz4dLh3sH3B9Y5sxapSR",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "muon",
+    "rwaSymbol": "mu",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "Fz9edBpaURPPzpKVRR1A8PENYDEgHqwx5D5th28ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0012311616805454",
+        "newMultiplier": "1.0012311616805454",
+        "newMultiplierEffectiveTimestamp": 1792155555
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 1432,
+    "cgPriceUsd": 738.9044441178,
+    "rawBasisBps": 162.6
+  },
+  {
+    "tokenSymbol": "mu",
+    "rwaSymbol": "mu",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "6XPofT3JgdoZAkUxqAbYZLNbsDvBCkDqrEWeaTiQKRBD",
+        "multiplier": "1.0001831862983042",
+        "newMultiplier": "1.0001831862983042",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 602122,
+    "cgPriceUsd": 749.2720424175,
+    "rawBasisBps": 305.2
+  },
+  {
+    "tokenSymbol": "mux",
+    "rwaSymbol": "mu",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsQLZycSZ7QnBBdBXQaTbQdiUcbRqjNJgyBGAMzhHav",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0004015986353854",
+        "newMultiplier": "1.0005117992960542",
+        "newMultiplierEffectiveTimestamp": 1791937800
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 3589,
+    "cgPriceUsd": 733.1364077264,
+    "rawBasisBps": 83.3
+  },
+  {
+    "tokenSymbol": "soxlon",
+    "rwaSymbol": "soxl",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "isRSJECP9yFPv9YejzGUdjzAGHbF2x5DpVeDqAiondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0004694120619337",
+        "newMultiplier": "1.0004694120619337",
+        "newMultiplierEffectiveTimestamp": 1792155555
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "soxl",
+    "rwaSymbol": "soxl",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "SoXLRsBe4uEwGPqqXsyaWJe8ecTpf5YMYtFgxwRU88n",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "5Gr9tV9bkt8pNxDLvH5UWbPLD66gzFgXfdLowzcNtFHn",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "soxlx",
+    "rwaSymbol": "soxl",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsdZDkoMdUb6iKDAKKappuM7C1Q2HmTqC8jNujbfmCu",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1.000442230533832",
+        "newMultiplierEffectiveTimestamp": 1790724600
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "antx",
+    "rwaSymbol": "ant",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 62195,
+    "cgPriceUsd": 126.7499897373,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "anton",
+    "rwaSymbol": "ant",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": 144.0740278907,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "intcx",
+    "rwaSymbol": "intc",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 145545,
+    "cgPriceUsd": 58.9564839649,
+    "rawBasisBps": 76.3
+  },
+  {
+    "tokenSymbol": "intcon",
+    "rwaSymbol": "intc",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "cJpUMp5R7rZ6fGeLHbHhrRuJzK9mkyKDjZqNpT3ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1789754055
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 50,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "intc",
+    "rwaSymbol": "intc",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "iNTCy1qTsUEZQe3DSocLz1ZXXai34Gdw8THQh5rxFaF",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "E1mVLefL62DoeUjZ5i1KMNjpTE3ZyiS3yZ2bCEpkUhJc",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 104578,
+    "cgPriceUsd": 59.097301476,
+    "rawBasisBps": 100.4
+  },
+  {
+    "tokenSymbol": "ivvon",
+    "rwaSymbol": "ivv",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "CqW2pd6dCPG9xKZfAsTovzDsMmAGKJSDBNcwM96ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0103779569581912",
+        "newMultiplier": "1.0103779569581912",
+        "newMultiplierEffectiveTimestamp": 1792155555
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "nbison",
+    "rwaSymbol": "nbis",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "DiRshqNDE68bWbGdLHm1GwQ76MvWQG3af6w1NdQondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1788344044
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "nbis",
+    "rwaSymbol": "nbis",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "NBiSF3UaVUFtRzHwAfxyHsBCAZWGEKnMpewAE4oh7BG",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "4ATEQWSyeEaGaBNoJjKKrEnpf7vTozhvoeZme64BVm3t",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 169683,
+    "cgPriceUsd": 103.3254549683,
+    "rawBasisBps": 164.8
+  },
+  {
+    "tokenSymbol": "nbisx",
+    "rwaSymbol": "nbis",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "Xsii5eERa2sKFyTHQqdYxpxL5xoUSLVurzHeqBEMBho",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 1,
+    "cgPriceUsd": 839422.809996746,
+    "rawBasisBps": 82569715.7
+  },
+  {
+    "tokenSymbol": "aaplx",
+    "rwaSymbol": "aapl",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0032690125398187",
+        "newMultiplier": "1.0038023030588032",
+        "newMultiplierEffectiveTimestamp": 1794447000
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 449300,
+    "cgPriceUsd": 347.9101310852,
+    "rawBasisBps": 59
+  },
+  {
+    "tokenSymbol": "aaplon",
+    "rwaSymbol": "aapl",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "123mYEnRLM2LLYsJW3K6oyYh8uP1fngj732iG638ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0039083015136119",
+        "newMultiplier": "1.0039083015136119",
+        "newMultiplierEffectiveTimestamp": 1794445444
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 624,
+    "cgPriceUsd": 360.4456617392,
+    "rawBasisBps": 421.4
+  },
+  {
+    "tokenSymbol": "aapl",
+    "rwaSymbol": "aapl",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "AAPLEDt8RpzPgXyhvFzkMBofvFSQw9gpeMCoUdPdLnB8",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "GAe134qhHiFRKJRR78KXZjqDeMSqHREiA52a2HWfcFSA",
+        "multiplier": "1.0005319627819464",
+        "newMultiplier": "1.0005319627819464",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 93125,
+    "cgPriceUsd": 347.2547772191,
+    "rawBasisBps": 40
+  },
+  {
+    "tokenSymbol": "aapl",
+    "rwaSymbol": "aapl",
+    "issuerId": "securitize-ecosystem",
+    "mint": "3J7XcwApkHKUKnNL6bbrA5pmFhCKZ3RB9VG63aAukBzD",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "permanentDelegate",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "Ui3bQKRdTzNRv21sPuXTgmzuz4dLh3sH3B9Y5sxapSR",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "preopai",
+    "rwaSymbol": "openai",
+    "issuerId": "republic-tokenized-pre-ipo-assets",
+    "mint": "8jo8yuaQj2t48rKKUy5V7txxVihDo1Ayb2HvuBwSisS3",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 2,
+    "extNames": [
+      "groupPointer",
+      "groupMemberPointer",
+      "metadataPointer",
+      "transferHook",
+      "permanentDelegate",
+      "tokenMetadata"
+    ],
+    "scaledExt": null,
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "openai",
+    "rwaSymbol": "openai",
+    "issuerId": "prestocks-ecosystem",
+    "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "permanentDelegate",
+      "defaultAccountState",
+      "transferFeeConfig",
+      "confidentialTransferMint",
+      "confidentialTransferFeeConfig",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+        "multiplier": "1",
+        "newMultiplier": "1.4861347",
+        "newMultiplierEffectiveTimestamp": 1784305800
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 513525,
+    "cgPriceUsd": 1302.2329216346,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "topenai",
+    "rwaSymbol": "openai",
+    "issuerId": "tessera-tokenized-pre-ipo-assets",
+    "mint": "oPAiAikWTaFj9RYoRFD35ccfwhnMcB3ThgBZRHSkjTZ",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "transferFeeConfig",
+      "metadataPointer",
+      "tokenMetadata"
+    ],
+    "scaledExt": null,
+    "hasPool": true,
+    "totalReserveUsd": 491160,
+    "cgPriceUsd": 1018.1199399013,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "metaon",
+    "rwaSymbol": "meta",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "fDxs5y12E7x7jBwCKBXGqt71uJmCWsAQ3Srkte6ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0028269183053495",
+        "newMultiplier": "1.0028269183053495",
+        "newMultiplierEffectiveTimestamp": 1792155555
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "metax",
+    "rwaSymbol": "meta",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.002298265651938",
+        "newMultiplier": "1.0028515433272898",
+        "newMultiplierEffectiveTimestamp": 1789777800
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 891906,
+    "cgPriceUsd": 628.0426073833,
+    "rawBasisBps": 37.4
+  },
+  {
+    "tokenSymbol": "meta",
+    "rwaSymbol": "meta",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "METAaH6MMZZgy2CTEJq3QdNi7AFVTV3NxHFBfFgLEDd",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "91S1EuZPHQmwnd9FGtoxsNZFJ35eJ2MNkLZbZfeAgxjS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 1298800,
+    "cgPriceUsd": 626.2110973303,
+    "rawBasisBps": 8.2
+  },
+  {
+    "tokenSymbol": "meta",
+    "rwaSymbol": "meta",
+    "issuerId": "securitize-ecosystem",
+    "mint": "3jVWyof7Ks14Kpd4GmKk6c8ktErxPMEwD9XR2VfJKeu1",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "permanentDelegate",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "Ui3bQKRdTzNRv21sPuXTgmzuz4dLh3sH3B9Y5sxapSR",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "skhyx",
+    "rwaSymbol": "skhy",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsnhgGRQwhExfS2bmWzR6EYddKGPRGDEjeJsatkmKqU",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0000876478965819",
+        "newMultiplier": "1.0098313374314054",
+        "newMultiplierEffectiveTimestamp": 1796153400
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 1921,
+    "cgPriceUsd": 137.9304482581,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "skhy",
+    "rwaSymbol": "skhy",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "Bv1CLW7r7JNv18Zgp8bebE6KPjhkaeFHCHgNDHHXjkYD",
+        "multiplier": "1.009367496534189",
+        "newMultiplier": "1.009367496534189",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 368421,
+    "cgPriceUsd": 136.6480783088,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "skhyon",
+    "rwaSymbol": "skhy",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "Huyb2fyDDjSuDKCRWsN9ci2rmcgPo6NFiLbx9ZDondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0001171475108277",
+        "newMultiplier": "1.0001171475108277",
+        "newMultiplierEffectiveTimestamp": 1791504544
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "amznx",
+    "rwaSymbol": "amzn",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 503104,
+    "cgPriceUsd": 254.5443512984,
+    "rawBasisBps": 1
+  },
+  {
+    "tokenSymbol": "amznon",
+    "rwaSymbol": "amzn",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "14Tqdo8V1FhzKsE3W2pFsZCzYPQxxupXRcqw9jv6ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1792155555
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "amzn",
+    "rwaSymbol": "amzn",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "AMZNw7cwU9L9c7ewZXxTws2PwQYxBGm2Rxg3FLDBJz9B",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "6Ro9yiocDedH5orev4v5W5rg9GjuWMrtH3MQEUoCnbCw",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 151287,
+    "cgPriceUsd": 255.8684542132,
+    "rawBasisBps": 53
+  },
+  {
+    "tokenSymbol": "amzn",
+    "rwaSymbol": "amzn",
+    "issuerId": "securitize-ecosystem",
+    "mint": "8kVtvtb8cj512xeweEchkNVUccvcXq2Yo7CvDPZpytBP",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "permanentDelegate",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "Ui3bQKRdTzNRv21sPuXTgmzuz4dLh3sH3B9Y5sxapSR",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "coinx",
+    "rwaSymbol": "coin",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 288318,
+    "cgPriceUsd": 89.9003413596,
+    "rawBasisBps": -155.5
+  },
+  {
+    "tokenSymbol": "coinon",
+    "rwaSymbol": "coin",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "5u6KDiNJXxX4rGMfYT4BApZQC5CuDNrG6MHkwp1ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1792155555
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "coin",
+    "rwaSymbol": "coin",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "CoiNzDC8qN2NiBy4ExBPHyVRFNq8J3Pvubq4HurSiVNq",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9Kozg43xGpmcndDXBjq1yCjZakDMCymJH7BsHEccng3y",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "tqqqx",
+    "rwaSymbol": "tqqq",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsjQP3iMAaQ3kQScQKthQpx9ALRbjKAjQtHg6TFomoc",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "2.008976295242212",
+        "newMultiplier": "2.0116905979372675",
+        "newMultiplierEffectiveTimestamp": 1790136000
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 46519,
+    "cgPriceUsd": 101.3289026269,
+    "rawBasisBps": 10516.1
+  },
+  {
+    "tokenSymbol": "tqqqon",
+    "rwaSymbol": "tqqq",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "14W1itEkV7k1W819mLSknFTaMmkCtPokbF2tRkPUondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0040316313703126",
+        "newMultiplier": "1.0040316313703126",
+        "newMultiplierEffectiveTimestamp": 1790121844
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 4,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "sgovon",
+    "rwaSymbol": "sgov",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "HjrN6ChZK2QRL6hMXayjGPLFvxhgjwKEy135VRjondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0279479839285097",
+        "newMultiplier": "1.0279479839285097",
+        "newMultiplierEffectiveTimestamp": 1796087045
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "sgovx",
+    "rwaSymbol": "sgov",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsYD72ntjj7ZwoFDZCDmN2gamTcLpnywqvG7PQN5vCN",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0170111502394308",
+        "newMultiplier": "1.0192952213582327",
+        "newMultiplierEffectiveTimestamp": 1796126400
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "slvon",
+    "rwaSymbol": "slv",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "iy11ytbSGcUnrjE6Lfv78TFqxKyUESfku1FugS9ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1788344044
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 36953,
+    "cgPriceUsd": 38.0425073676,
+    "rawBasisBps": -881.5
+  },
+  {
+    "tokenSymbol": "slvx",
+    "rwaSymbol": "slv",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsxAd6okt8y1RRK6gNg7iJaqiWNiq5Md5EDf3ZrF2dm",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 3293,
+    "cgPriceUsd": 39.5438519621,
+    "rawBasisBps": -521.6
+  },
+  {
+    "tokenSymbol": "tsmon",
+    "rwaSymbol": "tsm",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "keybg184d4vyXeQdFqs4o99YsMg7xBthxTJ6Ky3ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0113423361202458",
+        "newMultiplier": "1.0113423361202458",
+        "newMultiplierEffectiveTimestamp": 1791763444
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "tsmx",
+    "rwaSymbol": "tsm",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsafvsGtzFqqHgTnA3aPC83EAMkacU5mcGtcSayhpVV",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.004065035082054",
+        "newMultiplier": "1.0061874479320332",
+        "newMultiplierEffectiveTimestamp": 1789518600
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 31547,
+    "cgPriceUsd": 362.3734769354,
+    "rawBasisBps": 110.6
+  },
+  {
+    "tokenSymbol": "gldon",
+    "rwaSymbol": "gld",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "hWfiw4mcxT8rnNFkk6fsCQSxoxgZ9yVhB6tyeVcondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1788344044
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 127,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "gldx",
+    "rwaSymbol": "gld",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 883528,
+    "cgPriceUsd": 349.1333584731,
+    "rawBasisBps": 64.1
+  },
+  {
+    "tokenSymbol": "msftx",
+    "rwaSymbol": "msft",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0059033904787456",
+        "newMultiplier": "1.0072609810787718",
+        "newMultiplierEffectiveTimestamp": 1795051800
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 642342,
+    "cgPriceUsd": 456.2205407769,
+    "rawBasisBps": 138.2
+  },
+  {
+    "tokenSymbol": "msfton",
+    "rwaSymbol": "msft",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "FRmH6iRkMr33DLG6zVLR7EM4LojBFAuq6NtFzG6ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.007075889996227",
+        "newMultiplier": "1.007075889996227",
+        "newMultiplierEffectiveTimestamp": 1795050244
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 2,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "msft",
+    "rwaSymbol": "msft",
+    "issuerId": "securitize-ecosystem",
+    "mint": "6V4gLu7aC63e6CTEJXu71wtx5FMrZ3FQoST7UXXqgPuQ",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "permanentDelegate",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "Ui3bQKRdTzNRv21sPuXTgmzuz4dLh3sH3B9Y5sxapSR",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "secz",
+    "rwaSymbol": "secz",
+    "issuerId": "securitize-ecosystem",
+    "mint": "5VzwKkvynPJzcgwhBe7ESEyNgqMbo15yBu7Sehssd9ED",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "permanentDelegate",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "D2kGPFTyGSeeTSCA1kEzKZNrdMvYKPLdZtrmAnnK6jCS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "mrvlon",
+    "rwaSymbol": "mrvl",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "FovBwhoV5KQjZCdhoM6jgXYwXLX3F8vgAfvmLH7ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0016371705128424",
+        "newMultiplier": "1.0016371705128424",
+        "newMultiplierEffectiveTimestamp": 1791504544
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": 185.6839772372,
+    "rawBasisBps": 2223.3
+  },
+  {
+    "tokenSymbol": "mrvlx",
+    "rwaSymbol": "mrvl",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsuxRGDzbLjnJ72v74b7p9VY6N66uYgTCyfwwRjVCJA",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0016650410248724",
+        "newMultiplier": "1.0018182119698402",
+        "newMultiplierEffectiveTimestamp": 1791505800
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 3457,
+    "cgPriceUsd": 154.6087282504,
+    "rawBasisBps": 177.7
+  },
+  {
+    "tokenSymbol": "mrvl",
+    "rwaSymbol": "mrvl",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "DNq6CnSdUr6SQ5SPgxK8Qsdom6fuUDZJ5zgbDsqPMaDJ",
+        "multiplier": "1.0001218285163163",
+        "newMultiplier": "1.0001218285163163",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 100616,
+    "cgPriceUsd": 155.3719534605,
+    "rawBasisBps": 227.9
+  },
+  {
+    "tokenSymbol": "korux",
+    "rwaSymbol": "koru",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "Xs2LakxmT2YycpcxRDCJ7crPbFf91JKdAAWnfzANFmt",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "avgox",
+    "rwaSymbol": "avgo",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.0048837684862768",
+        "newMultiplier": "1.0061623180646875",
+        "newMultiplierEffectiveTimestamp": 1789777800
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 262536,
+    "cgPriceUsd": 322.23458565,
+    "rawBasisBps": 159.4
+  },
+  {
+    "tokenSymbol": "avgoon",
+    "rwaSymbol": "avgo",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "1FWZtdWN7y38BSXGzbs8D6Shk88oL9atDNgbVz9ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0064144944280127",
+        "newMultiplier": "1.0064144944280127",
+        "newMultiplierEffectiveTimestamp": 1789949045
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "avgo",
+    "rwaSymbol": "avgo",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "3hJiyR3zji24e4hC3Wb8v9dP8gGEE7RzcfWbHS1Q7AEx",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 15966,
+    "cgPriceUsd": 320.4798730694,
+    "rawBasisBps": 104
+  },
+  {
+    "tokenSymbol": "himson",
+    "rwaSymbol": "hims",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "bdh3njeo19d2TBLAKTGvCWdSoArfVw8uZBAJHY4ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1792155555
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "hims",
+    "rwaSymbol": "hims",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "AQGfwosRHg8uZGf7cCPe1yax8fVoWKnW6r3odYVJuC31",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 138442,
+    "cgPriceUsd": 15.0185599262,
+    "rawBasisBps": 99.9
+  },
+  {
+    "tokenSymbol": "himsx",
+    "rwaSymbol": "hims",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsprHSJzwz3qmHcEf7j7WcUk6hMUL4sPLuAdWaSY1oh",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "tlton",
+    "rwaSymbol": "tlt",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "KaSLSWByKy6b9FrCYXPEJoHmLpuFZtTCJk1F1Z9ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.05674564983064",
+        "newMultiplier": "1.05674564983064",
+        "newMultiplierEffectiveTimestamp": 1796087045
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "amdx",
+    "rwaSymbol": "amd",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsXcJ6GZ9kVnjqGsjBnktRcuwMBmvKWh8S93RefZ1rF",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 9162,
+    "cgPriceUsd": 460.2957096358,
+    "rawBasisBps": 202.9
+  },
+  {
+    "tokenSymbol": "amdon",
+    "rwaSymbol": "amd",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "14diAn5z8kjrKwSC8WLqvBqqe5YmihJhjxRxd8Z6ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1788344044
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 649,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "amd",
+    "rwaSymbol": "amd",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "ByQt1hrWaQBAgQr4jpxuYSnJsYnM8nr4rX6gZrVTzz94",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 167989,
+    "cgPriceUsd": 456.1073398651,
+    "rawBasisBps": 110.1
+  },
+  {
+    "tokenSymbol": "bmnron",
+    "rwaSymbol": "bmnr",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "MYXqkDYbzr7vjXAz2BapR4AiYRXzoikGirrLoRzondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 1792155555
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "bmnrx",
+    "rwaSymbol": "bmnr",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsrBCwaH8c46xiqXBChzobgufRKxQxAWUWbndgBNzFn",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "1",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 4109,
+    "cgPriceUsd": 12.2011078997,
+    "rawBasisBps": -56.1
+  },
+  {
+    "tokenSymbol": "iefaon",
+    "rwaSymbol": "iefa",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "C9J9vZ8N79GzzxFoRkPWCkGtMKU8akg4FhUk4r9ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.024997734733862",
+        "newMultiplier": "1.024997734733862",
+        "newMultiplierEffectiveTimestamp": 1792155555
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "orclx",
+    "rwaSymbol": "orcl",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "XsjFwUPiLofddX5cWFHW35GCbXcSu1BCUGfxoQAQjeL",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1.009318667481834",
+        "newMultiplier": "1.0119221130831109",
+        "newMultiplierEffectiveTimestamp": 1791505800
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 3091,
+    "cgPriceUsd": 96.5937654343,
+    "rawBasisBps": -95
+  },
+  {
+    "tokenSymbol": "orclon",
+    "rwaSymbol": "orcl",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "GmDADFpfwjfzZq9MfCafMDTS69MgVjtzD7Fd9a4ondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "1.0105254076566088",
+        "newMultiplier": "1.0105254076566088",
+        "newMultiplierEffectiveTimestamp": 1791504544
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "sndkx",
+    "rwaSymbol": "sndk",
+    "issuerId": "xstocks-ecosystem",
+    "mint": "Xswbpc8UqU6e1j9QZEWCjBMjyvz4twqD7PCy6j2e7jj",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "scaledUiAmountConfig",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
+        "multiplier": "1",
+        "newMultiplier": "8",
+        "newMultiplierEffectiveTimestamp": 1795167000
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 4666,
+    "cgPriceUsd": 855.6460276424,
+    "rawBasisBps": 73510.3
+  },
+  {
+    "tokenSymbol": "sndkon",
+    "rwaSymbol": "sndk",
+    "issuerId": "ondo-tokenized-assets",
+    "mint": "EJmUVvDqAdfH5zEohkdS4234bi3c6iunqEMobjmondo",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 9,
+    "extNames": [
+      "scaledUiAmountConfig",
+      "metadataPointer",
+      "pausableConfig",
+      "defaultAccountState",
+      "confidentialTransferMint",
+      "transferHook",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+        "multiplier": "8",
+        "newMultiplier": "8",
+        "newMultiplierEffectiveTimestamp": 1795136645
+      }
+    },
+    "hasPool": false,
+    "totalReserveUsd": 0,
+    "cgPriceUsd": null,
+    "rawBasisBps": null
+  },
+  {
+    "tokenSymbol": "sndk",
+    "rwaSymbol": "sndk",
+    "issuerId": "backpack-securities-ecosystem",
+    "mint": "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
+    "program": "spl-token-2022",
+    "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "extNames": [
+      "metadataPointer",
+      "permanentDelegate",
+      "defaultAccountState",
+      "pausableConfig",
+      "confidentialTransferMint",
+      "transferHook",
+      "scaledUiAmountConfig",
+      "tokenMetadata"
+    ],
+    "scaledExt": {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+        "authority": "umtnrdLnVDfqXgm9iTnU1jFphfEgYMTJRSgryahGWky",
+        "multiplier": "8.000000558310388",
+        "newMultiplier": "8.000000558310388",
+        "newMultiplierEffectiveTimestamp": 0
+      }
+    },
+    "hasPool": true,
+    "totalReserveUsd": 252153,
+    "cgPriceUsd": 857.816784157,
+    "rawBasisBps": 73722.1
+  }
+]

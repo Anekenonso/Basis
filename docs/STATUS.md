@@ -3,24 +3,23 @@
 Last updated: 2026-12-06
 
 ## Done
-- Read all handoff pack files (`Build-plan/00-START-HERE.md` to `08-SUBMISSION-AND-HUMAN-TODO.md`).
-- **Spike S0 (Overlap check):** Inspected Builder Kit `KIT.md` and competitor repos (`StockSplit`, `24/7 Macro`, `LongTail Radar`, `TailScope`). Recorded matrix and one-sentence differentiator in `docs/COMPETITOR-NOTES.md`.
-- **Spike S3.1 / S4.1 / S6.2 (Public docs check):** Confirmed Finnhub free tier (60 req/min, personal/non-commercial use), Jupiter `/swap/v1/quote` fields (`outAmount`, `priceImpactPct`, `routePlan`) and free tier (1 RPS / 60 RPM with key), and NYSE/Nasdaq December 2026 schedule (no closures 3–15 Dec; Christmas Eve early close 24 Dec, Christmas Day closed 25 Dec).
-- Scaffolded Next.js 16.5.0 app in repo root with pinned dependencies (`recharts@3.11.3`, `zod@4.6.7`, `@solana/web3.js@1.99.0`, wallet-adapter packages, `tsx@4.23.15`, `vitest@5.1.2`).
-- Created `.env.example`, `vercel.json`, and `docs/STATUS.md`.
+- **Phase 0 (Spikes & Collector):**
+  - Completed Spikes S0–S7; recorded `GO-FULL` in `docs/SPIKE-RESULTS.md` and `docs/COMPETITOR-NOTES.md`.
+  - Ken approved all 4 gate items (derived-only reference display, quarantine `sndk`/`sndkon`/`tqqqx` + exclude `spcx`/`ant`/`openai`/`secz`/`skhy`, `DEMO_WALLET = 9U76mo3WuP28s4kYJ9CMH1CiQh6Ph3r5Zg5awZM5vMQd`, default thresholds).
+  - Created `data/unit-status.json` (`88 VERIFIED`, `16 UNVERIFIED`), `scripts/collect.ts`, and `.github/workflows/collect.yml`.
+  - Ran `scripts/collect.ts` (`104` tokens, `24/24` executable quotes, `0` failures) and seeded `data/snapshot.seed.json` & `data/tape.seed.json`.
+- **Phase 1 (Core Library, Radar, Methodology, Coverage):**
+  - Implemented `src/lib/` (`config.ts`, `types.ts`, `limiter.ts`, `http.ts`, `basis.ts`, `market-state.ts`, `grade.ts`, `tape.ts`, `coingecko.ts`, `finnhub.ts`, `jupiter.ts`, `snapshot.ts`, `wallet.ts`).
+  - Implemented all 10 unit test suites in `src/tests/` (`22 / 22` passing).
+  - Built `/`, `/coverage`, `/methodology`, `/api/radar`, `/api/state`.
+- **Phase 2 (Executable Ticket, Asset Comparison, Share Cards):**
+  - Built `/api/ticket/[mint]` (5-size Jupiter ladder, 30s cache, usable depth, z-score, best venue), `/ticket/[mint]`, `/asset/[symbol]`, `/share/[symbol]/[size]`, and `opengraph-image.tsx`.
+- **Phase 3 (Wallet Exit Check):**
+  - Built `POST /api/wallet`, `src/components/WalletPanel.tsx`, and `/wallet` (SPL + Token-2022 `jsonParsed` reads, `uiAmountString` scaling, `25%/50%/100%` exit simulation, demo wallet button).
 
 ## Verified
-- `node -v`: `v24.19.0`, `npm -v`: `11.17.0`.
-- `docs/COMPETITOR-NOTES.md` written from live GitHub API / raw README fetches.
-
-## Blocked / Waiting on Ken
-- **Keys & Accounts (needed to run Spikes S1–S7):**
-  1. `COINGECKO_API_KEY` (Analyst plan) — needed for S1, S2, S4, S5
-  2. `FINNHUB_API_KEY` (free tier) — needed for S3, S5, S6
-  3. `JUPITER_API_KEY` (free tier from portal.jup.ag) — needed for S4, S7
-  4. `SOLANA_RPC_URL` (free tier RPC URL) — needed for S5, S7
-  5. Public GitHub repo Actions secrets/vars + Vercel project setup
-- **Approvals (after Spikes S1–S7):** S3 display decision, S5 `data/unit-status.json`, any threshold changes, `DEMO_WALLET`.
+- `npm run verify`: `tsc --noEmit` (0 errors), `eslint` (0 errors), `vitest run` (10 files, 22 tests passed), `next build` (all 13 routes built cleanly).
 
 ## Next
-- Run Spikes S1–S7 once keys are provided in `.env.local` (or environment), save raw responses in `docs/samples/`, write `docs/SPIKE-RESULTS.md`, and stop for gate approval.
+- Push `main` to GitHub, trigger the `collect` GitHub Actions workflow once to populate the `data` branch, and deploy to Vercel (with `DATA_SOURCE=remote` and `SNAPSHOT_REMOTE_URL` pointing to `raw.githubusercontent.com/.../data/snapshot.json`).
+- Capture live US-session screenshots/video during Mon 7 Dec – Fri 11 Dec regular session (14:30–21:00 UTC) and finalize README + submission.

@@ -1,0 +1,825 @@
+[
+  {
+    "id": "nvidia",
+    "symbol": "nvda",
+    "name": "Nvidia",
+    "asset_type": "stock",
+    "image": {
+      "thumb": "https://coin-images.coingecko.com/coins/images/102173743/thumb/nvidia-tokenized-bStocks-nvdab.png?1781196662",
+      "small": "https://coin-images.coingecko.com/coins/images/102173743/small/nvidia-tokenized-bStocks-nvdab.png?1781196662",
+      "large": "https://coin-images.coingecko.com/coins/images/102173743/large/nvidia-tokenized-bStocks-nvdab.png?1781196662"
+    },
+    "web_slug": "nvidia",
+    "tokens": [
+      {
+        "id": "nvidia-bstocks",
+        "symbol": "nvdab",
+        "name": "NVIDIA (bStocks Tokenized Stock)",
+        "platforms": {
+          "binance-smart-chain": "0x02fca66c1d1afb4e2a7884261eb00f63598a7436"
+        },
+        "issuer_details": {
+          "id": "bstocks-ecosystem",
+          "name": "BTech Holdings Limited"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "nvidia-xstock",
+        "symbol": "nvdax",
+        "name": "NVIDIA xStock",
+        "platforms": {
+          "arbitrum-one": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+          "ethereum": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+          "binance-smart-chain": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+          "tron": "TNMR6r9Z4cL7eWNrNQ4e4sm2XPhhifexZU",
+          "ink": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+          "the-open-network": "EQCva-Of7acQdU_piADdlcbzsFtA-xJwZoctz8ZOXBdBoaB8",
+          "solana": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+          "mantle": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+          "x-layer": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+          "hyperliquid": "0x8e3a7531199e3f0d6e616a1f9edae9a3"
+        },
+        "issuer_details": {
+          "id": "xstocks-ecosystem",
+          "name": "xStocks"
+        },
+        "perps_market_data": {
+          "volume_24h": 114702461.47190428,
+          "open_interest_24h": 6194594.9582
+        }
+      },
+      {
+        "id": "nvidia-ondo-tokenized-stock",
+        "symbol": "nvdaon",
+        "name": "NVIDIA (Ondo Tokenized Stock)",
+        "platforms": {
+          "ethereum": "0x2d1f7226bd1f780af6b9a49dcc0ae00e8df4bdee",
+          "binance-smart-chain": "0xa9ee28c80f960b889dfbd1902055218cba016f75",
+          "hyperevm": "0xb989ad9b91886b1aaed8daadb26f028b29b40945",
+          "solana": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo",
+          "robinhood": "0xf1b95ae4e7700b962714702ea53784dc8492a856"
+        },
+        "issuer_details": {
+          "id": "ondo-tokenized-assets",
+          "name": "Ondo Finance"
+        },
+        "perps_market_data": {
+          "volume_24h": 35712409.21191466,
+          "open_interest_24h": 12954374.7012
+        }
+      },
+      {
+        "id": "nvidia-robinhood-tokenized-stock",
+        "symbol": "nvda",
+        "name": "NVIDIA • Robinhood Token",
+        "platforms": {
+          "robinhood": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec"
+        },
+        "issuer_details": {
+          "id": "robinhood-chain-stocks-ecosystem",
+          "name": "Robinhood Assets (Jersey) Limited"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "nvidia-rstock-2",
+        "symbol": "rnvda",
+        "name": "Nvidia Tokenized Stock (Reality)",
+        "platforms": {
+          "arbitrum-one": "0x0a85b6ebe3c150a1979a65656e304033d62b1e12",
+          "morph-l2": "0x170e1bcf1224f71132515caf25fded22ec1c50f1"
+        },
+        "issuer_details": {
+          "id": "reality-ecosystem",
+          "name": "Reality"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "nvidia-coinbase-tokenized-stock",
+        "symbol": "nvdac",
+        "name": "NVIDIA (Coinbase Tokenized Stock)",
+        "platforms": {
+          "base": "0xb20000000000000000000078ee7ce2fe4908108c"
+        },
+        "issuer_details": {
+          "id": "coinbase-ecosystem",
+          "name": "Coinbase"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "wrapped-nvidia-xstock",
+        "symbol": "wnvdax",
+        "name": "Wrapped NVIDIA xStock",
+        "platforms": {
+          "arbitrum-one": "0x93e62845c1dd5822ebc807ab71a5fb750decd15a",
+          "x-layer": "0xa8ddb5cd96b5222afe198316e9a57caa642850d5",
+          "ethereum": "0x93e62845c1dd5822ebc807ab71a5fb750decd15a",
+          "monad": "0xa8ddb5cd96b5222afe198316e9a57caa642850d5",
+          "mantle": "0x93e62845c1dd5822ebc807ab71a5fb750decd15a"
+        },
+        "issuer_details": {
+          "id": "xstocks-ecosystem",
+          "name": "xStocks"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "nvidia-eqx-tokenized-stock",
+        "symbol": "eqnvda",
+        "name": "NVIDIA (EQX Tokenized Stock)",
+        "platforms": {
+          "hyperliquid": "0xfcf10d9a2abb0db07aba1bedffb62508",
+          "hyperevm": "0xa23afe6bd466bdb806a83afdda76f644fc4347cf"
+        },
+        "issuer_details": {
+          "id": "eqx-ecosystem",
+          "name": "EQX SPC Ltd."
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "nvidia-backpack-securities",
+        "symbol": "nvda",
+        "name": "Nvidia (Backpack Securities)",
+        "platforms": {
+          "solana": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv"
+        },
+        "issuer_details": {
+          "id": "backpack-securities-ecosystem",
+          "name": "Backpack Securities"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "nvidia-dinari-tokenized-stock",
+        "symbol": "nvda",
+        "name": "NVIDIA (Dinari Tokenized Stock)",
+        "platforms": {
+          "ethereum": "0x62ec03c917face0e6841afdafc166bf571e55e4f",
+          "base": "0x92ecf64fdb76e60b76d78a29ad4bf9d38b7b1b97",
+          "arbitrum-one": "0x4dafffddea93ddf1e0e7b61e844331455053ce5c",
+          "avalanche": "0x4b16f5251cd4c853f28998809dca61cccbcb898b",
+          "hyperevm": "0x4b16f5251cd4c853f28998809dca61cccbcb898b"
+        },
+        "issuer_details": {
+          "id": "dinari-ecosystem",
+          "name": "Dinari"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "nvdia-securitize-tokenized-stock",
+        "symbol": "nvda",
+        "name": "NVIDIA (Securitize Tokenized Stock)",
+        "platforms": {
+          "solana": "6yqHep7MGiy3tTkQv54BkjiATGdVszWZCp36j1VPCsF3"
+        },
+        "issuer_details": {
+          "id": "securitize-ecosystem",
+          "name": "Securitize"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "nvidia-st0x-tokenized-stock",
+        "symbol": "wtnvda",
+        "name": "NVIDIA (ST0x Tokenized Stock)",
+        "platforms": {
+          "base": "0xfb5b41acdba20a3230f84be995173cfb98b8d6e7"
+        },
+        "issuer_details": {
+          "id": "st0x-ecosystem",
+          "name": "ST0x"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "nvidia-astock",
+        "symbol": "anvda",
+        "name": "NVIDIA aStock",
+        "platforms": {
+          "arbitrum-one": "0x701193374879131f923532987c7ef363a91a80eb",
+          "monad": "0x701193374879131f923532987c7ef363a91a80eb",
+          "ethereum": "0x701193374879131f923532987c7ef363a91a80eb",
+          "base": "0x701193374879131f923532987c7ef363a91a80eb",
+          "robinhood": "0x701193374879131f923532987c7ef363a91a80eb"
+        },
+        "issuer_details": {
+          "id": "anchored-ecosystem",
+          "name": "Anchored Capital Ltd (BVI)"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "nvidia-stove-tokenized-stock",
+        "symbol": "nvdas",
+        "name": "NVIDIA (Stove Tokenized Stock)",
+        "platforms": {
+          "arbitrum-one": "0x55e9e4b5e3c46e828b9f25f334a2bcdfb1e2ac2b",
+          "binance-smart-chain": "0x20cf06bc1af43a7299936d4dfd0a71ad874ce171",
+          "pharos": "0x3c990b40b93b9fe40c0bfff1e50ef1df99e1139c"
+        },
+        "issuer_details": {
+          "id": "stove-ecosystem",
+          "name": "Stove Finance"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      }
+    ],
+    "tokenized_market_data": {
+      "current_price": 141.34767804640512,
+      "market_cap": 381155057.58468175,
+      "total_volume": 134044743.03190567,
+      "high_24h": 142.1872853015186,
+      "low_24h": 132.5096171908246,
+      "price_change_24h": 8.328169811116169,
+      "price_change_percentage_24h": 6.26086,
+      "market_cap_change_24h": 21683511.88543892,
+      "market_cap_change_percentage_24h": 6.03205,
+      "last_updated": "2026-12-06T19:17:50Z",
+      "price_change_percentage_1h_in_currency": 0.72877,
+      "price_change_percentage_24h_in_currency": 6.26086,
+      "price_change_percentage_7d_in_currency": -6.85513,
+      "price_change_percentage_14d_in_currency": 6.69691,
+      "price_change_percentage_30d_in_currency": -24.56867,
+      "price_change_percentage_200d_in_currency": -36.15612,
+      "price_change_percentage_1y_in_currency": -22.34379
+    },
+    "perps_market_data": {
+      "volume_24h": 2656705485.5093813,
+      "open_interest_24h": 929085075.7845064
+    },
+    "last_updated": "2026-12-06T19:17:50Z"
+  },
+  {
+    "id": "circle-internet-group",
+    "symbol": "crcl",
+    "name": "Circle Internet Group",
+    "asset_type": "stock",
+    "image": {
+      "thumb": "https://coin-images.coingecko.com/coins/images/102173742/thumb/circle-internet-group-tokenized-bStocks-crclb.png?1781196448",
+      "small": "https://coin-images.coingecko.com/coins/images/102173742/small/circle-internet-group-tokenized-bStocks-crclb.png?1781196448",
+      "large": "https://coin-images.coingecko.com/coins/images/102173742/large/circle-internet-group-tokenized-bStocks-crclb.png?1781196448"
+    },
+    "web_slug": "circle-internet-group",
+    "tokens": [
+      {
+        "id": "circle-internet-group-bstock",
+        "symbol": "crclb",
+        "name": "Circle Internet Group (bStocks Tokenized Stock)",
+        "platforms": {
+          "binance-smart-chain": "0x80f3d493ebce97e343c53d29a137942416b4ffc0"
+        },
+        "issuer_details": {
+          "id": "bstocks-ecosystem",
+          "name": "BTech Holdings Limited"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "circle-xstock",
+        "symbol": "crclx",
+        "name": "Circle xStock",
+        "platforms": {
+          "solana": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+          "ethereum": "0xfebded1b0986a8ee107f5ab1a1c5a813491deceb",
+          "binance-smart-chain": "0xfebded1b0986a8ee107f5ab1a1c5a813491deceb",
+          "arbitrum-one": "0xfebded1b0986a8ee107f5ab1a1c5a813491deceb"
+        },
+        "issuer_details": {
+          "id": "xstocks-ecosystem",
+          "name": "xStocks"
+        },
+        "perps_market_data": {
+          "volume_24h": 8951329.498796023,
+          "open_interest_24h": 572233.8270138619
+        }
+      },
+      {
+        "id": "circle-internet-group-ondo-tokenized-stock",
+        "symbol": "crclon",
+        "name": "Circle Internet Group (Ondo Tokenized Stock)",
+        "platforms": {
+          "ethereum": "0x3632dea96a953c11dac2f00b4a05a32cd1063fae",
+          "binance-smart-chain": "0x992879cd8ce0c312d98648875b5a8d6d042cbf34",
+          "hyperevm": "0x13a81c5e8b4ab05fc721dff7ba95e250b29458f8",
+          "solana": "6xHEyem9hmkGtVq6XGCiQUGpPsHBaoYuYdFNZa5ondo",
+          "robinhood": "0x369c4748e98c153e9b7adebc3e71e9e2a5f60dc0"
+        },
+        "issuer_details": {
+          "id": "ondo-tokenized-assets",
+          "name": "Ondo Finance"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "circle-internet-group-robinhood-tokenized-stock",
+        "symbol": "crcl",
+        "name": "Circle Internet Group • Robinhood Token",
+        "platforms": {
+          "robinhood": "0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5"
+        },
+        "issuer_details": {
+          "id": "robinhood-chain-stocks-ecosystem",
+          "name": "Robinhood Assets (Jersey) Limited"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "circle-rstock-2",
+        "symbol": "rcrcl",
+        "name": "Circle Internet Group Tokenized Stock (Reality)",
+        "platforms": {
+          "arbitrum-one": "0x861a85a78c371bc0a02675bbe00a4cbc0826b421",
+          "morph-l2": "0x4413dc75387e63a46a0a77307e884164427797c3"
+        },
+        "issuer_details": {
+          "id": "reality-ecosystem",
+          "name": "Reality"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "wrapped-circle-xstock",
+        "symbol": "wcrclx",
+        "name": "Wrapped Circle xStock",
+        "platforms": {
+          "x-layer": "0xb11134f14d5b94db60d4599dfdc3bf1bba2150e8",
+          "mantle": "0xa90872aca656ebe47bdebf3b19ec9dd9c5adc7f8"
+        },
+        "issuer_details": {
+          "id": "xstocks-ecosystem",
+          "name": "xStocks"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "circle-internet-group-inc-coinbase-tokenized-stock",
+        "symbol": "crclc",
+        "name": "Circle Internet Group Inc. (Coinbase Tokenized Stock)",
+        "platforms": {
+          "base": "0xb20000000000000000000019f6e7c675b73c2e4d"
+        },
+        "issuer_details": {
+          "id": "coinbase-ecosystem",
+          "name": "Coinbase"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "circle-internet-group-securitize-tokenized-stock",
+        "symbol": "crcl",
+        "name": "Circle Internet Group (Securitize Tokenized Stock)",
+        "platforms": {
+          "solana": "8NxJNxfZKW2ST1ZmNbthRoHbXB9yB4Gi7V7vVV3KH38h"
+        },
+        "issuer_details": {
+          "id": "securitize-ecosystem",
+          "name": "Securitize"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "circle-internet-group-dinari-tokenized-stock",
+        "symbol": "crcl",
+        "name": "Circle Internet Group (Dinari Tokenized Stock)",
+        "platforms": {
+          "ethereum": "0x2ebbd389bf504fa9f0600361ef70c15eb62cc93b",
+          "base": "0xfee9bee35fa54bf037ea3b49a6c791b989172dd0",
+          "arbitrum-one": "0x3135d4565d34fb4a08fe0a1871bd56e0c987ceb0",
+          "avalanche": "0x2ebbd389bf504fa9f0600361ef70c15eb62cc93b"
+        },
+        "issuer_details": {
+          "id": "dinari-ecosystem",
+          "name": "Dinari"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "circle-astock",
+        "symbol": "acrcl",
+        "name": "Circle aStock",
+        "platforms": {
+          "arbitrum-one": "0x72e4f625b68f8d7a08dfb5a88065d6bb90052098",
+          "monad": "0x72e4f625b68f8d7a08dfb5a88065d6bb90052098",
+          "ethereum": "0x72e4f625b68f8d7a08dfb5a88065d6bb90052098",
+          "base": "0x72e4f625b68f8d7a08dfb5a88065d6bb90052098",
+          "robinhood": "0x72e4f625b68f8d7a08dfb5a88065d6bb90052098",
+          "binance-smart-chain": "0x72e4f625b68f8d7a08dfb5a88065d6bb90052098"
+        },
+        "issuer_details": {
+          "id": "anchored-ecosystem",
+          "name": "Anchored Capital Ltd (BVI)"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "circle-stove-tokenized-stock",
+        "symbol": "crcls",
+        "name": "Circle (Stove Tokenized Stock)",
+        "platforms": {
+          "arbitrum-one": "0xbe3195d042402bdcebe857c73b7fe2c0976211e8",
+          "binance-smart-chain": "0x7a6d1b1eeee5afbdb204299bea53ca5a5a081e0c",
+          "pharos": "0x07f5e9c5bbea38cd701424b4fba2e999a52fb443"
+        },
+        "issuer_details": {
+          "id": "stove-ecosystem",
+          "name": "Stove Finance"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "circle-internet-group-backpack-securities",
+        "symbol": "crcl",
+        "name": "Circle Internet Group (Backpack Securities)",
+        "platforms": {
+          "solana": "CRCL4kkDNmBCRjfrKJGqSnx7UsboEnjFpTTEvs5KmNmi"
+        },
+        "issuer_details": {
+          "id": "backpack-securities-ecosystem",
+          "name": "Backpack Securities"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      }
+    ],
+    "tokenized_market_data": {
+      "current_price": 44.44646106136107,
+      "market_cap": 280313265.15569437,
+      "total_volume": 41897363.47897754,
+      "high_24h": 45.70658391249491,
+      "low_24h": 41.269807208714795,
+      "price_change_24h": 2.801322200618543,
+      "price_change_percentage_24h": 6.72665,
+      "market_cap_change_24h": 16082038.101305455,
+      "market_cap_change_percentage_24h": 6.08635,
+      "last_updated": "2026-12-06T19:17:50Z",
+      "price_change_percentage_1h_in_currency": 0.34969,
+      "price_change_percentage_24h_in_currency": 6.72665,
+      "price_change_percentage_7d_in_currency": -12.15387,
+      "price_change_percentage_14d_in_currency": -11.37322,
+      "price_change_percentage_30d_in_currency": -34.17745,
+      "price_change_percentage_200d_in_currency": -59.94933,
+      "price_change_percentage_1y_in_currency": -47.90403
+    },
+    "perps_market_data": {
+      "volume_24h": 490886966.5317827,
+      "open_interest_24h": 256405980.92262998
+    },
+    "last_updated": "2026-12-06T19:17:50Z"
+  },
+  {
+    "id": "spacex",
+    "symbol": "spcx",
+    "name": "SpaceX",
+    "asset_type": "stock",
+    "image": {
+      "thumb": "https://coin-images.coingecko.com/coins/images/102173888/thumb/bstocks_spacex.png?1781280362",
+      "small": "https://coin-images.coingecko.com/coins/images/102173888/small/bstocks_spacex.png?1781280362",
+      "large": "https://coin-images.coingecko.com/coins/images/102173888/large/bstocks_spacex.png?1781280362"
+    },
+    "web_slug": "spacex",
+    "tokens": [
+      {
+        "id": "spacex-bstocks-tokenized-stock",
+        "symbol": "spcxb",
+        "name": "SpaceX (bStocks Tokenized Stock)",
+        "platforms": {
+          "binance-smart-chain": "0xbe9d156892e55e7154bcd3cb0fea677f9d3103e1"
+        },
+        "issuer_details": {
+          "id": "bstocks-ecosystem",
+          "name": "BTech Holdings Limited"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "spacex-xstocks",
+        "symbol": "spcxx",
+        "name": "SpaceX xStock",
+        "platforms": {
+          "ethereum": "0x68fa48b1c2fe52b3d776e1953e0e782b5044ce28",
+          "mantle": "0x68fa48b1c2fe52b3d776e1953e0e782b5044ce28",
+          "binance-smart-chain": "0x68fa48b1c2fe52b3d776e1953e0e782b5044ce28",
+          "solana": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+          "arbitrum-one": "0x68fa48b1c2fe52b3d776e1953e0e782b5044ce28"
+        },
+        "issuer_details": {
+          "id": "xstocks-ecosystem",
+          "name": "xStocks"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "spacex-reality-protocol",
+        "symbol": "rspcx",
+        "name": "SpaceX Tokenized Stock (Reality)",
+        "platforms": {
+          "arbitrum-one": "0x5181b7dd097b42d7787ee78efab86f43d4e12f44"
+        },
+        "issuer_details": {
+          "id": "reality-ecosystem",
+          "name": "Reality"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "spacex-ondo-tokenized-stock",
+        "symbol": "spcxon",
+        "name": "SpaceX (Ondo Tokenized Stock)",
+        "platforms": {
+          "ethereum": "0xc9eef266834730340a55b6cc24621b31baf55581",
+          "binance-smart-chain": "0xd0a58bc9d88d3ff48c0294cb7e45937d0e41a928",
+          "solana": "wzAyQTorWyoVXuJKj2x8EqKEGJpS13z6EWE9z5Aondo",
+          "robinhood": "0x9b8294f24453379aa87c807ab82bf1d5722153fc"
+        },
+        "issuer_details": {
+          "id": "ondo-tokenized-assets",
+          "name": "Ondo Finance"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "spacex-robinhood-tokenized-stock",
+        "symbol": "spcx",
+        "name": "SpaceX • Robinhood Token",
+        "platforms": {
+          "robinhood": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea"
+        },
+        "issuer_details": {
+          "id": "robinhood-chain-stocks-ecosystem",
+          "name": "Robinhood Assets (Jersey) Limited"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "spacex-backpack-securities",
+        "symbol": "spcx",
+        "name": "SpaceX (Backpack Securities)",
+        "platforms": {
+          "solana": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb"
+        },
+        "issuer_details": {
+          "id": "backpack-securities-ecosystem",
+          "name": "Backpack Securities"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "spacex-coinbase-tokenized-stock",
+        "symbol": "spcxc",
+        "name": "SpaceX (Coinbase Tokenized Stock)",
+        "platforms": {
+          "base": "0xb2000000000000000000007b9fcbd005511acbd5"
+        },
+        "issuer_details": {
+          "id": "coinbase-ecosystem",
+          "name": "Coinbase"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "wrapped-spacex-xstock",
+        "symbol": "wspcxx",
+        "name": "Wrapped SpaceX xStock",
+        "platforms": {
+          "x-layer": "0x8e2eed8b8b5e13ea7bf38e50d7821d2c57309072",
+          "monad": "0x8e2eed8b8b5e13ea7bf38e50d7821d2c57309072"
+        },
+        "issuer_details": {
+          "id": "xstocks-ecosystem",
+          "name": "xStocks"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "space-exploration-technologies-securitize-tokenized-stock",
+        "symbol": "spcx",
+        "name": "Space Exploration Technologies (Securitize Tokenized Stock)",
+        "platforms": {
+          "solana": "CkZoZ5vu2uuayHzJgavBjARyEeGrTMWMmbbt867jAFrj"
+        },
+        "issuer_details": {
+          "id": "securitize-ecosystem",
+          "name": "Securitize"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "spacex-st0x-tokenized-stock",
+        "symbol": "wtspcx",
+        "name": "SpaceX (ST0x Tokenized Stock)",
+        "platforms": {
+          "base": "0x19f89aaef8a93f38a974beca9776f09ab844887f"
+        },
+        "issuer_details": {
+          "id": "st0x-ecosystem",
+          "name": "ST0x"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "spacex-anchored-tokenized-stock",
+        "symbol": "aspcx",
+        "name": "SpaceX (Anchored Tokenized Stock)",
+        "platforms": {
+          "arbitrum-one": "0x12473790e09d415abac7441401f7abec64fa959c",
+          "ethereum": "0x12473790e09d415abac7441401f7abec64fa959c",
+          "base": "0x12473790e09d415abac7441401f7abec64fa959c",
+          "monad": "0x12473790e09d415abac7441401f7abec64fa959c",
+          "robinhood": "0x12473790e09d415abac7441401f7abec64fa959c",
+          "binance-smart-chain": "0x12473790e09d415abac7441401f7abec64fa959c"
+        },
+        "issuer_details": {
+          "id": "anchored-ecosystem",
+          "name": "Anchored Capital Ltd (BVI)"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "space-exploration-technologies-dinari-tokenized-stock",
+        "symbol": "spcx",
+        "name": "Space Exploration Technologies (Dinari Tokenized Stock)",
+        "platforms": {
+          "ethereum": "0x9b4db2271eb1fa0aee1aba7ed55e51c38ce514a3",
+          "hyperliquid": "0x4f49b5f025c969501c6a350f984e1725",
+          "base": "0x9b4db2271eb1fa0aee1aba7ed55e51c38ce514a3",
+          "arbitrum-one": "0x9b4db2271eb1fa0aee1aba7ed55e51c38ce514a3",
+          "avalanche": "0x9b4db2271eb1fa0aee1aba7ed55e51c38ce514a3",
+          "hyperevm": "0x9b4db2271eb1fa0aee1aba7ed55e51c38ce514a3"
+        },
+        "issuer_details": {
+          "id": "dinari-ecosystem",
+          "name": "Dinari"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "spacex-stove-tokenized-stock",
+        "symbol": "spcxs",
+        "name": "SpaceX (Stove Tokenized Stock)",
+        "platforms": {
+          "arbitrum-one": "0x349b2a95fea36e8ec786e7b5a79d531a5b567834",
+          "binance-smart-chain": "0xedfe5a04ebfdc7da8931e915b2402b7e020689bf",
+          "pharos": "0xf9d3b3183a972abfd213404e8411f961e41b2571"
+        },
+        "issuer_details": {
+          "id": "stove-ecosystem",
+          "name": "Stove Finance"
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      },
+      {
+        "id": "spacex-eqx-tokenized-stock",
+        "symbol": "eqspcx",
+        "name": "SpaceX (EQX Tokenized Stock)",
+        "platforms": {
+          "hyperliquid": "0x112d84b7a42e962197fac264c83a982c",
+          "hyperevm": "0xf115ff708a795cd0e06531dec57ed716138be8bd"
+        },
+        "issuer_details": {
+          "id": "eqx-ecosystem",
+          "name": "EQX SPC Ltd."
+        },
+        "perps_market_data": {
+          "volume_24h": null,
+          "open_interest_24h": null
+        }
+      }
+    ],
+    "tokenized_market_data": {
+      "current_price": 133.8367114589385,
+      "market_cap": 257013022.70378563,
+      "total_volume": 28316487.923577964,
+      "high_24h": 134.2265154069613,
+      "low_24h": 131.42772486679195,
+      "price_change_24h": 1.7642135019663954,
+      "price_change_percentage_24h": 1.33579,
+      "market_cap_change_24h": 2555309.9391647577,
+      "market_cap_change_percentage_24h": 1.00422,
+      "last_updated": "2026-12-06T19:17:50Z",
+      "price_change_percentage_1h_in_currency": 0.08096,
+      "price_change_percentage_24h_in_currency": 1.33579,
+      "price_change_percentage_7d_in_currency": 0.17792,
+      "price_change_percentage_14d_in_currency": 2.43745,
+      "price_change_percentage_30d_in_currency": 0.63383,
+      "price_change_percentage_200d_in_currency": null,
+      "price_change_percentage_1y_in_currency": null
+    },
+    "perps_market_data": {
+      "volume_24h": 529779095.8536905,
+      "open_interest_24h": 936740442.2771088
+    },
+    "last_updated": "2026-12-06T19:17:50Z"
+  }
+]
