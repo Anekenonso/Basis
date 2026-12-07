@@ -30,6 +30,13 @@ function loadLocalEnv() {
 
 loadLocalEnv();
 
+function readJsonOrDefault<T>(filePath: string, fallback: T): T {
+  if (!fs.existsSync(filePath)) return fallback;
+  const raw = fs.readFileSync(filePath, "utf8").trim();
+  if (!raw) return fallback;
+  return JSON.parse(raw) as T;
+}
+
 async function main() {
   const nowSec = Math.floor(Date.now() / 1000);
   const nowDate = new Date(nowSec * 1000);
@@ -38,12 +45,8 @@ async function main() {
 
   const prevSnapshotPath = path.join(dataDir, "snapshot.json");
   const prevTapePath = path.join(dataDir, "tape.json");
-  const prevSnapshot: Snapshot | null = fs.existsSync(prevSnapshotPath)
-    ? JSON.parse(fs.readFileSync(prevSnapshotPath, "utf8"))
-    : null;
-  const prevTape: Tape = fs.existsSync(prevTapePath)
-    ? JSON.parse(fs.readFileSync(prevTapePath, "utf8"))
-    : { v: 1, rows: [] };
+  const prevSnapshot = readJsonOrDefault<Snapshot | null>(prevSnapshotPath, null);
+  const prevTape = readJsonOrDefault<Tape>(prevTapePath, { v: 1, rows: [] });
 
   const universe = loadUniverseTokens();
   if (universe.length === 0) {

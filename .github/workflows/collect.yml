@@ -24,7 +24,11 @@ jobs:
         run: |
           mkdir -p data
           git fetch origin data --depth=1 || true
-          for f in snapshot.json tape.json; do git show origin/data:$f > data/$f 2>/dev/null || true; done
+          for f in snapshot.json tape.json; do
+            if git cat-file -e "origin/data:$f" 2>/dev/null; then
+              git show "origin/data:$f" > "data/$f"
+            fi
+          done
       - name: Collect
         env:
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
