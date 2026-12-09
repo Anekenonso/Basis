@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { cacheLife } from "next/cache";
 import path from "node:path";
 import { CONFIG } from "./config";
 import type { Snapshot, Tape, UnitStatus, UniverseToken } from "./types";
@@ -47,6 +48,8 @@ function readJsonIfExists<T>(filePath: string): T | null {
 }
 
 export async function loadSnapshot(): Promise<{ snapshot: Snapshot; source: "remote" | "local" | "seed"; fallbackNotice: string | null }> {
+  "use cache";
+  cacheLife("minutes");
   if (CONFIG.dataSource === "remote" && CONFIG.snapshotRemoteUrl) {
     try {
       const res = await fetch(CONFIG.snapshotRemoteUrl, { next: { revalidate: 60 } });
