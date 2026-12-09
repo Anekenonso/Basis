@@ -18,6 +18,10 @@
   --destructive: #ef4444;
   --ring: #ffd700;
   --radius: 0.75rem;
+  --radius-sm: calc(var(--radius) - 0.25rem);
+  --radius-md: calc(var(--radius) - 0.125rem);
+  --radius-lg: var(--radius);
+  --radius-inner: calc(var(--radius) - 0.25rem);
   --perspective: 1000px;
 }
 
@@ -154,3 +158,29 @@ html {
   background-size: 200% 100%;
   animation: shimmer 1.4s infinite;
 }
+/* Focus-visible polish */
+*:focus-visible {
+ outline: 2px solid var(--ring);
+ outline-offset: 2px;
+}
+
+button, a, [role="button"] {
+ transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+button:hover, [role="button"]:hover {
+ transform: translateY(-1px);
+}
+
+/* Nested radius: inner = outer - padding */
+.nested-radius {
+ border-radius: var(--radius-inner);
+}
+
+/* FAQ accordion smooth expand */
+details.group > summary { transition: color 0.15s ease; }
+details.group[open] > p {
+ animation: fade-up 0.3s ease-out both;
+}
+
+summary::-webkit-details-marker { display: none; }

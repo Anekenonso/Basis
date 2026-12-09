@@ -174,10 +174,13 @@ export default function LandingPage() {
           </h2>
           <div className="space-y-4">
             {faq.map((f) => (
-              <div key={f.q} className="rounded-2xl border border-border bg-card p-6">
-                <h3 className="font-semibold mb-2">{f.q}</h3>
+              <details key={f.q} className="group rounded-2xl border border-border bg-card p-6">
+                <summary className="cursor-pointer list-none font-semibold mb-2 select-none">
+                  {f.q}
+                  <span className="ml-auto text-muted-foreground transition-transform group-open:rotate-45">+</span>
+                </summary>
                 <p className="text-sm text-muted-foreground">{f.a}</p>
-              </div>
+              </details>
             ))}
           </div>
         </section>
