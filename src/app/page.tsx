@@ -1,13 +1,5 @@
 import Link from "next/link";
 
-const tiles = [
-  { href: "/radar", title: "Radar", desc: "Executable basis across issuers, with state and grade." },
-  { href: "/asset/NVDA", title: "Asset", desc: "Compare issuers at your size, cheapest marked." },
-  { href: "/wallet", title: "Wallet Exit", desc: "What your holdings would clear at today." },
-  { href: "/coverage", title: "Coverage", desc: "Excluded tokens and the reasons." },
-  { href: "/methodology", title: "Methodology", desc: "Formulas, states, grades, limits." },
-];
-
 export default function WelcomePage() {
   return (
     <div className="space-y-10">
@@ -27,14 +19,6 @@ export default function WelcomePage() {
         </Link>
       </section>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {tiles.map((t) => (
-          <Link key={t.href} href={t.href} className="card-3d p-6 block hover:scale-[1.02] transition-transform">
-            <h2 className="text-lg font-semibold text-foreground mb-1">{t.title}</h2>
-            <p className="text-sm text-muted-foreground">{t.desc}</p>
-          </Link>
-        ))}
-      </div>
     </div>
   );
 }
