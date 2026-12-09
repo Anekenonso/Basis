@@ -37,14 +37,14 @@ export default async function SharePage({
 
   return (
     <div className="max-w-xl mx-auto space-y-6">
-      <div className="rounded-2xl border border-slate-700 bg-[#111822] p-6 space-y-4">
+      <div className="rounded-2xl border border-border bg-[#111822] p-6 space-y-4">
         <div className="flex items-center justify-between">
           <div>
-            <div className="text-xs text-slate-400 uppercase tracking-wider">Basis Share Card</div>
-            <h1 className="text-2xl font-bold text-white mt-1">
+            <div className="text-xs text-muted-foreground uppercase tracking-wider">Basis Share Card</div>
+            <h1 className="text-2xl font-bold text-foreground mt-1">
               {tok.symbol} · ${notional.toLocaleString("en-US")}
             </h1>
-            <p className="text-xs text-slate-400">
+            <p className="text-xs text-muted-foreground">
               {tok.issuerName} · Underlying {tok.ticker}
             </p>
           </div>
@@ -54,18 +54,18 @@ export default async function SharePage({
           </div>
         </div>
 
-        <div className="grid grid-cols-2 gap-4 pt-2 border-t border-slate-800 text-sm">
+        <div className="grid grid-cols-2 gap-4 pt-2 border-t border-border text-sm">
           <div>
-            <div className="text-xs text-slate-400">Buy Cost ($10K ref)</div>
+            <div className="text-xs text-muted-foreground">Buy Cost ($10K ref)</div>
             <div className="mt-1"><BpsCell bps={tok.exec?.buyCostBps} /></div>
           </div>
           <div>
-            <div className="text-xs text-slate-400">Round Trip ($10K ref)</div>
+            <div className="text-xs text-muted-foreground">Round Trip ($10K ref)</div>
             <div className="mt-1"><BpsCell bps={tok.exec?.roundTripBps} /></div>
           </div>
         </div>
 
-        <div className="pt-3 border-t border-slate-800 text-xs text-slate-400 flex items-center justify-between">
+        <div className="pt-3 border-t border-border text-xs text-muted-foreground flex items-center justify-between">
           <span>Snapshot: {new Date(snapshot.updated * 1000).toISOString().replace("T", " ").slice(0, 16)} UTC</span>
           <span>CoinGecko · Finnhub · Jupiter</span>
         </div>
@@ -75,7 +75,7 @@ export default async function SharePage({
         <Link href={`/ticket/${tok.mint}`} className="text-sky-400 hover:underline">
           Open Live Ticket →
         </Link>
-        <Link href="/" className="text-slate-400 hover:text-white">
+        <Link href="/" className="text-muted-foreground hover:text-foreground">
           Back to Radar
         </Link>
       </div>

@@ -55,7 +55,7 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <div className="flex items-center gap-3 flex-wrap">
-            <h1 className="text-2xl font-semibold text-white">{data.token.symbol}</h1>
+            <h1 className="text-2xl font-semibold text-foreground">{data.token.symbol}</h1>
             <StateChip state={data.state} />
             <GradeChip grade={data.grade} />
             <Link
@@ -65,7 +65,7 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
               Compare {data.token.ticker} issuers →
             </Link>
           </div>
-          <p className="text-sm text-slate-400 mt-1">
+          <p className="text-sm text-muted-foreground mt-1">
             {data.token.issuerName} · Mint <code className="font-mono text-xs">{data.token.mint}</code>
           </p>
         </div>
@@ -75,7 +75,7 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
             className={`px-2.5 py-1 rounded border font-mono ${
               isExpired
                 ? "border-rose-500/40 bg-rose-500/10 text-rose-300"
-                : "border-slate-700 bg-slate-800/80 text-slate-300"
+                : "border-border bg-card text-muted-foreground"
             }`}
           >
             Quote age: {ageSec}s {isExpired ? "(expired — refetch)" : ""}
@@ -84,13 +84,13 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
             type="button"
             onClick={() => refresh(tol)}
             disabled={loading}
-            className="px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 disabled:opacity-50 text-white font-medium transition-colors"
+            className="px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 disabled:opacity-50 text-foreground font-medium transition-colors"
           >
             {loading ? "Quoting..." : "Refresh Quotes"}
           </button>
           <Link
             href={`/share/${encodeURIComponent(data.token.symbol)}/10000`}
-            className="px-3 py-1.5 rounded border border-slate-700 bg-slate-800 hover:bg-slate-700 text-slate-200 font-medium"
+            className="px-3 py-1.5 rounded border border-border bg-card hover:bg-muted text-foreground font-medium"
           >
             Share Card
           </Link>
@@ -98,7 +98,7 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
       </div>
 
       {data.notes.length > 0 && (
-        <div className="rounded-lg border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-xs text-amber-200 space-y-1">
+        <div className="rounded-lg border border-primary/30 bg-primary/10 px-4 py-2.5 text-xs text-primary space-y-1">
           {data.notes.map((n, i) => (
             <p key={i}>{n}</p>
           ))}
@@ -107,28 +107,28 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
 
       {/* Summary Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <div className="rounded-xl border border-slate-800 bg-[#111822] p-4">
-          <div className="text-xs text-slate-400">Mid Gap vs Reference</div>
+        <div className="rounded-xl border border-border bg-[#111822] p-4">
+          <div className="text-xs text-muted-foreground">Mid Gap vs Reference</div>
           <div className="mt-1 text-lg">
             <BpsCell bps={data.rawBasisBps} showDirection />
           </div>
         </div>
-        <div className="rounded-xl border border-slate-800 bg-[#111822] p-4">
-          <div className="text-xs text-slate-400">Usable Depth (T = {tol} bps)</div>
-          <div className="mt-1 text-lg font-mono font-semibold text-white">
+        <div className="rounded-xl border border-border bg-[#111822] p-4">
+          <div className="text-xs text-muted-foreground">Usable Depth (T = {tol} bps)</div>
+          <div className="mt-1 text-lg font-mono font-semibold text-foreground">
             {data.usableDepth.label}
           </div>
         </div>
-        <div className="rounded-xl border border-slate-800 bg-[#111822] p-4">
-          <div className="text-xs text-slate-400">Pool Reserve / 24h Vol</div>
-          <div className="mt-1 text-lg font-mono text-white">
+        <div className="rounded-xl border border-border bg-[#111822] p-4">
+          <div className="text-xs text-muted-foreground">Pool Reserve / 24h Vol</div>
+          <div className="mt-1 text-lg font-mono text-foreground">
             {formatUsdCompact(data.reserveUsd)}{" "}
-            <span className="text-xs text-slate-400">/ {formatUsdCompact(data.vol24Usd)}</span>
+            <span className="text-xs text-muted-foreground">/ {formatUsdCompact(data.vol24Usd)}</span>
           </div>
         </div>
-        <div className="rounded-xl border border-slate-800 bg-[#111822] p-4">
-          <div className="text-xs text-slate-400">Historical Gap Z-Score</div>
-          <div className="mt-1 text-sm font-mono text-slate-200">
+        <div className="rounded-xl border border-border bg-[#111822] p-4">
+          <div className="text-xs text-muted-foreground">Historical Gap Z-Score</div>
+          <div className="mt-1 text-sm font-mono text-foreground">
             {data.zScore.z !== null
               ? `z = ${data.zScore.z.toFixed(2)} (n=${data.zScore.n}) — ${data.zScore.label}`
               : `${data.zScore.label} (n=${data.zScore.n}/30)`}
@@ -138,7 +138,7 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
 
       {/* Tolerance Selector */}
       <div className="flex flex-wrap items-center gap-2 text-xs">
-        <span className="text-slate-400">Round-trip tolerance (T):</span>
+        <span className="text-muted-foreground">Round-trip tolerance (T):</span>
         {TOLERANCE_OPTIONS.map((opt) => (
           <button
             key={opt}
@@ -150,7 +150,7 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
             className={`px-2.5 py-1 rounded border font-mono transition-colors ${
               tol === opt
                 ? "border-sky-500 bg-sky-500/20 text-sky-300"
-                : "border-slate-700 bg-slate-900 text-slate-300 hover:bg-slate-800"
+                : "border-border bg-background text-muted-foreground hover:bg-card"
             }`}
           >
             {opt} bps
@@ -159,16 +159,16 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
       </div>
 
       {/* Ladder Table */}
-      <section className="rounded-xl border border-slate-800 bg-[#111822] overflow-hidden">
-        <div className="px-4 py-3 border-b border-slate-800">
-          <h2 className="text-sm font-semibold text-white">Executable Size Ladder (Jupiter v1)</h2>
-          <p className="text-xs text-slate-400">
+      <section className="rounded-xl border border-border bg-[#111822] overflow-hidden">
+        <div className="px-4 py-3 border-b border-border">
+          <h2 className="text-sm font-semibold text-foreground">Executable Size Ladder (Jupiter v1)</h2>
+          <p className="text-xs text-muted-foreground">
             Simulated at slippageBps = 50; figures use quoted output amounts.
           </p>
         </div>
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs whitespace-nowrap">
-            <thead className="bg-[#0d131b] text-slate-400 border-b border-slate-800">
+            <thead className="bg-background text-muted-foreground border-b border-border">
               <tr>
                 <th className="px-4 py-2.5 font-medium">Notional</th>
                 <th className="px-3 py-2.5 font-medium">Buy Cost</th>
@@ -181,7 +181,7 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
             <tbody className="divide-y divide-slate-800/70">
               {data.ladder.map((row) => (
                 <tr key={row.n}>
-                  <td className="px-4 py-3 font-mono font-medium text-white">
+                  <td className="px-4 py-3 font-mono font-medium text-foreground">
                     ${row.n.toLocaleString("en-US")}
                   </td>
                   {row.routeOk ? (
@@ -195,15 +195,15 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
                       <td className="px-3 py-3">
                         <BpsCell bps={row.roundTripBps} />
                       </td>
-                      <td className="px-3 py-3 font-mono text-slate-300">
+                      <td className="px-3 py-3 font-mono text-muted-foreground">
                         {row.priceImpactPct !== null ? `${(row.priceImpactPct * 100).toFixed(3)}%` : "—"}
                       </td>
-                      <td className="px-4 py-3 text-slate-400">
+                      <td className="px-4 py-3 text-muted-foreground">
                         {row.routeDexes.join(" → ") || "—"}
                       </td>
                     </>
                   ) : (
-                    <td colSpan={5} className="px-3 py-3 text-slate-400">
+                    <td colSpan={5} className="px-3 py-3 text-muted-foreground">
                       {row.note ?? "not executable via the aggregator right now"}
                     </td>
                   )}
@@ -215,8 +215,8 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
       </section>
 
       {/* Chart */}
-      <section className="rounded-xl border border-slate-800 bg-[#111822] p-4 space-y-3">
-        <h2 className="text-sm font-semibold text-white">Round-Trip Cost Curve vs Tolerance</h2>
+      <section className="rounded-xl border border-border bg-[#111822] p-4 space-y-3">
+        <h2 className="text-sm font-semibold text-foreground">Round-Trip Cost Curve vs Tolerance</h2>
         <div className="h-64 w-full">
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={chartData} margin={{ top: 10, right: 20, left: 0, bottom: 5 }}>
@@ -246,21 +246,21 @@ export function TicketClient({ initial }: { initial: TicketResponse }) {
       </section>
 
       {/* Grade Reasons & Risk Flags */}
-      <section className="rounded-xl border border-slate-800 bg-[#111822] p-4 grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+      <section className="rounded-xl border border-border bg-[#111822] p-4 grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
         <div>
-          <h3 className="font-semibold text-white mb-2">Grade {data.grade} Reasons</h3>
-          <ul className="list-disc pl-5 space-y-1 text-slate-300">
+          <h3 className="font-semibold text-foreground mb-2">Grade {data.grade} Reasons</h3>
+          <ul className="list-disc pl-5 space-y-1 text-muted-foreground">
             {data.reasons.map((r, i) => (
               <li key={i}>{r}</li>
             ))}
           </ul>
         </div>
         <div>
-          <h3 className="font-semibold text-white mb-2">Risk Flags</h3>
+          <h3 className="font-semibold text-foreground mb-2">Risk Flags</h3>
           {data.flags.length === 0 ? (
-            <p className="text-slate-400">No active risk flags.</p>
+            <p className="text-muted-foreground">No active risk flags.</p>
           ) : (
-            <ul className="list-disc pl-5 space-y-1 text-amber-200">
+            <ul className="list-disc pl-5 space-y-1 text-primary">
               {data.flags.map((f, i) => (
                 <li key={i}>{f}</li>
               ))}

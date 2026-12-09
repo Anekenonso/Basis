@@ -2,14 +2,14 @@ export default function MethodologyPage() {
   return (
     <div className="max-w-4xl space-y-8">
       <div>
-        <h1 className="text-2xl font-semibold text-white">Methodology &amp; Limits</h1>
-        <p className="text-sm text-slate-400 mt-1">
+        <h1 className="text-2xl font-semibold text-foreground">Methodology &amp; Limits</h1>
+        <p className="text-sm text-muted-foreground mt-1">
           Exact formulas, state rules, risk grades, and what Basis cannot see.
         </p>
       </div>
 
-      <section className="rounded-xl border border-slate-800 bg-[#111822] p-5 space-y-3 text-sm text-slate-300">
-        <h2 className="text-base font-semibold text-white">1. Basis &amp; Execution Formulas</h2>
+      <section className="rounded-xl border border-border bg-[#111822] p-5 space-y-3 text-sm text-muted-foreground">
+        <h2 className="text-base font-semibold text-foreground">1. Basis &amp; Execution Formulas</h2>
         <ul className="list-disc pl-5 space-y-1.5">
           <li>
             <strong>Raw mid gap:</strong> <code className="font-mono text-sky-300">rawBasisBps = (p_mid / p_ref - 1) * 10000</code>. Shown as a gap, never as guaranteed arbitrage.
@@ -29,8 +29,8 @@ export default function MethodologyPage() {
         </ul>
       </section>
 
-      <section className="rounded-xl border border-slate-800 bg-[#111822] p-5 space-y-3 text-sm text-slate-300">
-        <h2 className="text-base font-semibold text-white">2. Market States &amp; Quarantine</h2>
+      <section className="rounded-xl border border-border bg-[#111822] p-5 space-y-3 text-sm text-muted-foreground">
+        <h2 className="text-base font-semibold text-foreground">2. Market States &amp; Quarantine</h2>
         <ul className="list-disc pl-5 space-y-1.5">
           <li><strong>LIVE:</strong> Regular US session (09:30–16:00 ET via <code className="font-mono">America/New_York</code>), quote &amp; token age &lt;= 120s, verified 1:1 units, and <code className="font-mono">|rawBasisBps| &lt;= 500</code>.</li>
           <li><strong>INDICATIVE:</strong> Market closed, weekend, holiday, pre-market, or post-market. Compared against last regular close; never mixed into LIVE rankings.</li>
@@ -39,8 +39,8 @@ export default function MethodologyPage() {
         </ul>
       </section>
 
-      <section className="rounded-xl border border-slate-800 bg-[#111822] p-5 space-y-3 text-sm text-slate-300">
-        <h2 className="text-base font-semibold text-white">3. Risk Grades &amp; Unusual-Gap Z-Score</h2>
+      <section className="rounded-xl border border-border bg-[#111822] p-5 space-y-3 text-sm text-muted-foreground">
+        <h2 className="text-base font-semibold text-foreground">3. Risk Grades &amp; Unusual-Gap Z-Score</h2>
         <ul className="list-disc pl-5 space-y-1.5">
           <li><strong>Grade A:</strong> LIVE, verified units, <code className="font-mono">roundTripBps &lt;= 50</code>.</li>
           <li><strong>Grade B:</strong> LIVE, verified or adjusted units, <code className="font-mono">roundTripBps &lt;= 150</code>.</li>
@@ -50,8 +50,8 @@ export default function MethodologyPage() {
         </ul>
       </section>
 
-      <section className="rounded-xl border border-amber-500/30 bg-amber-500/5 p-5 space-y-3 text-sm text-slate-300">
-        <h2 className="text-base font-semibold text-amber-200">4. What We Cannot See</h2>
+      <section className="rounded-xl border border-primary/30 bg-primary/5 p-5 space-y-3 text-sm text-muted-foreground">
+        <h2 className="text-base font-semibold text-primary">4. What We Cannot See</h2>
         <ol className="list-decimal pl-5 space-y-1.5">
           <li>A quote is a simulation at one instant, not a guarantee of fill.</li>
           <li>Solana network/priority fees and any issuer mint or redeem fees are excluded.</li>

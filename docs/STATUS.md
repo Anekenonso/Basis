@@ -21,5 +21,6 @@ Last updated: 2026-12-06
 - `npm run verify`: `tsc --noEmit` (0 errors), `eslint` (0 errors), `vitest run` (10 files, 22 tests passed), `next build` (all 13 routes built cleanly).
 
 ## Next
-- Push `main` to GitHub, trigger the `collect` GitHub Actions workflow once to populate the `data` branch, and deploy to Vercel (with `DATA_SOURCE=remote` and `SNAPSHOT_REMOTE_URL` pointing to `raw.githubusercontent.com/.../data/snapshot.json`).
-- Capture live US-session screenshots/video during Mon 7 Dec – Fri 11 Dec regular session (14:30–21:00 UTC) and finalize README + submission.
+- Deploy to Vercel (DATA_SOURCE=remote, SNAPSHOT_REMOTE_URL -> raw.githubusercontent.com/.../data/snapshot.json); confirm deploys skip branch `data`.
+- Capture live US-session screenshots/GIFs + record demo video (Fri 11 Dec or Mon 14 Dec, 14:30-21:00 UTC).
+- Finalize README + submission; run secrets audit and red-team (file 08.5) before submit.

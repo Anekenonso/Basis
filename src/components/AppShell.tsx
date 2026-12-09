@@ -3,31 +3,31 @@ import Link from "next/link";
 export function AppShell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen flex flex-col">
-      <header className="border-b border-slate-800 bg-[#0d131b]/95 backdrop-blur sticky top-0 z-30">
+      <header className="border-b border-border bg-background/80 backdrop-blur sticky top-0 z-30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
           <div className="flex items-center gap-6">
-            <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight text-white">
-              <span className="inline-flex h-6 w-6 items-center justify-center rounded bg-emerald-500/20 text-emerald-400 font-mono text-xs border border-emerald-500/40">
+            <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight text-foreground">
+              <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-primary to-accent text-primary-foreground font-mono text-sm font-bold shadow-lg shadow-primary/30">
                 B
               </span>
-              <span>Basis</span>
+              <span className="text-primary">Basis</span>
             </Link>
-            <nav aria-label="Primary" className="flex items-center gap-4 text-sm text-slate-300">
-              <Link href="/" className="hover:text-white transition-colors">
+            <nav aria-label="Primary" className="flex items-center gap-4 text-sm text-muted-foreground">
+              <Link href="/" className="hover:text-foreground transition-colors">
                 Radar
               </Link>
-              <Link href="/wallet" className="hover:text-white transition-colors">
+              <Link href="/wallet" className="hover:text-foreground transition-colors">
                 Wallet Exit
               </Link>
-              <Link href="/coverage" className="hover:text-white transition-colors">
+              <Link href="/coverage" className="hover:text-foreground transition-colors">
                 Coverage
               </Link>
-              <Link href="/methodology" className="hover:text-white transition-colors">
+              <Link href="/methodology" className="hover:text-foreground transition-colors">
                 Methodology
               </Link>
             </nav>
           </div>
-          <div className="hidden sm:block text-xs text-slate-400">
+          <div className="hidden sm:block text-xs text-muted-foreground">
             Solana Tokenized Equities
           </div>
         </div>
@@ -37,7 +37,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         {children}
       </main>
 
-      <footer className="border-t border-slate-800 bg-[#0d131b] py-5 text-xs text-slate-400">
+      <footer className="border-t border-border bg-background py-5 text-xs text-muted-foreground">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           <p>
             Data by CoinGecko API · Derived basis &amp; US market state via Finnhub · Executable quotes via Jupiter

@@ -55,15 +55,15 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
     <div className="space-y-6">
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
-          <h1 className="text-2xl font-semibold text-white">Wallet Exit Check</h1>
-          <p className="text-sm text-slate-400 mt-1">
+          <h1 className="text-2xl font-semibold text-foreground">Wallet Exit Check</h1>
+          <p className="text-sm text-muted-foreground mt-1">
             Read-only check: no signatures, no transactions, no stored addresses. See what selling your tokenized stocks would clear in USDC right now.
           </p>
         </div>
         <WalletMultiButton />
       </div>
 
-      <div className="rounded-xl border border-slate-800 bg-[#111822] p-4 space-y-4">
+      <div className="rounded-xl border border-border bg-[#111822] p-4 space-y-4">
         <div className="flex flex-col sm:flex-row gap-3">
           <input
             type="text"
@@ -71,13 +71,13 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
             onChange={(e) => setAddressInput(e.target.value)}
             placeholder="Paste any public Solana address (base58)..."
             aria-label="Solana wallet address"
-            className="flex-1 rounded-lg border border-slate-700 bg-[#0d131b] px-3 py-2 text-sm font-mono text-white placeholder:text-slate-500 focus:outline-none focus:border-sky-500"
+            className="flex-1 rounded-lg border border-border bg-background px-3 py-2 text-sm font-mono text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-sky-500"
           />
           <button
             type="button"
             onClick={() => runScan(address, sellPct)}
             disabled={loading || !address.trim()}
-            className="px-4 py-2 rounded-lg bg-sky-600 hover:bg-sky-500 disabled:opacity-50 text-sm font-medium text-white transition-colors"
+            className="px-4 py-2 rounded-lg bg-sky-600 hover:bg-sky-500 disabled:opacity-50 text-sm font-medium text-foreground transition-colors"
           >
             {loading ? "Scanning..." : "Check my positions"}
           </button>
@@ -88,14 +88,14 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
               runScan(demoWallet, sellPct);
             }}
             disabled={loading}
-            className="px-4 py-2 rounded-lg border border-slate-700 bg-slate-800 hover:bg-slate-700 text-sm font-medium text-slate-200 transition-colors"
+            className="px-4 py-2 rounded-lg border border-border bg-card hover:bg-muted text-sm font-medium text-foreground transition-colors"
           >
             Try demo wallet
           </button>
         </div>
 
         <div className="flex flex-wrap items-center gap-2 text-xs">
-          <span className="text-slate-400">Exit simulation size:</span>
+          <span className="text-muted-foreground">Exit simulation size:</span>
           {([25, 50, 100] as const).map((pct) => (
             <button
               key={pct}
@@ -107,7 +107,7 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
               className={`px-2.5 py-1 rounded border font-mono ${
                 sellPct === pct
                   ? "border-sky-500 bg-sky-500/20 text-sky-300"
-                  : "border-slate-700 bg-slate-900 text-slate-300 hover:bg-slate-800"
+                  : "border-border bg-background text-muted-foreground hover:bg-card"
               }`}
             >
               Sell {pct}%
@@ -123,21 +123,21 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
       )}
 
       {result && !result.market.open && (
-        <div className="rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-xs text-amber-200">
+        <div className="rounded-xl border border-primary/40 bg-primary/10 px-4 py-3 text-xs text-primary">
           Market closed ({result.market.session}): exit gap figures are INDICATIVE against the last regular close.
         </div>
       )}
 
       {result && result.rows.length === 0 && (
-        <div className="rounded-xl border border-slate-800 bg-[#111822] p-8 text-center text-sm text-slate-400">
+        <div className="rounded-xl border border-border bg-[#111822] p-8 text-center text-sm text-muted-foreground">
           No tokenized stocks found in this wallet ({result.counts.held} other SPL/Token-2022 accounts scanned).
         </div>
       )}
 
       {result && result.rows.length > 0 && (
-        <section className="rounded-xl border border-slate-800 bg-[#111822] overflow-hidden">
-          <div className="px-4 py-3 border-b border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
-            <div className="text-slate-300">
+        <section className="rounded-xl border border-border bg-[#111822] overflow-hidden">
+          <div className="px-4 py-3 border-b border-border flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
+            <div className="text-muted-foreground">
               Showing <strong>{result.rows.length}</strong> in-scope holdings ({sellPct}% exit) ·{" "}
               {result.counts.dust} dust (&lt;$5) skipped ·{" "}
               {result.counts.held} total token accounts scanned
@@ -153,7 +153,7 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
           </div>
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs whitespace-nowrap">
-              <thead className="bg-[#0d131b] text-slate-400 border-b border-slate-800">
+              <thead className="bg-background text-muted-foreground border-b border-border">
                 <tr>
                   <th className="px-4 py-2.5 font-medium">Token / Issuer</th>
                   <th className="px-3 py-2.5 font-medium">Qty (UI scaled)</th>
@@ -167,18 +167,18 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
               </thead>
               <tbody className="divide-y divide-slate-800/70">
                 {sortedRows.map((r) => (
-                  <tr key={r.mint} className="hover:bg-slate-800/30">
+                  <tr key={r.mint} className="hover:bg-card">
                     <td className="px-4 py-3">
-                      <div className="font-semibold text-white">{r.symbol}</div>
-                      <div className="text-[11px] text-slate-400">{r.issuerName}</div>
+                      <div className="font-semibold text-foreground">{r.symbol}</div>
+                      <div className="text-[11px] text-muted-foreground">{r.issuerName}</div>
                     </td>
-                    <td className="px-3 py-3 font-mono tabular-nums text-slate-200">
+                    <td className="px-3 py-3 font-mono tabular-nums text-foreground">
                       {r.qty.toLocaleString("en-US", { maximumFractionDigits: 4 })}
                     </td>
-                    <td className="px-3 py-3 font-mono tabular-nums text-slate-300">
+                    <td className="px-3 py-3 font-mono tabular-nums text-muted-foreground">
                       {r.valueMidUsd !== null ? `$${r.valueMidUsd.toLocaleString("en-US", { maximumFractionDigits: 2 })}` : "—"}
                     </td>
-                    <td className="px-3 py-3 font-mono tabular-nums text-white font-medium">
+                    <td className="px-3 py-3 font-mono tabular-nums text-foreground font-medium">
                       {r.routeOk && r.exitUsd !== null
                         ? `$${r.exitUsd.toLocaleString("en-US", { maximumFractionDigits: 2 })}`
                         : r.note ?? "not executable right now"}
@@ -203,7 +203,7 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
                         href={`https://jup.ag/swap/${r.mint}-USDC`}
                         target="_blank"
                         rel="noreferrer"
-                        className="text-slate-300 hover:text-white underline"
+                        className="text-muted-foreground hover:text-foreground underline"
                       >
                         Open in Jupiter
                       </a>

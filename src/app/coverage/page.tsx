@@ -9,16 +9,16 @@ export default async function CoveragePage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-semibold text-white">Coverage &amp; Exclusions</h1>
-        <p className="text-sm text-slate-400 mt-1">
+        <h1 className="text-2xl font-semibold text-foreground">Coverage &amp; Exclusions</h1>
+        <p className="text-sm text-muted-foreground mt-1">
           {includedCount} tokens in active coverage · {snapshot.excluded.length} excluded or quarantined for unit/reference safety.
         </p>
       </div>
 
-      <div className="rounded-xl border border-slate-800 bg-[#111822] overflow-hidden">
+      <div className="rounded-xl border border-border bg-[#111822] overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs whitespace-nowrap">
-            <thead className="bg-[#0d131b] text-slate-400 border-b border-slate-800">
+            <thead className="bg-background text-muted-foreground border-b border-border">
               <tr>
                 <th className="px-4 py-2.5 font-medium">Token</th>
                 <th className="px-3 py-2.5 font-medium">Underlying</th>
@@ -29,10 +29,10 @@ export default async function CoveragePage() {
             </thead>
             <tbody className="divide-y divide-slate-800/70">
               {snapshot.excluded.map((ex) => (
-                <tr key={ex.mint} className="hover:bg-slate-800/30">
-                  <td className="px-4 py-3 font-semibold text-white">{ex.symbol}</td>
-                  <td className="px-3 py-3 font-mono text-slate-300">{ex.ticker}</td>
-                  <td className="px-3 py-3 text-slate-400">{ex.issuerId}</td>
+                <tr key={ex.mint} className="hover:bg-card">
+                  <td className="px-4 py-3 font-semibold text-foreground">{ex.symbol}</td>
+                  <td className="px-3 py-3 font-mono text-muted-foreground">{ex.ticker}</td>
+                  <td className="px-3 py-3 text-muted-foreground">{ex.issuerId}</td>
                   <td className="px-3 py-3 text-rose-300">{ex.reason}</td>
                   <td className="px-4 py-3">
                     {ex.sourceUrl ? (
@@ -45,7 +45,7 @@ export default async function CoveragePage() {
                         Issuer Docs
                       </a>
                     ) : (
-                      <span className="text-slate-500">—</span>
+                      <span className="text-muted-foreground">—</span>
                     )}
                   </td>
                 </tr>
