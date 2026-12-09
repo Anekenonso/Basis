@@ -1,22 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 
 :root {
-  --background: #0f172a;
+  --background: #001f3f;
   --foreground: #f8fafc;
-  --card: #222735;
+  --card: #0a2a52;
   --card-foreground: #f8fafc;
-  --muted: #272f42;
-  --muted-foreground: #94a3b8;
-  --primary: #f59e0b;
-  --primary-foreground: #0f172a;
-  --secondary: #fbbf24;
-  --secondary-foreground: #0f172a;
-  --accent: #8b5cf6;
-  --accent-foreground: #000000;
-  --border: #334155;
+  --muted: #0d3366;
+  --muted-foreground: #b8c6db;
+  --primary: #ffd700;
+  --primary-foreground: #001f3f;
+  --secondary: #c0c0c0;
+  --secondary-foreground: #001f3f;
+  --accent: #228b22;
+  --accent-foreground: #ffffff;
+  --border: #1a4a8a;
   --destructive: #ef4444;
-  --ring: #f59e0b;
+  --ring: #ffd700;
   --radius: 0.75rem;
+  --perspective: 1000px;
 }
 
 @theme inline {
@@ -35,8 +37,8 @@
   --color-border: var(--border);
   --color-destructive: var(--destructive);
   --color-ring: var(--ring);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: 'Exo 2', system-ui, sans-serif;
+  --font-mono: 'Orbitron', monospace;
   --radius-lg: var(--radius);
 }
 
@@ -44,7 +46,21 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
+
+h1, h2, h3, h4 {
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+p { line-height: 1.6; }
+
+.tabular-nums { font-variant-numeric: tabular-nums; }
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
@@ -63,6 +79,21 @@ body {
   -webkit-backdrop-filter: blur(14px);
   border: 1px solid rgba(51,65,85,0.5);
   border-radius: var(--radius);
+}
+
+.card-3d {
+  perspective: var(--perspective);
+  transform-style: preserve-3d;
+  background: linear-gradient(145deg, rgba(10,42,82,0.9), rgba(0,31,63,0.7));
+  border: 1px solid rgba(255,215,0,0.25);
+  border-radius: var(--radius);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-3d:hover {
+  transform: translateY(-4px) rotateX(2deg);
+  box-shadow: 0 28px 56px rgba(0,0,0,0.5), 0 0 24px rgba(255,215,0,0.15);
 }
 
 html {
