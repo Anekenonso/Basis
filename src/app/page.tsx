@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Reveal } from "@/components/Reveal";
+import { FaqAccordion } from "@/components/FaqAccordion";
 import { TaglineReveal } from "@/components/TaglineReveal";
 
 const benefits = [
@@ -172,17 +173,7 @@ export default function LandingPage() {
           <h2 className="text-2xl sm:text-3xl font-semibold" style={{ textWrap: "balance" }}>
             FAQ
           </h2>
-          <div className="space-y-4">
-            {faq.map((f) => (
-              <details key={f.q} className="group rounded-2xl border border-border bg-card p-6">
-                <summary className="cursor-pointer list-none font-semibold mb-2 select-none">
-                  {f.q}
-                  <span className="ml-auto text-muted-foreground transition-transform group-open:rotate-45">+</span>
-                </summary>
-                <p className="text-sm text-muted-foreground">{f.a}</p>
-              </details>
-            ))}
-          </div>
+          <FaqAccordion items={faq} />
         </section>
       </Reveal>
 

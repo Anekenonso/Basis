@@ -14,7 +14,7 @@ B
 <span className="text-primary">Basis</span>
 </Link>
 <nav aria-label="Primary" className="flex items-center gap-4 text-sm text-muted-foreground">
-<NavLink href="/">Radar</NavLink>
+<NavLink href="/radar">Radar</NavLink>
 <NavLink href="/wallet">Wallet Exit</NavLink>
 <NavLink href="/coverage">Coverage</NavLink>
 <NavLink href="/methodology">Methodology</NavLink>
