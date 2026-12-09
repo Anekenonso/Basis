@@ -1,10 +1,9 @@
+export const instant = false;
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BpsCell, formatUsdCompact, GradeChip, StateChip } from "@/components/Chips";
 import { loadSnapshot } from "@/lib/snapshot";
 
-export const revalidate = 60;
-export const dynamic = "force-static";
 
 export default async function AssetPage({ params }: { params: Promise<{ symbol: string }> }) {
   const { symbol } = await params;

@@ -1,7 +1,6 @@
+export const instant = false;
 import { loadSnapshot } from "@/lib/snapshot";
 
-export const revalidate = 60;
-export const dynamic = "force-static";
 
 export default async function CoveragePage() {
   const { snapshot } = await loadSnapshot();
