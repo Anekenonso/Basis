@@ -13,6 +13,9 @@ jobs:
           node-version: 22
       - run: npm install --no-audit --no-fund
       - run: npx tsx scripts/collect.ts
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
       - run: |
           git config user.name "basis-bot"
           git config user.email "basis-bot@users.noreply.github.com"
