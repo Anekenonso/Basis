@@ -1,9 +1,11 @@
 import Link from "next/link";
+import { Reveal } from "@/components/Reveal";
 
 export default function WelcomePage() {
   return (
     <div className="space-y-10">
-      <section className="card-3d p-10 sm:p-16 text-center animate-fade-up">
+      <Reveal>
+        <section className="card-3d p-10 sm:p-16 text-center animate-fade-up">
         <p className="text-xs uppercase tracking-widest text-muted-foreground mb-4">Basis</p>
         <h1 className="text-4xl sm:text-6xl font-bold tracking-tight text-foreground mb-4">
           What does stock exposure on Solana <span className="text-primary">really cost</span>?
@@ -18,6 +20,7 @@ export default function WelcomePage() {
           Enter the Radar
         </Link>
       </section>
+      </Reveal>
 
     </div>
   );
