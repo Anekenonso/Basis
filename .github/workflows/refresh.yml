@@ -1,0 +1,21 @@
+name: Refresh snapshot
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npx tsx scripts/collect.ts
+      - run: |
+          git config user.name "basis-bot"
+          git config user.email "basis-bot@users.noreply.github.com"
+          git add data/snapshot.json data/tape.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "chore: refresh snapshot"
+          git push
