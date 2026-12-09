@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Basis
 
-## Getting Started
+**What does your on-chain exposure really cost to exit?** Basis is a Solana token radar that scores a curated universe of Solana tokens (basis points, grade, market state), exposes executable Jupiter quotes per token, checks an SPL/Token-2022 wallet's exit cost, and renders share cards. Next.js 16 + React 19 + Tailwind 4 + TypeScript.
 
-First, run the development server:
+**What it answers:** which tokens are healthy, what exposure really costs at each size, and what a wallet must sell to exit.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Data by CoinGecko API.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Screenshots / GIFs (live session)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+<!-- TODO: add 2-4 screenshots/GIFs from a live session once recorded (Build-plan todo 10) -->
+- Radar
+- Executable ticket
+- Wallet exit check
+- Share card
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Scripts
 
-## Learn More
+- `npm run dev` — local dev server
+- `npm run build` / `npm run start` — production
+- `npm run lint` — ESLint
+- `npm run typecheck` — `tsc --noEmit`
+- `npm run test` — Vitest (10 suites, 22 tests)
+- `npm run verify` — typecheck + lint + test + build
+- `npm run collect` — run collector (`scripts/collect.ts`) to refresh snapshot/tape
 
-To learn more about Next.js, take a look at the following resources:
+## Routes
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `/` — hero + CTA
+- `/radar` — token radar
+- `/ticket/[mint]` — executable ticket (Jupiter ladder, usable depth, z-score, best venue)
+- `/asset/[symbol]` — asset comparison
+- `/wallet` — wallet exit check (SPL + Token-2022, 25/50/100% exit sim)
+- `/coverage`, `/methodology` — coverage and methodology
+- `/share/[symbol]/[size]` — share card (opengraph image)
+- API: `/api/radar`, `/api/state`, `/api/ticket/[mint]`, `/api/wallet`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Environment
 
-## Deploy on Vercel
+Copy `.env.example` to `.env.local`. Keys: `COINGECKO_API_KEY`, `FINNHUB_API_KEY`, `JUPITER_API_KEY`, `SOLANA_RPC_URL`, `DATA_SOURCE`, `SNAPSHOT_REMOTE_URL`, `NEXT_PUBLIC_SITE_URL`, `DEMO_WALLET`, and optional threshold overrides (`QUARANTINE_BPS`, `STATE_MAX_AGE_SEC`, `TOLERANCE_BPS`).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Data
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+`data/` holds `unit-status.json`, `snapshot.seed.json`, `tape.seed.json`. Collector runs in `.github/workflows/collect.yml`. Set `DATA_SOURCE=remote` + `SNAPSHOT_REMOTE_URL` for production.
+
+## How CoinGecko API is used
+
+Every data figure traces to CoinGecko (token info, RWA universe, onchain token data). No keys are needed for a clean-clone run: the seed snapshot in `data/snapshot.seed.json` powers the radar. See `/coverage` for the unit status (88 VERIFIED / 16 UNVERIFIED).
+
+## Deployment
+
+Vercel. `node >=20.9.0`. Skip branch `data` on deploy. See `docs/STATUS.md` for phase status and `docs/SPIKE-RESULTS.md`.
+
+## How Solana is used
+
+Real DEX-routed quotes via Jupiter, wallet adapter + RPC reads for SPL and Token-2022 (exit simulation at 25/50/100%), mint-based token identity, and a demo wallet button.
