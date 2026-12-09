@@ -63,7 +63,7 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
         <WalletMultiButton />
       </div>
 
-      <div className="rounded-xl border border-border bg-[#111822] p-4 space-y-4">
+      <div className="rounded-xl border border-border bg-card p-4 space-y-4">
         <div className="flex flex-col sm:flex-row gap-3">
           <input
             type="text"
@@ -71,13 +71,13 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
             onChange={(e) => setAddressInput(e.target.value)}
             placeholder="Paste any public Solana address (base58)..."
             aria-label="Solana wallet address"
-            className="flex-1 rounded-lg border border-border bg-background px-3 py-2 text-sm font-mono text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-sky-500"
+            className="flex-1 rounded-lg border border-border bg-background px-3 py-2 text-sm font-mono text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-border"
           />
           <button
             type="button"
             onClick={() => runScan(address, sellPct)}
             disabled={loading || !address.trim()}
-            className="px-4 py-2 rounded-lg bg-sky-600 hover:bg-sky-500 disabled:opacity-50 text-sm font-medium text-foreground transition-colors"
+            className="px-4 py-2 rounded-lg bg-primary hover:bg-muted disabled:opacity-50 text-sm font-medium text-foreground transition-colors duration-200 ease-[cubic-bezier(0.32,0.72,0,1)]"
           >
             {loading ? "Scanning..." : "Check my positions"}
           </button>
@@ -88,7 +88,7 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
               runScan(demoWallet, sellPct);
             }}
             disabled={loading}
-            className="px-4 py-2 rounded-lg border border-border bg-card hover:bg-muted text-sm font-medium text-foreground transition-colors"
+            className="px-4 py-2 rounded-lg border border-border bg-card hover:bg-muted text-sm font-medium text-foreground transition-colors duration-200 ease-[cubic-bezier(0.32,0.72,0,1)]"
           >
             Try demo wallet
           </button>
@@ -104,9 +104,9 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
                 setSellPct(pct);
                 if (address.trim()) runScan(address, pct);
               }}
-              className={`px-2.5 py-1 rounded border font-mono ${
+              className={`px-3 py-1 rounded border font-mono ${
                 sellPct === pct
-                  ? "border-sky-500 bg-sky-500/20 text-sky-300"
+                  ? "border-border bg-card text-muted-foreground"
                   : "border-border bg-background text-muted-foreground hover:bg-card"
               }`}
             >
@@ -117,7 +117,7 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
       </div>
 
       {error && (
-        <div className="rounded-xl border border-rose-500/40 bg-rose-500/10 p-4 text-sm text-rose-200">
+        <div className="rounded-xl border border-border bg-muted p-4 text-sm text-muted-foreground">
           {error}
         </div>
       )}
@@ -129,13 +129,13 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
       )}
 
       {result && result.rows.length === 0 && (
-        <div className="rounded-xl border border-border bg-[#111822] p-8 text-center text-sm text-muted-foreground">
+        <div className="rounded-xl border border-border bg-card p-8 text-center text-sm text-muted-foreground">
           No tokenized stocks found in this wallet ({result.counts.held} other SPL/Token-2022 accounts scanned).
         </div>
       )}
 
       {result && result.rows.length > 0 && (
-        <section className="rounded-xl border border-border bg-[#111822] overflow-hidden">
+        <section className="rounded-xl border border-border bg-card overflow-hidden">
           <div className="px-4 py-3 border-b border-border flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
             <div className="text-muted-foreground">
               Showing <strong>{result.rows.length}</strong> in-scope holdings ({sellPct}% exit) ·{" "}
@@ -146,7 +146,7 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
             <button
               type="button"
               onClick={() => setSortAsc((v) => !v)}
-              className="text-sky-400 hover:underline self-start sm:self-auto"
+              className="text-muted-foreground hover:underline self-start sm:self-auto"
             >
               Sort by Exit Gap ({sortAsc ? "lowest first" : "highest first"})
             </button>
@@ -155,14 +155,14 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
             <table className="w-full text-left text-xs whitespace-nowrap">
               <thead className="bg-background text-muted-foreground border-b border-border">
                 <tr>
-                  <th className="px-4 py-2.5 font-medium">Token / Issuer</th>
-                  <th className="px-3 py-2.5 font-medium">Qty (UI scaled)</th>
-                  <th className="px-3 py-2.5 font-medium">Mid Value</th>
-                  <th className="px-3 py-2.5 font-medium">Clear in USDC</th>
-                  <th className="px-3 py-2.5 font-medium">Exit Gap vs Ref</th>
-                  <th className="px-3 py-2.5 font-medium">Impact vs Mid</th>
-                  <th className="px-3 py-2.5 font-medium">State / Grade</th>
-                  <th className="px-4 py-2.5 font-medium text-right">Links</th>
+                  <th className="px-4 py-3 font-medium">Token / Issuer</th>
+                  <th className="px-3 py-3 font-medium">Qty (UI scaled)</th>
+                  <th className="px-3 py-3 font-medium">Mid Value</th>
+                  <th className="px-3 py-3 font-medium">Clear in USDC</th>
+                  <th className="px-3 py-3 font-medium">Exit Gap vs Ref</th>
+                  <th className="px-3 py-3 font-medium">Impact vs Mid</th>
+                  <th className="px-3 py-3 font-medium">State / Grade</th>
+                  <th className="px-4 py-3 font-medium text-right">Links</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-800/70">
@@ -170,7 +170,7 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
                   <tr key={r.mint} className="hover:bg-card">
                     <td className="px-4 py-3">
                       <div className="font-semibold text-foreground">{r.symbol}</div>
-                      <div className="text-[11px] text-muted-foreground">{r.issuerName}</div>
+                      <div className="text-xs text-muted-foreground">{r.issuerName}</div>
                     </td>
                     <td className="px-3 py-3 font-mono tabular-nums text-foreground">
                       {r.qty.toLocaleString("en-US", { maximumFractionDigits: 4 })}
@@ -196,7 +196,7 @@ function WalletInner({ demoWallet }: { demoWallet: string }) {
                       </div>
                     </td>
                     <td className="px-4 py-3 text-right space-x-2">
-                      <Link href={`/ticket/${r.mint}`} className="text-sky-400 hover:underline">
+                      <Link href={`/ticket/${r.mint}`} className="text-muted-foreground hover:underline">
                         Ticket
                       </Link>
                       <a

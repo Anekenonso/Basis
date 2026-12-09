@@ -31,7 +31,7 @@ export default async function AssetPage({ params }: { params: Promise<{ symbol: 
   return (
     <div className="space-y-6">
       <div>
-        <Link href="/" className="text-xs text-sky-400 hover:underline">
+        <Link href="/" className="text-xs text-muted-foreground hover:underline">
           ← Back to Radar
         </Link>
         <h1 className="text-2xl font-semibold text-foreground mt-2">
@@ -50,19 +50,19 @@ export default async function AssetPage({ params }: { params: Promise<{ symbol: 
         </div>
       )}
 
-      <div className="rounded-xl border border-border bg-[#111822] overflow-hidden">
+      <div className="rounded-xl border border-border bg-card overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs whitespace-nowrap">
             <thead className="bg-background text-muted-foreground border-b border-border">
               <tr>
-                <th className="px-4 py-2.5 font-medium">Token / Issuer</th>
-                <th className="px-3 py-2.5 font-medium">State</th>
-                <th className="px-3 py-2.5 font-medium">Grade</th>
-                <th className="px-3 py-2.5 font-medium">Mid Gap</th>
-                <th className="px-3 py-2.5 font-medium">Buy Cost ($10K)</th>
-                <th className="px-3 py-2.5 font-medium">Round Trip ($10K)</th>
-                <th className="px-3 py-2.5 font-medium">Reserve</th>
-                <th className="px-4 py-2.5 font-medium text-right">Ticket</th>
+                <th className="px-4 py-3 font-medium">Token / Issuer</th>
+                <th className="px-3 py-3 font-medium">State</th>
+                <th className="px-3 py-3 font-medium">Grade</th>
+                <th className="px-3 py-3 font-medium">Mid Gap</th>
+                <th className="px-3 py-3 font-medium">Buy Cost ($10K)</th>
+                <th className="px-3 py-3 font-medium">Round Trip ($10K)</th>
+                <th className="px-3 py-3 font-medium">Reserve</th>
+                <th className="px-4 py-3 font-medium text-right">Ticket</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-800/70">
@@ -72,12 +72,12 @@ export default async function AssetPage({ params }: { params: Promise<{ symbol: 
                     <div className="font-semibold text-foreground">
                       {t.symbol}{" "}
                       {best?.mint === t.mint && (
-                        <span className="ml-1.5 text-[10px] px-1.5 py-0.5 rounded bg-primary/20 text-primary border border-primary/40">
+                        <span className="ml-2 text-xs px-1.5 py-0.5 rounded bg-primary/20 text-primary border border-primary/40">
                           BEST
                         </span>
                       )}
                     </div>
-                    <div className="text-[11px] text-muted-foreground">{t.issuerName}</div>
+                    <div className="text-xs text-muted-foreground">{t.issuerName}</div>
                   </td>
                   <td className="px-3 py-3"><StateChip state={t.state} /></td>
                   <td className="px-3 py-3"><GradeChip grade={t.grade} /></td>
@@ -92,7 +92,7 @@ export default async function AssetPage({ params }: { params: Promise<{ symbol: 
                   <td className="px-4 py-3 text-right">
                     <Link
                       href={`/ticket/${t.mint}`}
-                      className="inline-flex items-center px-2.5 py-1 rounded bg-card hover:bg-muted text-foreground border border-border"
+                      className="inline-flex items-center px-3 py-1 rounded bg-card hover:bg-muted text-foreground border border-border"
                     >
                       Open Ladder
                     </Link>

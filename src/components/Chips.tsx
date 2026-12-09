@@ -4,13 +4,13 @@ const STATE_STYLES: Record<State, string> = {
   LIVE: "bg-primary/15 text-primary border-primary/40",
   INDICATIVE: "bg-primary/15 text-primary border-primary/40",
   STALE: "bg-orange-500/15 text-orange-300 border-orange-500/40",
-  EXCLUDED: "bg-rose-500/15 text-rose-300 border-rose-500/40",
+  EXCLUDED: "bg-card text-muted-foreground border-border",
 };
 
 export function StateChip({ state }: { state: State }) {
   return (
     <span
-      className={`inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium border ${STATE_STYLES[state]}`}
+      className={`inline-flex items-center px-2 py-0.5 rounded text-xs font-medium border ${STATE_STYLES[state]}`}
     >
       {state}
     </span>
@@ -19,7 +19,7 @@ export function StateChip({ state }: { state: State }) {
 
 const GRADE_STYLES: Record<Grade, string> = {
   A: "bg-primary/20 text-primary border-primary/40",
-  B: "bg-sky-500/20 text-sky-300 border-sky-500/40",
+  B: "bg-card text-muted-foreground border-border/40",
   C: "bg-primary/20 text-primary border-primary/40",
   X: "bg-muted text-muted-foreground border-slate-600",
 };
@@ -44,7 +44,7 @@ export function BpsCell({ bps, showDirection = false }: { bps: number | null | u
     bps > 150 || bps < -150
       ? "text-primary"
       : bps < 0
-      ? "text-sky-300"
+      ? "text-muted-foreground"
       : "text-foreground";
   const dir = showDirection ? (bps < 0 ? " below" : bps > 0 ? " above" : "") : "";
 
@@ -52,7 +52,7 @@ export function BpsCell({ bps, showDirection = false }: { bps: number | null | u
     <span className={`font-mono tabular-nums ${color}`}>
       {sign}
       {bps.toFixed(1)} bps{" "}
-      <span className="text-muted-foreground text-[11px]">
+      <span className="text-muted-foreground text-xs">
         ({sign}
         {pct}%{dir})
       </span>

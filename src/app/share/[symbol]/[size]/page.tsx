@@ -37,11 +37,11 @@ export default async function SharePage({
 
   return (
     <div className="max-w-xl mx-auto space-y-6">
-      <div className="rounded-2xl border border-border bg-[#111822] p-6 space-y-4">
+      <div className="rounded-2xl border border-border bg-card p-6 space-y-4">
         <div className="flex items-center justify-between">
           <div>
-            <div className="text-xs text-muted-foreground uppercase tracking-wider">Basis Share Card</div>
-            <h1 className="text-2xl font-bold text-foreground mt-1">
+            <div className="text-xs text-muted-foreground">Basis Share Card</div>
+            <h1 className="text-2xl font-semibold text-foreground mt-1">
               {tok.symbol} · ${notional.toLocaleString("en-US")}
             </h1>
             <p className="text-xs text-muted-foreground">
@@ -72,7 +72,7 @@ export default async function SharePage({
       </div>
 
       <div className="flex justify-center gap-4 text-xs">
-        <Link href={`/ticket/${tok.mint}`} className="text-sky-400 hover:underline">
+        <Link href={`/ticket/${tok.mint}`} className="text-muted-foreground hover:underline">
           Open Live Ticket →
         </Link>
         <Link href="/" className="text-muted-foreground hover:text-foreground">

@@ -8,20 +8,20 @@ export default function MethodologyPage() {
         </p>
       </div>
 
-      <section className="rounded-xl border border-border bg-[#111822] p-5 space-y-3 text-sm text-muted-foreground">
+      <section className="rounded-xl border border-border bg-card p-5 space-y-3 text-sm text-muted-foreground">
         <h2 className="text-base font-semibold text-foreground">1. Basis &amp; Execution Formulas</h2>
         <ul className="list-disc pl-5 space-y-1.5">
           <li>
-            <strong>Raw mid gap:</strong> <code className="font-mono text-sky-300">rawBasisBps = (p_mid / p_ref - 1) * 10000</code>. Shown as a gap, never as guaranteed arbitrage.
+            <strong>Raw mid gap:</strong> <code className="font-mono text-muted-foreground">rawBasisBps = (p_mid / p_ref - 1) * 10000</code>. Shown as a gap, never as guaranteed arbitrage.
           </li>
           <li>
-            <strong>Buy cost at size N:</strong> Spend N USDC, receive <code className="font-mono">q_buy</code> tokens via Jupiter. <code className="font-mono text-sky-300">buyCostBps(N) = ((N / q_buy) / p_ref - 1) * 10000</code>.
+            <strong>Buy cost at size N:</strong> Spend N USDC, receive <code className="font-mono">q_buy</code> tokens via Jupiter. <code className="font-mono text-muted-foreground">buyCostBps(N) = ((N / q_buy) / p_ref - 1) * 10000</code>.
           </li>
           <li>
-            <strong>Sell proceeds at size N:</strong> Sell <code className="font-mono">q_sell = N / p_mid</code> tokens, receive <code className="font-mono">U_sell</code> USDC. <code className="font-mono text-sky-300">sellProceedsBps(N) = ((U_sell / q_sell) / p_ref - 1) * 10000</code>.
+            <strong>Sell proceeds at size N:</strong> Sell <code className="font-mono">q_sell = N / p_mid</code> tokens, receive <code className="font-mono">U_sell</code> USDC. <code className="font-mono text-muted-foreground">sellProceedsBps(N) = ((U_sell / q_sell) / p_ref - 1) * 10000</code>.
           </li>
           <li>
-            <strong>Round-trip cost:</strong> <code className="font-mono text-sky-300">roundTripBps(N) = (p_buy / p_sell - 1) * 10000</code> (independent of <code className="font-mono">p_ref</code>).
+            <strong>Round-trip cost:</strong> <code className="font-mono text-muted-foreground">roundTripBps(N) = (p_buy / p_sell - 1) * 10000</code> (independent of <code className="font-mono">p_ref</code>).
           </li>
           <li>
             <strong>Usable depth (tolerance T):</strong> Largest notional in &#123;$500, $2,000, $10,000, $25,000, $50,000&#125; where every step up to N has <code className="font-mono">roundTripBps &lt;= T</code> (default T = 100 bps). Stops at the first failure.
@@ -29,7 +29,7 @@ export default function MethodologyPage() {
         </ul>
       </section>
 
-      <section className="rounded-xl border border-border bg-[#111822] p-5 space-y-3 text-sm text-muted-foreground">
+      <section className="rounded-xl border border-border bg-card p-5 space-y-3 text-sm text-muted-foreground">
         <h2 className="text-base font-semibold text-foreground">2. Market States &amp; Quarantine</h2>
         <ul className="list-disc pl-5 space-y-1.5">
           <li><strong>LIVE:</strong> Regular US session (09:30–16:00 ET via <code className="font-mono">America/New_York</code>), quote &amp; token age &lt;= 120s, verified 1:1 units, and <code className="font-mono">|rawBasisBps| &lt;= 500</code>.</li>
@@ -39,7 +39,7 @@ export default function MethodologyPage() {
         </ul>
       </section>
 
-      <section className="rounded-xl border border-border bg-[#111822] p-5 space-y-3 text-sm text-muted-foreground">
+      <section className="rounded-xl border border-border bg-card p-5 space-y-3 text-sm text-muted-foreground">
         <h2 className="text-base font-semibold text-foreground">3. Risk Grades &amp; Unusual-Gap Z-Score</h2>
         <ul className="list-disc pl-5 space-y-1.5">
           <li><strong>Grade A:</strong> LIVE, verified units, <code className="font-mono">roundTripBps &lt;= 50</code>.</li>

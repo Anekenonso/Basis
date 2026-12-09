@@ -15,16 +15,16 @@ export default async function CoveragePage() {
         </p>
       </div>
 
-      <div className="rounded-xl border border-border bg-[#111822] overflow-hidden">
+      <div className="rounded-xl border border-border bg-card overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs whitespace-nowrap">
             <thead className="bg-background text-muted-foreground border-b border-border">
               <tr>
-                <th className="px-4 py-2.5 font-medium">Token</th>
-                <th className="px-3 py-2.5 font-medium">Underlying</th>
-                <th className="px-3 py-2.5 font-medium">Issuer</th>
-                <th className="px-3 py-2.5 font-medium">Reason</th>
-                <th className="px-4 py-2.5 font-medium">Source</th>
+                <th className="px-4 py-3 font-medium">Token</th>
+                <th className="px-3 py-3 font-medium">Underlying</th>
+                <th className="px-3 py-3 font-medium">Issuer</th>
+                <th className="px-3 py-3 font-medium">Reason</th>
+                <th className="px-4 py-3 font-medium">Source</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-800/70">
@@ -33,14 +33,14 @@ export default async function CoveragePage() {
                   <td className="px-4 py-3 font-semibold text-foreground">{ex.symbol}</td>
                   <td className="px-3 py-3 font-mono text-muted-foreground">{ex.ticker}</td>
                   <td className="px-3 py-3 text-muted-foreground">{ex.issuerId}</td>
-                  <td className="px-3 py-3 text-rose-300">{ex.reason}</td>
+                  <td className="px-3 py-3 text-muted-foreground">{ex.reason}</td>
                   <td className="px-4 py-3">
                     {ex.sourceUrl ? (
                       <a
                         href={ex.sourceUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="text-sky-400 hover:underline"
+                        className="text-muted-foreground hover:underline"
                       >
                         Issuer Docs
                       </a>

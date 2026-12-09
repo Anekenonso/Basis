@@ -50,7 +50,7 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
   const indicativeRows = useMemo(() => allTokens.filter((t) => t.state !== "LIVE"), [allTokens]);
 
   const renderTable = (rows: TokenSnapshot[], title: string, subtitle: string) => (
-    <section className="rounded-xl border border-border bg-[#111822] overflow-hidden">
+    <section className="rounded-xl border border-border bg-card overflow-hidden">
       <div className="px-4 py-3 border-b border-border flex flex-col sm:flex-row sm:items-center justify-between gap-2">
         <div>
           <h2 className="text-sm font-semibold text-foreground">{title}</h2>
@@ -62,28 +62,28 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
         <table className="w-full text-left text-xs whitespace-nowrap">
           <thead className="bg-background text-muted-foreground border-b border-border">
             <tr>
-              <th className="px-4 py-2.5 font-medium">Token / Issuer</th>
-              <th className="px-3 py-2.5 font-medium">Underlying</th>
-              <th className="px-3 py-2.5 font-medium">State</th>
-              <th className="px-3 py-2.5 font-medium">Grade</th>
-              <th className="px-3 py-2.5 font-medium">Mid Gap</th>
-              <th className="px-3 py-2.5 font-medium">Buy ($10K)</th>
-              <th className="px-3 py-2.5 font-medium">Round Trip ($10K)</th>
-              <th className="px-3 py-2.5 font-medium">Reserve</th>
-              <th className="px-4 py-2.5 font-medium text-right">Actions</th>
+              <th className="px-4 py-3 font-medium">Token / Issuer</th>
+              <th className="px-3 py-3 font-medium">Underlying</th>
+              <th className="px-3 py-3 font-medium">State</th>
+              <th className="px-3 py-3 font-medium">Grade</th>
+              <th className="px-3 py-3 font-medium">Mid Gap</th>
+              <th className="px-3 py-3 font-medium">Buy ($10K)</th>
+              <th className="px-3 py-3 font-medium">Round Trip ($10K)</th>
+              <th className="px-3 py-3 font-medium">Reserve</th>
+              <th className="px-4 py-3 font-medium text-right">Actions</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-slate-800/70">
             {rows.map((t) => (
-              <tr key={t.mint} className="hover:bg-card transition-colors">
+              <tr key={t.mint} className="hover:bg-card transition-colors duration-200 ease-[cubic-bezier(0.32,0.72,0,1)]">
                 <td className="px-4 py-3">
                   <div className="font-semibold text-foreground">{t.symbol}</div>
-                  <div className="text-[11px] text-muted-foreground">{t.issuerName}</div>
+                  <div className="text-xs text-muted-foreground">{t.issuerName}</div>
                 </td>
                 <td className="px-3 py-3">
                   <Link
                     href={`/asset/${encodeURIComponent(t.ticker)}`}
-                    className="font-mono font-medium text-sky-400 hover:text-sky-300 underline-offset-2 hover:underline"
+                    className="font-mono font-medium text-muted-foreground hover:text-muted-foreground underline-offset-2 hover:underline"
                   >
                     {t.ticker}
                   </Link>
@@ -95,7 +95,7 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
                   <div className="flex items-center gap-1.5" title={t.gradeReasons?.join("; ")}>
                     <GradeChip grade={t.grade} />
                     {t.flags.length > 0 && (
-                      <span className="text-[11px] text-muted-foreground">{t.flags.length} flags</span>
+                      <span className="text-xs text-muted-foreground">{t.flags.length} flags</span>
                     )}
                   </div>
                 </td>
@@ -122,7 +122,7 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
                 <td className="px-4 py-3 text-right">
                   <Link
                     href={`/ticket/${t.mint}`}
-                    className="inline-flex items-center px-2.5 py-1 rounded bg-card hover:bg-muted text-foreground border border-border text-[11px] font-medium transition-colors"
+                    className="inline-flex items-center px-3 py-1 rounded bg-card hover:bg-muted text-foreground border border-border text-xs font-medium transition-colors duration-200 ease-[cubic-bezier(0.32,0.72,0,1)]"
                   >
                     Ticket &amp; Ladder
                   </Link>
@@ -147,15 +147,15 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2 text-xs">
-          <span className="px-2.5 py-1 rounded-md bg-card border border-border text-muted-foreground font-mono">
+          <span className="px-3 py-1 rounded-md bg-card border border-border text-muted-foreground font-mono">
             Source: {source}
           </span>
-          <span className="px-2.5 py-1 rounded-md bg-card border border-border text-muted-foreground font-mono">
+          <span className="px-3 py-1 rounded-md bg-card border border-border text-muted-foreground font-mono">
             Updated: {new Date(activeUpdated * 1000).toISOString().replace("T", " ").slice(0, 16)} UTC
           </span>
           <Link
             href="/coverage"
-            className="px-2.5 py-1 rounded-md bg-rose-500/10 border border-rose-500/30 text-rose-300 hover:bg-rose-500/20 transition-colors"
+            className="px-3 py-1 rounded-md bg-muted border border-border text-muted-foreground hover:bg-muted transition-colors duration-200 ease-[cubic-bezier(0.32,0.72,0,1)]"
           >
             {snapshot.excluded.length} Excluded
           </Link>
@@ -163,7 +163,7 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
       </div>
 
       {fallbackNotice && (
-        <div className="rounded-lg border border-primary/40 bg-primary/10 px-4 py-2.5 text-xs text-primary">
+        <div className="rounded-lg border border-primary/40 bg-primary/10 px-4 py-3 text-xs text-primary">
           {fallbackNotice}
         </div>
       )}
@@ -192,7 +192,7 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
           <button
             type="button"
             onClick={() => setUseLastLive((v) => !v)}
-            className="px-3 py-1.5 rounded-md text-xs font-medium bg-background border border-border text-foreground hover:bg-card transition-colors self-start sm:self-auto"
+            className="px-3 py-2 rounded-md text-xs font-medium bg-background border border-border text-foreground hover:bg-card transition-colors duration-200 ease-[cubic-bezier(0.32,0.72,0,1)] self-start sm:self-auto"
           >
             {useLastLive ? "View Current Snapshot" : "View Last Live Session"}
           </button>
@@ -207,7 +207,7 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Filter by ticker (NVDA), token (NVDAx), or issuer..."
           aria-label="Filter tokens"
-          className="w-full sm:max-w-sm rounded-lg border border-border bg-[#111822] px-3 py-2 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-sky-500"
+          className="w-full sm:max-w-sm rounded-lg border border-border bg-card px-3 py-2 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-border"
         />
         <div className="flex flex-wrap items-center gap-3 text-xs">
           <label className="inline-flex items-center gap-2 text-muted-foreground cursor-pointer">
@@ -223,7 +223,7 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
             value={sortBy}
             onChange={(e) => setSortBy(e.target.value as SortKey)}
             aria-label="Sort tokens by"
-            className="rounded-lg border border-border bg-[#111822] px-3 py-2 text-xs text-foreground"
+            className="rounded-lg border border-border bg-card px-3 py-2 text-xs text-foreground"
           >
             <option value="reserve">Sort: Pool Reserve</option>
             <option value="roundTrip">Sort: Lowest Round-Trip ($10K)</option>
@@ -247,7 +247,7 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
         )}
 
       {allTokens.length === 0 && (
-        <div className="rounded-xl border border-border bg-[#111822] p-8 text-center text-sm text-muted-foreground">
+        <div className="rounded-xl border border-border bg-card p-8 text-center text-sm text-muted-foreground">
           No tokens match your filter.
         </div>
       )}
