@@ -6,13 +6,24 @@
 
 Data by CoinGecko API.
 
-## Screenshots / GIFs (live session)
+## Screenshots (live session, 2026-12-10)
 
-<!-- TODO: add 2-4 screenshots/GIFs from a live session once recorded (Build-plan todo 10) -->
-- Radar
-- Executable ticket
-- Wallet exit check
-- Share card
+Captured from a local run of the app (seed snapshot, no keys needed).
+
+![Home](public/screenshots/home.png)
+**Home** — The landing screen: a one-line value proposition ("what does your on-chain exposure really cost to exit?") plus the five core capabilities (executable cost at your size, a state label on every number, usable depth as a number, unit/corporate-action guard, wallet exit check) and an FAQ, so a visitor understands the product and where to start without reading docs.
+
+![Radar](public/screenshots/radar.png)
+**Radar** — Answers "which tokens are healthy?" at a glance: a scored universe (basis points, grade A–X, market state LIVE/INDICATIVE/STALE/EXCLUDED) so you stop guessing and see, per token, whether the on-chain price actually tracks the share.
+
+![Executable ticket](public/screenshots/ticket.png)
+**Executable ticket** — Answers "what does a trade really cost at my size?" Real Jupiter quotes at $500/$2k/$10k/$25k/$50k with usable depth and round-trip cost, exposing the gap between a mid-price quote and what you actually pay or receive.
+
+![Wallet exit check](public/screenshots/wallet.png)
+**Wallet exit check** — Answers "what must my wallet sell to exit?" Paste any Solana address (SPL or Token-2022) and see what each held tokenized stock clears at 25%/50%/100% exit versus the share price, including the slippage cost.
+
+![Share card](public/screenshots/share.png)
+**Share card** — Answers "how do I share a finding?" A portable, linkable card (opengraph image) for a token and size, so a single number — and the state behind it — can travel outside the app.
 
 ## Scripts
 
@@ -54,3 +65,7 @@ Vercel. `node >=20.9.0`. Skip branch `data` on deploy. See `docs/STATUS.md` for 
 ## How Solana is used
 
 Real DEX-routed quotes via Jupiter, wallet adapter + RPC reads for SPL and Token-2022 (exit simulation at 25/50/100%), mint-based token identity, and a demo wallet button.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
