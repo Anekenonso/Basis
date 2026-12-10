@@ -69,7 +69,7 @@ Copy `.env.example` to `.env.local`. Keys: `COINGECKO_API_KEY`, `FINNHUB_API_KEY
 
 ## Deployment
 
-Vercel. `node >=20.9.0+`. Skip branch `data` on deploy. See `docs/STATUS.md` for phase status and `docs/SPIKE-RESULTS.md`.
+Live: https://basis-beryl.vercel.app/. Vercel. `node >=20.9.0+`. Skip branch `data` on deploy. See `docs/STATUS.md` for phase status and `docs/SPIKE-RESULTS.md`.
 
 ## License
 
