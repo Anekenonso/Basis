@@ -49,7 +49,7 @@ const faq = [
     a: "Unit or data problems. Each excluded token lists its reason on the Coverage page.",
   },
   {
-    q: "Is this arbitrage?",
+    q: "Can I profit from the price gap?",
     a: "No. Mint and redeem are not available to most users. Basis is a cost-of-exposure tool.",
   },
   {
@@ -162,7 +162,7 @@ export default function LandingPage() {
           </h2>
           <p className="text-muted-foreground max-w-2xl">
             Every figure carries a state and a grade with reasons. Tokens that fail unit checks are
-            excluded and listed. Nothing is presented as arbitrage.
+            excluded and listed. Nothing is presented as a guaranteed profit.
           </p>
         </section>
       </Reveal>

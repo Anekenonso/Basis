@@ -12,7 +12,7 @@ export default function MethodologyPage() {
         <h2 className="text-base font-semibold text-foreground">1. Basis &amp; Execution Formulas</h2>
         <ul className="list-disc pl-5 space-y-1.5">
           <li>
-            <strong>Raw mid gap:</strong> <code className="font-mono text-muted-foreground">rawBasisBps = (p_mid / p_ref - 1) * 10000</code>. Shown as a gap, never as guaranteed arbitrage.
+            <strong>Raw mid gap:</strong> <code className="font-mono text-muted-foreground">rawBasisBps = (p_mid / p_ref - 1) * 10000</code>. Shown as a gap, never as a guaranteed profit.
           </li>
           <li>
             <strong>Buy cost at size N:</strong> Spend N USDC, receive <code className="font-mono">q_buy</code> tokens via Jupiter. <code className="font-mono text-muted-foreground">buyCostBps(N) = ((N / q_buy) / p_ref - 1) * 10000</code>.

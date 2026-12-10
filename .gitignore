@@ -51,3 +51,8 @@ POSTMORTEM*.md
 
 # agent notes (local only)
 AGENT.md
+
+# temp capture dirs
+.frames_tmp/
+.video_tmp/
+scripts/record_walkthrough.py
