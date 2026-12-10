@@ -1,3 +1,5 @@
+![Walkthrough](public/screenshots/walkthrough.gif)
+
 # Basis
 
 **What does your on-chain exposure really cost to exit?** Basis is a Solana token radar that scores a curated universe of Solana tokens (basis points, grade, market state), exposes executable Jupiter quotes per token, checks an SPL/Token-2022 wallet's exit cost, and renders share cards. Next.js 16 + React 19 + Tailwind 4 + TypeScript.
@@ -24,6 +26,14 @@ Captured from a local run of the app (seed snapshot, no keys needed).
 
 ![Share card](public/screenshots/share.png)
 **Share card** — Answers "how do I share a finding?" A portable, linkable card (opengraph image) for a token and size, so a single number — and the state behind it — can travel outside the app.
+
+## How CoinGecko API is used
+
+Every data figure traces to CoinGecko (token info, RWA universe, onchain token data). No keys are needed for a clean-clone run: the seed snapshot in `data/snapshot.seed.json` powers the radar. See `/coverage` for the unit status (88 VERIFIED / 16 UNVERIFIED).
+
+## How Solana is used
+
+Real DEX-routed quotes via Jupiter, wallet adapter + RPC reads for SPL and Token-2022 (exit simulation at 25/50/100%), mint-based token identity, and a demo wallet button.
 
 ## Scripts
 
@@ -54,17 +64,9 @@ Copy `.env.example` to `.env.local`. Keys: `COINGECKO_API_KEY`, `FINNHUB_API_KEY
 
 `data/` holds `unit-status.json`, `snapshot.seed.json`, `tape.seed.json`. Collector runs in `.github/workflows/collect.yml`. Set `DATA_SOURCE=remote` + `SNAPSHOT_REMOTE_URL` for production.
 
-## How CoinGecko API is used
-
-Every data figure traces to CoinGecko (token info, RWA universe, onchain token data). No keys are needed for a clean-clone run: the seed snapshot in `data/snapshot.seed.json` powers the radar. See `/coverage` for the unit status (88 VERIFIED / 16 UNVERIFIED).
-
 ## Deployment
 
 Vercel. `node >=20.9.0`. Skip branch `data` on deploy. See `docs/STATUS.md` for phase status and `docs/SPIKE-RESULTS.md`.
-
-## How Solana is used
-
-Real DEX-routed quotes via Jupiter, wallet adapter + RPC reads for SPL and Token-2022 (exit simulation at 25/50/100%), mint-based token identity, and a demo wallet button.
 
 ## License
 
