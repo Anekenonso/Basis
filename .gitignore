@@ -48,3 +48,6 @@ next-env.d.ts
 
 # post-mortem audit (local only)
 POSTMORTEM*.md
+
+# agent notes (local only)
+AGENT.md
