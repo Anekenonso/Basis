@@ -38,16 +38,16 @@ export default async function OgImage({
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <div style={{ fontSize: 28, fontWeight: 700, color: "#34d399" }}>BASIS · SOLANA RWA RADAR</div>
           <div style={{ fontSize: 24, color: "#fbbf24" }}>
-            {tok?.state ?? "INDICATIVE"} · GRADE {tok?.grade ?? "X"}
+            {`${tok?.state ?? "INDICATIVE"} · GRADE ${tok?.grade ?? "X"}`}
           </div>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
           <div style={{ fontSize: 64, fontWeight: 700 }}>
-            {tok?.symbol ?? decoded} @ ${Number(sizeParam || 10000).toLocaleString("en-US")}
+            {`${tok?.symbol ?? decoded} @ $${Number(sizeParam || 10000).toLocaleString("en-US")}`}
           </div>
           <div style={{ fontSize: 28, color: "#94a3b8" }}>
-            {tok?.issuerName ?? "Solana Tokenized Equity"} · Underlying {tok?.ticker ?? decoded}
+            {`${tok?.issuerName ?? "Solana Tokenized Equity"} · Underlying ${tok?.ticker ?? decoded}`}
           </div>
           <div style={{ display: "flex", gap: "48px", marginTop: "16px" }}>
             <div style={{ display: "flex", flexDirection: "column" }}>
