@@ -103,7 +103,7 @@ export default async function LandingPage() {
             className="text-base sm:text-lg text-muted-foreground max-w-[680px]"
             style={{ textWrap: "pretty" }}
           >
-            Basis compares every tokenized stock and ETF to the real share price:
+            Basis compares tracked Solana tokenized stocks and ETFs to the real share price:
             executable cost at your size, a state and risk grade on every number,
             and what your current holdings would clear if sold now.
           </p>
