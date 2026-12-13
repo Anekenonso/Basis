@@ -10,9 +10,7 @@ Data by CoinGecko API · derived basis & US market state via Finnhub · executab
 
 ## Live session of Basis Walkthrough
 
-![Home](public/screenshots/home.png)
-**Home** — "what does your on-chain exposure really cost to exit?"
-Plus the five core capabilities (executable cost at your size, a state label on every number, usable depth as a number, unit/corporate-action guard, wallet exit check) and an FAQ, so a visitor understands the product and where to start without reading docs.
+Five core capabilities: executable cost at your size, a state label on every number, usable depth as a number, unit/corporate-action guard, and wallet exit check.
 
 ![Radar](public/screenshots/radar.png)
 **Radar** — Answers "which tokens are healthy?" 
@@ -26,9 +24,7 @@ Real Jupiter quotes at $500/$2k/$10k/$25k/$50k with usable depth and round-trip 
 **Wallet exit check** — Answers "what must my wallet sell to exit?" 
 Paste any Solana address (SPL or Token-2022) and see what each held tokenized stock clears at 25%/50%/100% exit versus the share price, including the slippage cost, with a portfolio summary (mid total, clearable total, slippage). The **demo simulation** button is not a real wallet exit: it takes up to 8 verified positions held by a public whale-scale wallet and caps each at $2,500 mid value before applying the sell %, quoted live on Jupiter — labelled as a simulation in the UI. Pasting that wallet's address manually scans its real, uncapped positions.
 
-![Share card](public/screenshots/share.png)
-**Share card** — Answers "how do I share a finding?" 
-A portable, linkable card (opengraph image) for a token and size, so a single number — and the state behind it — can travel outside the app.
+Findings are also shareable as a portable, linkable card (opengraph image, downloadable as a PNG) for a token and size, so a single number — and the state behind it — can travel outside the app.
 
 ## How CoinGecko API is used
 
