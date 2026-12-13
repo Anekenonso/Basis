@@ -6,7 +6,7 @@ import { CONFIG, USDC_DECIMALS, USDC_MINT } from "../src/lib/config";
 import { fetchFinnhubMarketStatus, fetchFinnhubQuote } from "../src/lib/finnhub";
 import { computeGrade, computeRiskFlags } from "../src/lib/grade";
 import { fetchJupiterQuote } from "../src/lib/jupiter";
-import { computeState, getNyParts, sessionFor } from "../src/lib/market-state";
+import { computeState, resolveLastCloseDate, sessionFor } from "../src/lib/market-state";
 import { loadUniverseTokens } from "../src/lib/snapshot";
 import { appendTapeRows } from "../src/lib/tape";
 import type { ExcludedToken, Snapshot, Tape, TapeRow, TokenSnapshot } from "../src/lib/types";
@@ -56,7 +56,6 @@ async function main() {
   // 1. Market status
   const fhStatus = await fetchFinnhubMarketStatus();
   const session = sessionFor(nowDate, fhStatus.isHoliday);
-  const ny = getNyParts(nowDate);
 
   // 2. CoinGecko tokens/multi
   const mints = Array.from(new Set(universe.map((u) => u.mint)));
@@ -72,22 +71,22 @@ async function main() {
     )
   );
   const refQuotes = new Map<string, { price: number | null; quoteT: number | null; quoteAgeSec: number | null }>();
-  let lastCloseDate: string | null = prevSnapshot?.market?.lastCloseDate ?? null;
 
   for (const ticker of activeTickers) {
     try {
       const q = await fetchFinnhubQuote(ticker);
       refQuotes.set(ticker, q);
-      if (q.quoteT && !lastCloseDate) {
-        lastCloseDate = getNyParts(new Date(q.quoteT * 1000)).dateStr;
-      }
     } catch {
       refQuotes.set(ticker, { price: null, quoteT: null, quoteAgeSec: null });
     }
   }
-  if (session === "regular") {
-    lastCloseDate = ny.dateStr;
-  }
+  // Fresh from quote timestamps every run; never stuck on a carried value.
+  const lastCloseDate = resolveLastCloseDate({
+    session,
+    now: nowDate,
+    quoteTimesSec: Array.from(refQuotes.values()).map((q) => q.quoteT),
+    previous: prevSnapshot?.market?.lastCloseDate ?? null,
+  });
 
   // 4. Compute rawBasisBps and states
   const tokenSnapshots: Record<string, TokenSnapshot> = {};
@@ -102,12 +101,18 @@ async function main() {
     const decimals = cg?.decimals ?? tok.decimals;
     const ref = refQuotes.get(tok.ticker);
     const pRef = ref?.price ?? null;
-    const raw = rawBasisBps(pMid, pRef);
+    const raw = rawBasisBps(pMid, pRef, tok.unitMultiplier);
+    // Real age: seconds since the CoinGecko batch carrying this token was
+    // fetched. Null when there is no token price at all.
+    const tokenDataAgeSec =
+      pMid !== null && cg?.fetchedAtSec
+        ? Math.max(0, Math.floor(Date.now() / 1000) - cg.fetchedAtSec)
+        : null;
 
     const { state, reason } = computeState({
       session,
       quoteAgeSec: ref?.quoteAgeSec ?? null,
-      tokenDataAgeSec: pMid !== null ? 30 : null,
+      tokenDataAgeSec,
       unitStatus: tok.unitStatus,
       rawBasisBps: raw,
     });
@@ -131,14 +136,17 @@ async function main() {
       pMid,
       smallestExecPrice: null,
       topPoolConcentrated: cg?.topPoolConcentrated,
-      issuerControlledFeatures: true,
+      issuerControlledFeatures: tok.issuerControlledFeatures,
     });
 
+    // Not quoted yet: neutral grade until/unless the top-K quote attempt runs.
     const { grade, reasons: gradeReasons } = computeGrade({
       state,
       unitStatus: tok.unitStatus,
       roundTripBps: null,
       routeOk: false,
+      quoted: false,
+      unitMultiplier: tok.unitMultiplier,
     });
 
     tokenSnapshots[tok.mint] = {
@@ -150,6 +158,7 @@ async function main() {
       issuerName: tok.issuerName,
       unitStatus: tok.unitStatus,
       unitNote: tok.unitNote,
+      unitMultiplier: tok.unitMultiplier,
       t: nowSec,
       state,
       reason,
@@ -199,6 +208,7 @@ async function main() {
       qSellTokens,
       uSellUsd: sellQ.routeOk ? sellQ.outUiAmount : null,
       pRef,
+      unitMultiplier: tok.unitMultiplier,
     });
 
     const routeDexes = Array.from(
@@ -213,6 +223,8 @@ async function main() {
       unitStatus: tok.unitStatus,
       roundTripBps: metrics.roundTripBps,
       routeOk,
+      quoted: true,
+      unitMultiplier: tok.unitMultiplier,
     });
 
     const flags = computeRiskFlags({
@@ -223,7 +235,7 @@ async function main() {
       pMid,
       smallestExecPrice: metrics.pBuy,
       topPoolConcentrated: snap.topPoolConcentrated,
-      issuerControlledFeatures: true,
+      issuerControlledFeatures: tok.issuerControlledFeatures,
     });
 
     snap.exec = {

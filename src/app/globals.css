@@ -184,3 +184,26 @@ details.group[open] > p {
 }
 
 summary::-webkit-details-marker { display: none; }
+
+/* Wallet-adapter button: match the Basis theme instead of the default purple.
+   Doubled class selectors outrank the adapter stylesheet regardless of
+   bundle order. */
+.wallet-adapter-button.wallet-adapter-button-trigger {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: 0.5rem;
+  height: 2.5rem;
+  line-height: 2.5rem;
+  padding: 0 1rem;
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.wallet-adapter-button.wallet-adapter-button-trigger:not([disabled]):hover {
+  background-color: var(--muted);
+  color: var(--foreground);
+}
+.wallet-adapter-button.wallet-adapter-button-trigger[disabled] {
+  background-color: var(--muted);
+  color: var(--muted-foreground);
+}

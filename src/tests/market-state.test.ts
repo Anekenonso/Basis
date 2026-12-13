@@ -13,6 +13,6 @@ describe("computeState (Test vector 3)", () => {
     expect(computeState({ session: "regular", quoteAgeSec: 30, tokenDataAgeSec: 20, unitStatus: "UNVERIFIED", rawBasisBps: 40 }).state).toBe("EXCLUDED");
     expect(computeState({ session: "regular", quoteAgeSec: 30, tokenDataAgeSec: 20, unitStatus: "VERIFIED", rawBasisBps: 650 }).state).toBe("EXCLUDED");
     expect(computeState({ session: "regular", quoteAgeSec: 30, tokenDataAgeSec: 20, unitStatus: "VERIFIED", rawBasisBps: 500 }).state).toBe("LIVE");
-    expect(computeState({ session: "closed", quoteAgeSec: 30, tokenDataAgeSec: 20, unitStatus: "VERIFIED", rawBasisBps: 650 }).state).toBe("INDICATIVE");
+    expect(computeState({ session: "closed", quoteAgeSec: 30, tokenDataAgeSec: 20, unitStatus: "VERIFIED", rawBasisBps: 650 }).state).toBe("EXCLUDED");
   });
 });

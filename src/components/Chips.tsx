@@ -1,33 +1,35 @@
-import type { Grade, State } from "@/lib/types";
-
-const STATE_STYLES: Record<State, string> = {
+const STATE_STYLES: Record<string, string> = {
   LIVE: "bg-primary/15 text-primary border-primary/40",
   INDICATIVE: "bg-primary/15 text-primary border-primary/40",
   STALE: "bg-orange-500/15 text-orange-300 border-orange-500/40",
   EXCLUDED: "bg-card text-muted-foreground border-border",
 };
 
-export function StateChip({ state }: { state: State }) {
+export function StateChip({ state }: { state: string }) {
   return (
     <span
-      className={`inline-flex items-center px-2 py-0.5 rounded text-xs font-medium border ${STATE_STYLES[state]}`}
+      className={`inline-flex items-center px-2 py-0.5 rounded text-xs font-medium border ${STATE_STYLES[state] ?? "bg-card text-muted-foreground border-border"}`}
     >
       {state}
     </span>
   );
 }
 
-const GRADE_STYLES: Record<Grade, string> = {
+// Display-only: grade semantics live in lib/grade.ts. Unknown/future grade
+// values (e.g. a renamed not-quoted grade) render with the neutral style
+// instead of crashing or disappearing.
+const GRADE_STYLES: Record<string, string> = {
   A: "bg-primary/20 text-primary border-primary/40",
   B: "bg-card text-muted-foreground border-border/40",
   C: "bg-primary/20 text-primary border-primary/40",
   X: "bg-muted text-muted-foreground border-slate-600",
+  "—": "bg-card text-muted-foreground border-dashed border-border",
 };
 
-export function GradeChip({ grade }: { grade: Grade }) {
+export function GradeChip({ grade }: { grade: string }) {
   return (
     <span
-      className={`inline-flex items-center justify-center w-6 h-6 rounded text-xs font-mono font-semibold border ${GRADE_STYLES[grade]}`}
+      className={`inline-flex items-center justify-center min-w-6 h-6 px-1 rounded text-xs font-mono font-semibold border ${GRADE_STYLES[grade] ?? "bg-muted text-muted-foreground border-slate-600"}`}
     >
       {grade}
     </span>

@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { formatBpsWithPct, formatUtc } from "@/lib/freshness";
 import { loadSnapshot } from "@/lib/snapshot";
 
 export const size = { width: 1200, height: 630 };
@@ -16,12 +17,8 @@ export default async function OgImage({
     (t) => t.symbol.toLowerCase() === decoded.toLowerCase()
   );
 
-  const buyBps = tok?.exec?.buyCostBps !== null && tok?.exec?.buyCostBps !== undefined
-    ? `${tok.exec.buyCostBps > 0 ? "+" : ""}${tok.exec.buyCostBps.toFixed(1)} bps`
-    : "N/A";
-  const rtBps = tok?.exec?.roundTripBps !== null && tok?.exec?.roundTripBps !== undefined
-    ? `${tok.exec.roundTripBps.toFixed(1)} bps`
-    : "N/A";
+  const buyBps = formatBpsWithPct(tok?.exec?.buyCostBps);
+  const rtBps = formatBpsWithPct(tok?.exec?.roundTripBps);
 
   return new ImageResponse(
     (
@@ -65,8 +62,8 @@ export default async function OgImage({
         </div>
 
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 20, color: "#64748b" }}>
-          <span>Data by CoinGecko API · Finnhub · Jupiter</span>
-          <span>{new Date(snapshot.updated * 1000).toISOString().slice(0, 16)} UTC</span>
+          <span>Snapshot figure (not live) · Data by CoinGecko API · Finnhub · Jupiter</span>
+          <span>{formatUtc(snapshot.updated)}</span>
         </div>
       </div>
     ),

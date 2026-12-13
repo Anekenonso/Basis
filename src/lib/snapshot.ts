@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import { cacheLife } from "next/cache";
 import path from "node:path";
+import { parseUnitMultiplier } from "./basis";
 import { CONFIG } from "./config";
 import type { Snapshot, Tape, UnitStatus, UniverseToken } from "./types";
 
@@ -33,6 +34,14 @@ export function loadUniverseTokens(): UniverseToken[] {
       issuerName: typeof t.issuerName === "string" ? t.issuerName : typeof t.issuerId === "string" ? t.issuerId : "Unknown",
       unitStatus: (st?.unitStatus ?? "UNVERIFIED") as UnitStatus,
       unitNote: st?.unitNote ?? "Not verified in S5",
+      unitMultiplier: parseUnitMultiplier(
+        st?.unitNote,
+        st?.unitMultiplier ?? st?.multiplier
+      ),
+      issuerControlledFeatures:
+        typeof st?.issuerControlledFeatures === "boolean"
+          ? st.issuerControlledFeatures
+          : undefined,
       sourceUrl: st?.sourceUrl,
     } satisfies UniverseToken;
   });
@@ -47,18 +56,53 @@ function readJsonIfExists<T>(filePath: string): T | null {
   }
 }
 
+function isValidSnapshot(value: unknown): value is Snapshot {
+  if (!value || typeof value !== "object") return false;
+  const s = value as Record<string, unknown>;
+  return (
+    s.v === 1 &&
+    typeof s.updated === "number" &&
+    s.updated > 0 &&
+    !!s.tokens &&
+    typeof s.tokens === "object" &&
+    !!s.market &&
+    typeof s.market === "object"
+  );
+}
+
+function isValidTape(value: unknown): value is Tape {
+  if (!value || typeof value !== "object") return false;
+  const t = value as Record<string, unknown>;
+  return t.v === 1 && Array.isArray(t.rows);
+}
+
+/** tape.json sits next to snapshot.json on the data branch. */
+export function tapeUrlFor(snapshotRemoteUrl: string): string {
+  return snapshotRemoteUrl.replace(/[^/]+$/, "tape.json");
+}
+
 export async function loadSnapshot(): Promise<{ snapshot: Snapshot; source: "remote" | "local" | "seed"; fallbackNotice: string | null }> {
   "use cache";
   cacheLife("minutes");
-  if (CONFIG.dataSource === "remote" && CONFIG.snapshotRemoteUrl) {
-    try {
-      const res = await fetch(CONFIG.snapshotRemoteUrl, { next: { revalidate: 60 } });
-      if (res.ok) {
-        const snapshot = (await res.json()) as Snapshot;
-        return { snapshot, source: "remote", fallbackNotice: null };
+  let remoteProblem: string | null = null;
+  if (CONFIG.dataSource === "remote") {
+    if (!CONFIG.snapshotRemoteUrl) {
+      remoteProblem = "DATA_SOURCE=remote but SNAPSHOT_REMOTE_URL is not set";
+    } else {
+      try {
+        const res = await fetch(CONFIG.snapshotRemoteUrl, { next: { revalidate: 60 } });
+        if (res.ok) {
+          const snapshot: unknown = await res.json();
+          if (isValidSnapshot(snapshot)) {
+            return { snapshot, source: "remote", fallbackNotice: null };
+          }
+          remoteProblem = "remote snapshot failed validation";
+        } else {
+          remoteProblem = `remote snapshot fetch returned HTTP ${res.status}`;
+        }
+      } catch {
+        remoteProblem = "remote snapshot fetch failed";
       }
-    } catch {
-      // Fall through to seed
     }
     const seed =
       readJsonIfExists<Snapshot>(path.join(DATA_DIR, "snapshot.seed.json")) ??
@@ -67,7 +111,7 @@ export async function loadSnapshot(): Promise<{ snapshot: Snapshot; source: "rem
       return {
         snapshot: seed,
         source: "seed",
-        fallbackNotice: `Remote snapshot unavailable; showing saved snapshot from ${new Date(seed.updated * 1000).toISOString()}`,
+        fallbackNotice: `Remote snapshot unavailable (${remoteProblem}); showing saved snapshot from ${new Date(seed.updated * 1000).toISOString()}`,
       };
     }
   }
@@ -96,10 +140,13 @@ export async function loadSnapshot(): Promise<{ snapshot: Snapshot; source: "rem
 
 export async function loadTape(): Promise<Tape> {
   if (CONFIG.dataSource === "remote" && CONFIG.snapshotRemoteUrl) {
-    const tapeUrl = CONFIG.snapshotRemoteUrl.replace(/snapshot\.json$/, "tape.json");
+    const tapeUrl = tapeUrlFor(CONFIG.snapshotRemoteUrl);
     try {
       const res = await fetch(tapeUrl, { next: { revalidate: 60 } });
-      if (res.ok) return (await res.json()) as Tape;
+      if (res.ok) {
+        const tape: unknown = await res.json();
+        if (isValidTape(tape)) return tape;
+      }
     } catch {
       // Fall through to local/seed
     }

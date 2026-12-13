@@ -2,6 +2,11 @@ import Link from "next/link";
 import { Reveal } from "@/components/Reveal";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { TaglineReveal } from "@/components/TaglineReveal";
+import { BpsCell, GradeChip, StateChip } from "@/components/Chips";
+import { FreshnessLine, StaleSnapshotBanner } from "@/components/Freshness";
+import { loadSnapshot } from "@/lib/snapshot";
+
+export const instant = false;
 
 const benefits = [
   {
@@ -54,11 +59,15 @@ const faq = [
   },
   {
     q: "Do I need a key or wallet?",
-    a: "No. The radar works with no key and no wallet. Keys unlock the live ticket and wallet check.",
+    a: "No. You never need your own API key, and nothing connects to or signs with your wallet. Data-provider keys run server-side; the wallet check is paste-an-address and read-only.",
+  },
+  {
+    q: "Why does a ticket differ from the radar?",
+    a: "The radar shows the collector snapshot at a $10K reference size. A ticket re-quotes live when you open it, so its numbers are from a later moment and can differ. Both are labelled snapshot or live.",
   },
   {
     q: "Where do quotes come from?",
-    a: "Real Solana DEX routing. Holdings come from Solana RPC.",
+    a: "Executable quotes come from Solana DEX routing via Jupiter; token and pool data from the CoinGecko API; the US share reference and market state from Finnhub. Holdings come from Solana RPC.",
   },
   {
     q: "Is this financial advice?",
@@ -66,20 +75,29 @@ const faq = [
   },
 ];
 
-export default function LandingPage() {
+export default async function LandingPage() {
+  const { snapshot } = await loadSnapshot();
+  const tracked = Object.values(snapshot.tokens).filter((t) => t.state !== "EXCLUDED");
+  const quoted = tracked
+    .filter((t) => t.exec?.routeOk)
+    .sort((a, b) => (b.reserveUsd ?? 0) - (a.reserveUsd ?? 0));
+  const proofRows = quoted.slice(0, 4);
+
   return (
     <main className="mx-auto max-w-6xl px-6 py-12 space-y-20">
-      {/* Hero */}
-      <Reveal>
-        <section className="space-y-6">
+      {/* Hero — rendered immediately, no fade-in: the headline and proof
+          panel must be legible on first paint. */}
+      <section className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+        <div className="space-y-6">
           <p className="text-xs text-muted-foreground">
             Solana tokenized equities
           </p>
           <h1
-            className="text-4xl sm:text-6xl font-semibold tracking-tight max-w-[680px] bg-gradient-to-r from-white to-[#9B9B9B] bg-clip-text text-transparent"
+            className="text-4xl sm:text-6xl font-semibold tracking-tight max-w-[680px] text-foreground"
             style={{ textWrap: "balance" }}
           >
-            Know what holding a stock on Solana really costs
+            Know what holding a stock on Solana{" "}
+            <span className="text-primary">really costs</span>
           </h1>
           <p
             className="text-base sm:text-lg text-muted-foreground max-w-[680px]"
@@ -92,22 +110,90 @@ export default function LandingPage() {
           <div className="flex flex-wrap gap-3">
             <Link
               href="/radar"
-              className="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-primary text-primary-foreground font-semibold hover:opacity-90 transition-all duration-700 ease-[cubic-bezier(0.32,0.72,0,1)] "
+              className="inline-flex items-center justify-center px-6 py-3 rounded-xl bg-primary text-primary-foreground font-semibold hover:opacity-90 transition-opacity duration-200"
             >
               Open the Radar
             </Link>
             <Link
               href="/methodology"
-              className="inline-flex items-center justify-center px-6 py-3 rounded-xl border border-border text-foreground hover:bg-muted transition-all duration-700 ease-[cubic-bezier(0.32,0.72,0,1)]"
+              className="inline-flex items-center justify-center px-6 py-3 rounded-xl border border-border text-foreground hover:bg-muted transition-colors duration-200"
             >
               Read the Methodology
             </Link>
           </div>
           <p className="text-sm text-muted-foreground">
             Live during US sessions. Real Solana DEX quotes. Data by CoinGecko API.
+            No key, no wallet connection.
           </p>
-        </section>
-      </Reveal>
+        </div>
+
+        {/* Live proof from the latest collector snapshot */}
+        <div className="rounded-2xl border border-border bg-card p-6 space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-sm font-semibold text-foreground">
+              Latest snapshot proof
+            </h2>
+            <span className="text-xs font-mono text-muted-foreground">
+              <FreshnessLine
+                updated={snapshot.updated}
+                marketOpen={snapshot.market.open}
+                lastCloseDate={snapshot.market.lastCloseDate}
+              />
+            </span>
+          </div>
+          <div className="grid grid-cols-3 gap-3 text-center">
+            <div className="rounded-xl border border-border bg-background px-2 py-3">
+              <div className="text-xl font-semibold font-mono text-foreground">{tracked.length}</div>
+              <div className="text-xs text-muted-foreground">tracked</div>
+            </div>
+            <div className="rounded-xl border border-border bg-background px-2 py-3">
+              <div className="text-xl font-semibold font-mono text-foreground">{quoted.length}</div>
+              <div className="text-xs text-muted-foreground">quoted at $10K</div>
+            </div>
+            <div className="rounded-xl border border-border bg-background px-2 py-3">
+              <div className="text-xl font-semibold font-mono text-foreground">{snapshot.excluded.length}</div>
+              <div className="text-xs text-muted-foreground">quarantined</div>
+            </div>
+          </div>
+          {proofRows.length > 0 ? (
+            <ul className="divide-y divide-border">
+              {proofRows.map((t) => (
+                <li key={t.mint} className="py-2.5 flex items-center justify-between gap-3 text-xs">
+                  <span className="min-w-0">
+                    <Link href={`/ticket/${t.mint}`} className="font-semibold text-foreground hover:underline">
+                      {t.symbol}
+                    </Link>{" "}
+                    <span className="text-muted-foreground">{t.issuerName}</span>
+                  </span>
+                  <span className="flex items-center gap-2 shrink-0">
+                    <span className="text-muted-foreground">buy $10K</span>
+                    <BpsCell bps={t.exec?.buyCostBps} />
+                    <StateChip state={t.state} />
+                    <GradeChip grade={t.grade} />
+                  </span>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="text-sm text-muted-foreground">
+              No executable $10K quotes in the latest snapshot yet.
+            </p>
+          )}
+          <p className="text-xs text-muted-foreground">
+            Snapshot figures at the $10K reference size
+            {!snapshot.market.open && snapshot.market.lastCloseDate
+              ? `, INDICATIVE vs the last US close (${snapshot.market.lastCloseDate})`
+              : ""}
+            . Open a ticket for a live re-quote at your size.
+          </p>
+        </div>
+      </section>
+
+      <StaleSnapshotBanner
+        updated={snapshot.updated}
+        marketOpen={snapshot.market.open}
+        lastCloseDate={snapshot.market.lastCloseDate}
+      />
 
       {/* Tagline reveal */}
       <Reveal>
