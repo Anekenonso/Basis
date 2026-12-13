@@ -10,10 +10,6 @@ Data by CoinGecko API · derived basis & US market state via Finnhub · executab
 
 ## Live session of Basis Walkthrough
 
-> **Screenshots are stale:** captured 2026-12-10, before the current UI and
-> data refreshes. Treat them as layout references only — numbers and some
-> screens have changed. Refresh during a US session before submitting.
-
 ![Home](public/screenshots/home.png)
 **Home** — "what does your on-chain exposure really cost to exit?"
 Plus the five core capabilities (executable cost at your size, a state label on every number, usable depth as a number, unit/corporate-action guard, wallet exit check) and an FAQ, so a visitor understands the product and where to start without reading docs.
