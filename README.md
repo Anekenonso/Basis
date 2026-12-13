@@ -26,6 +26,28 @@ Paste any Solana address (SPL or Token-2022) and see what each held tokenized st
 
 Findings are also shareable as a portable, linkable card (opengraph image, downloadable as a PNG) for a token and size, so a single number — and the state behind it — can travel outside the app.
 
+## Quickstart (run it locally)
+
+**Requires Node.js >= 20.9.0** (Node 22 LTS recommended; see `engines` in
+`package.json`) and npm.
+
+```bash
+git clone https://github.com/Anekenonso/Basis.git
+cd Basis
+cp .env.example .env.local   # defaults are fine — no keys needed to start
+npm ci --legacy-peer-deps
+npm run dev
+```
+
+Then open **http://localhost:3000**. Success check: the landing page loads
+with the hero and live-proof panel, and http://localhost:3000/radar shows
+the token radar (grades, basis in bps, market-state labels) powered by the
+committed seed snapshot — no API keys required for these snapshot-backed
+pages. Live features need keys/endpoints in `.env.local`: the wallet check
+requires `SOLANA_RPC_URL`, and the collector (`npm run collect`) requires
+CoinGecko + Finnhub keys (Jupiter key optional). See
+[Environment](#environment) below.
+
 ## How CoinGecko API is used
 
 CoinGecko is the source for the tokenized-stock universe and the onchain
@@ -68,24 +90,39 @@ Real DEX-routed quotes via Jupiter, wallet adapter + RPC reads for SPL and Token
 
 - `/` — hero + CTA
 - `/radar` — token radar
-- `/ticket/[mint]` — executable ticket (Jupiter ladder, usable depth, z-score, best venue)
-- `/asset/[symbol]` — asset comparison
+- `/ticket/[mint]` — executable ticket (Jupiter ladder, usable depth, z-score, best venue), e.g. `/ticket/Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh` (NVDA xStock)
+- `/asset/[symbol]` — asset comparison, e.g. `/asset/nvdax`
 - `/wallet` — wallet exit check (SPL + Token-2022, 25/50/100% exit sim, portfolio summary, capped demo simulation)
 - `/coverage`, `/methodology` — coverage and methodology
-- `/share/[symbol]/[size]` — share card (opengraph image)
-- API: `/api/radar`, `/api/state`, `/api/ticket/[mint]`, `/api/wallet`
+- `/share/[symbol]/[size]` — share card (opengraph image, downloadable PNG), e.g. `/share/nvdax/10000` ($10,000 size)
+- API: `/api/radar`, `/api/state`, `/api/ticket/[mint]` (e.g. `/api/ticket/Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh`), `/api/wallet`
 
 ## Environment
 
-Copy `.env.example` to `.env.local`. Keys: `COINGECKO_API_KEY`, `FINNHUB_API_KEY`, `JUPITER_API_KEY`, `SOLANA_RPC_URL`, `DATA_SOURCE`, `SNAPSHOT_REMOTE_URL`, `NEXT_PUBLIC_SITE_URL`, `DEMO_WALLET`, and optional threshold overrides (`QUARANTINE_BPS`, `STATE_MAX_AGE_SEC`, `TOLERANCE_BPS`).
+Copy `.env.example` to `.env.local` (`cp .env.example .env.local`); every
+variable in `.env.example` is listed here, and all can be left empty for a
+snapshot-backed local run. Keys/endpoints: `COINGECKO_API_KEY`,
+`COINGECKO_API_BASE` (optional CoinGecko base-URL override), `FINNHUB_API_KEY`,
+`JUPITER_API_KEY`, `JUPITER_API_BASE` (optional Jupiter base-URL override),
+`SOLANA_RPC_URL`. Data/site: `DATA_SOURCE`, `SNAPSHOT_REMOTE_URL`,
+`NEXT_PUBLIC_SITE_URL`, `DEMO_WALLET`. Optional methodology threshold
+overrides: `QUARANTINE_BPS`, `STATE_MAX_AGE_SEC`, `TOLERANCE_BPS`.
 
 ## Data
 
-`data/` holds `unit-status.json`, `snapshot.seed.json`, `tape.seed.json`. Collector runs in `.github/workflows/collect.yml`. Set `DATA_SOURCE=remote` + `SNAPSHOT_REMOTE_URL` for production.
+`data/` holds six files: `universe.json` (curated tokenized-stock/ETF
+universe), `unit-status.json` (per-token unit verification),
+`snapshot.json` + `tape.json` (latest collector output committed on `main`),
+and `snapshot.seed.json` + `tape.seed.json` (seed fallbacks that power a
+clean-clone run with no keys). Collector runs in
+`.github/workflows/collect.yml` and publishes fresh `snapshot.json`/`tape.json`
+to the `data` branch. Set `DATA_SOURCE=remote` + `SNAPSHOT_REMOTE_URL` for
+production so the site serves the collector's data branch, not the snapshot
+committed on `main`.
 
 ## Deployment
 
-Live: https://basis-beryl.vercel.app/. Vercel. `node >=20.9.0+`. Skip branch `data` on deploy. See `docs/STATUS.md` for phase status and `docs/SPIKE-RESULTS.md`.
+Live: https://basis-beryl.vercel.app/. Vercel (Node >= 20.9.0, see Quickstart). Skip branch `data` on deploy (Ignored Build Step). See `docs/STATUS.md` for phase status and `docs/SPIKE-RESULTS.md`.
 
 ## Roadmap (planned, not built)
 
@@ -108,3 +145,4 @@ None of this is built yet; it is intent, not a promise of dates.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
