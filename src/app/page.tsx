@@ -84,7 +84,7 @@ export default async function LandingPage() {
   const proofRows = quoted.slice(0, 4);
 
   return (
-    <main className="mx-auto max-w-6xl px-6 py-12 space-y-20">
+    <main className="mx-auto w-full min-w-0 max-w-6xl px-0 py-8 sm:px-6 sm:py-12 space-y-14 sm:space-y-20">
       {/* Hero — rendered immediately, no fade-in: the headline and proof
           panel must be legible on first paint. */}
       <section className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
@@ -128,7 +128,7 @@ export default async function LandingPage() {
         </div>
 
         {/* Live proof from the latest collector snapshot */}
-        <div className="rounded-2xl border border-border bg-card p-6 space-y-4">
+        <div className="min-w-0 rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="text-sm font-semibold text-foreground">
               Latest snapshot proof
@@ -158,14 +158,14 @@ export default async function LandingPage() {
           {proofRows.length > 0 ? (
             <ul className="divide-y divide-border">
               {proofRows.map((t) => (
-                <li key={t.mint} className="py-2.5 flex items-center justify-between gap-3 text-xs">
+                <li key={t.mint} className="py-2.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 text-xs">
                   <span className="min-w-0">
                     <Link href={`/ticket/${t.mint}`} className="font-semibold text-foreground hover:underline">
                       {t.symbol}
                     </Link>{" "}
                     <span className="text-muted-foreground">{t.issuerName}</span>
                   </span>
-                  <span className="flex items-center gap-2 shrink-0">
+                  <span className="flex flex-wrap items-center justify-end gap-2">
                     <span className="text-muted-foreground">buy $10K</span>
                     <BpsCell bps={t.exec?.buyCostBps} />
                     <StateChip state={t.state} />
@@ -242,7 +242,7 @@ export default async function LandingPage() {
 
       {/* Proof */}
       <Reveal>
-        <section className="space-y-4 rounded-2xl border border-border bg-card p-8">
+        <section className="space-y-4 rounded-2xl border border-border bg-card p-5 sm:p-8">
           <h2 className="text-2xl sm:text-3xl font-semibold" style={{ textWrap: "balance" }}>
             Built for correctness
           </h2>
