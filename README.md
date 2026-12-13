@@ -2,7 +2,7 @@
 
 # Basis
 
-**What does your on-chain exposure really cost to exit?** Basis is a Solana token radar that scores a curated universe of Solana tokens (basis points, grade, market state), exposes executable Jupiter quotes per token, checks an SPL/Token-2022 wallet's exit cost, and renders share cards. Next.js 16 + React 19 + Tailwind 4 + TypeScript.
+**What does your on-chain exposure really cost to exit?** Basis is a Solana token radar that scores a curated universe of Solana tokenized stocks and ETFs (basis points, grade, market state), exposes executable Jupiter quotes per token, checks an SPL/Token-2022 wallet's exit cost, and renders share cards. Next.js 16 + React 19 + Tailwind 4 + TypeScript.
 
 **What it answers:** which tokens are healthy, what exposure really costs at each size, and what a wallet must sell to exit.
 
@@ -53,7 +53,10 @@ No keys are needed for a clean-clone run of the snapshot-backed pages: the
 seed snapshot in `data/snapshot.seed.json` powers the radar. Live features
 need keys/endpoints: the wallet check requires `SOLANA_RPC_URL`, and the
 collector requires CoinGecko + Finnhub keys (Jupiter key optional). See
-`/coverage` for the unit status (88 VERIFIED / 16 UNVERIFIED).
+`/coverage` for live unit status. Counts move with each collector run —
+as of 13 Dec 2026 the radar tracked 83 tokens (23 quoted, 21 quarantined);
+the underlying universe file lists 104 assets (88 VERIFIED / 16 UNVERIFIED
+units), of which only those with usable pools are tracked in a snapshot.
 
 ## How Solana is used
 
@@ -65,7 +68,7 @@ Real DEX-routed quotes via Jupiter, wallet adapter + RPC reads for SPL and Token
 - `npm run build` / `npm run start` — production
 - `npm run lint` — ESLint
 - `npm run typecheck` — `tsc --noEmit`
-- `npm run test` — Vitest (11 suites, 25 tests)
+- `npm run test` — Vitest (49 tests)
 - `npm run verify` — build + typecheck + lint + test (build first: a clean clone has no Next-generated types until `next build` creates them)
 - `npm run collect` — run collector (`scripts/collect.ts`) to refresh snapshot/tape
 
