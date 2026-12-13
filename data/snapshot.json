@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "updated": 1797114097,
+  "updated": 1797162724,
   "market": {
     "open": false,
     "session": "closed",
-    "lastCloseDate": "2026-12-10"
+    "lastCloseDate": "2026-12-11"
   },
   "refSize": 10000,
   "tokens": {
@@ -17,24 +17,26 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.001701196801074",
-      "t": 1797114097,
+      "unitMultiplier": 1.001701196801074,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 128.8239750264,
-      "reserveUsd": 3971889.3936455543,
-      "vol24Usd": 2411951.10333091,
+      "pMid": 128.0585462771,
+      "reserveUsd": 4040890.5912060537,
+      "vol24Usd": 2109164.91827217,
       "topPoolConcentrated": false,
-      "rawBasisBps": 101.4644,
+      "rawBasisBps": 24.3914,
       "exec": {
         "n": 10000,
-        "buyCostBps": 65.8053,
-        "sellProceedsBps": 56.404,
-        "roundTripBps": 9.3486,
+        "buyCostBps": 42.7631,
+        "sellProceedsBps": 33.5421,
+        "roundTripBps": 9.1902,
         "routeOk": true,
-        "quoteT": 1797114129,
-        "priceImpactPct": 0.000592060269931269,
+        "quoteT": 1797162779,
+        "priceImpactPct": 0.00006377094400629185,
         "routeDexes": [
           "GoonFi V2",
+          "BisonFi",
           "Raydium CLMM",
           "Meteora DLMM"
         ]
@@ -44,8 +46,7 @@
         "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo": {
@@ -57,23 +58,23 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0028331738274692",
-      "t": 1797114097,
+      "unitMultiplier": 1.0028331738274692,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": 132.9816498641,
       "reserveUsd": 1628.8987217894876,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
-      "rawBasisBps": 427.4798,
+      "rawBasisBps": 398.0204,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": {
@@ -85,26 +86,28 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.001117004322444",
-      "t": 1797114097,
+      "unitMultiplier": 1.001117004322444,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 127.2708303503,
-      "reserveUsd": 862772.3978989432,
-      "vol24Usd": 251211.602318675,
+      "pMid": 128.3802738134,
+      "reserveUsd": 897005.774635237,
+      "vol24Usd": 247842.034541389,
       "topPoolConcentrated": false,
-      "rawBasisBps": -20.3222,
+      "rawBasisBps": 55.4405,
       "exec": {
         "n": 10000,
-        "buyCostBps": 46.1592,
-        "sellProceedsBps": 23.5726,
-        "roundTripBps": 22.5335,
+        "buyCostBps": 41.3883,
+        "sellProceedsBps": 25.9519,
+        "roundTripBps": 15.3965,
         "routeOk": true,
-        "quoteT": 1797114149,
-        "priceImpactPct": 0.0012282993066558502,
+        "quoteT": 1797162790,
+        "priceImpactPct": 0,
         "routeDexes": [
           "GoonFi V2",
-          "Raydium CLMM",
           "Meteora DLMM",
+          "BisonFi",
+          "Raydium CLMM",
           "Whirlpool"
         ]
       },
@@ -113,8 +116,7 @@
         "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "6yqHep7MGiy3tTkQv54BkjiATGdVszWZCp36j1VPCsF3": {
@@ -126,7 +128,8 @@
       "issuerName": "Securitize",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -135,13 +138,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1": {
@@ -153,28 +155,28 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 45.7664661733,
-      "reserveUsd": 2373584.2091700714,
-      "vol24Usd": 388073.579827525,
+      "pMid": 45.5104092035,
+      "reserveUsd": 2367700.4529042933,
+      "vol24Usd": 376065.096703381,
       "topPoolConcentrated": true,
-      "rawBasisBps": 382.5921,
+      "rawBasisBps": 324.503,
       "exec": {
         "n": 10000,
-        "buyCostBps": 374.3041,
-        "sellProceedsBps": 326.2476,
-        "roundTripBps": 46.5382,
+        "buyCostBps": 323.3631,
+        "sellProceedsBps": 276.0934,
+        "roundTripBps": 45.9997,
         "routeOk": true,
-        "quoteT": 1797114133,
-        "priceImpactPct": 0.0015219636032796308,
+        "quoteT": 1797162779,
+        "priceImpactPct": 0.0012479457584639328,
         "routeDexes": [
           "Raydium CLMM",
           "BisonFi",
           "Scorch",
-          "Byreal",
-          "Deriverse"
+          "Byreal"
         ]
       },
       "grade": "C",
@@ -183,8 +185,7 @@
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "6xHEyem9hmkGtVq6XGCiQUGpPsHBaoYuYdFNZa5ondo": {
@@ -196,7 +197,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -205,13 +207,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "8NxJNxfZKW2ST1ZmNbthRoHbXB9yB4Gi7V7vVV3KH38h": {
@@ -223,7 +224,8 @@
       "issuerName": "Securitize",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -232,13 +234,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "CRCL4kkDNmBCRjfrKJGqSnx7UsboEnjFpTTEvs5KmNmi": {
@@ -250,7 +251,8 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -259,13 +261,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8": {
@@ -277,24 +278,22 @@
       "issuerName": "xStocks",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 143.7208086907,
-      "reserveUsd": 1743736.6280787364,
-      "vol24Usd": 862190.773695038,
-      "topPoolConcentrated": true,
+      "pMid": 143.8773463471,
+      "reserveUsd": 1686909.718686898,
+      "vol24Usd": 1258329.53882988,
+      "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "wzAyQTorWyoVXuJKj2x8EqKEGJpS13z6EWE9z5Aondo": {
@@ -306,7 +305,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
       "pMid": 146.1918185341,
@@ -317,12 +317,10 @@
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
@@ -334,23 +332,22 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 144.977287509,
-      "reserveUsd": 3610548.5619728677,
-      "vol24Usd": 4770801.32882863,
+      "pMid": 145.2958866605,
+      "reserveUsd": 3777902.186081686,
+      "vol24Usd": 3956434.61729832,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "CkZoZ5vu2uuayHzJgavBjARyEeGrTMWMmbbt867jAFrj": {
@@ -362,7 +359,8 @@
       "issuerName": "Securitize",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
       "pMid": null,
@@ -373,12 +371,10 @@
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W": {
@@ -390,22 +386,23 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0057321559499792",
-      "t": 1797114097,
+      "unitMultiplier": 1.0057321559499792,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 717.6382751789,
-      "reserveUsd": 2669503.1086489363,
-      "vol24Usd": 1701694.48957545,
+      "pMid": 713.5970331997,
+      "reserveUsd": 2640673.995054731,
+      "vol24Usd": 1295656.57374827,
       "topPoolConcentrated": false,
-      "rawBasisBps": 175.0808,
+      "rawBasisBps": 60.1157,
       "exec": {
         "n": 10000,
-        "buyCostBps": 140.805,
-        "sellProceedsBps": 135.9477,
-        "roundTripBps": 4.7922,
+        "buyCostBps": 84.9171,
+        "sellProceedsBps": 80.0606,
+        "roundTripBps": 4.8179,
         "routeOk": true,
-        "quoteT": 1797114131,
-        "priceImpactPct": 0.00014334536515812996,
+        "quoteT": 1797162779,
+        "priceImpactPct": 0.0002557287754654341,
         "routeDexes": [
           "GoonFi V2",
           "Raydium CLMM",
@@ -417,8 +414,7 @@
         "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "k18WJUULWheRkSpSquYGdNNmtuE2Vbw1hpuUi92ondo": {
@@ -430,24 +426,24 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0094730727840426",
-      "t": 1797114097,
+      "unitMultiplier": 1.0094730727840426,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 715.5241296321,
-      "reserveUsd": 2466.4777634619845,
-      "vol24Usd": 361.3797056407,
+      "pMid": 717.6868256815,
+      "reserveUsd": 2473.531699715782,
+      "vol24Usd": 38.2890904152,
       "topPoolConcentrated": true,
-      "rawBasisBps": 145.1053,
+      "rawBasisBps": 80.278,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "SPYBo66VJPFjh1pXMb9Le53kDYWTK1zzYVDeVRWtsbi": {
@@ -459,22 +455,22 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 709.8540255575,
-      "reserveUsd": 134677.22458836765,
-      "vol24Usd": 13070.1152168587,
+      "pMid": 712.6020940818,
+      "reserveUsd": 135044.78691217094,
+      "vol24Usd": 3835.6252065259,
       "topPoolConcentrated": false,
-      "rawBasisBps": 64.7113,
+      "rawBasisBps": 103.675,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": {
@@ -486,22 +482,23 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0023772500603487",
-      "t": 1797114097,
+      "unitMultiplier": 1.0023772500603487,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 272.3035570131,
-      "reserveUsd": 1304491.4311803912,
-      "vol24Usd": 600468.68114353,
+      "pMid": 272.1678406963,
+      "reserveUsd": 1292825.0513689823,
+      "vol24Usd": 625406.877442129,
       "topPoolConcentrated": true,
-      "rawBasisBps": 128.4566,
+      "rawBasisBps": 99.3998,
       "exec": {
         "n": 10000,
-        "buyCostBps": 160.1342,
-        "sellProceedsBps": 106.3049,
-        "roundTripBps": 53.2631,
+        "buyCostBps": 113.8927,
+        "sellProceedsBps": 67.4276,
+        "roundTripBps": 46.154,
         "routeOk": true,
-        "quoteT": 1797114142,
-        "priceImpactPct": 0.0030174759806940615,
+        "quoteT": 1797162784,
+        "priceImpactPct": 0.0019640080350180316,
         "routeDexes": [
           "Whirlpool",
           "Raydium CLMM",
@@ -514,8 +511,7 @@
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo": {
@@ -527,23 +523,23 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0024603266374352",
-      "t": 1797114097,
+      "unitMultiplier": 1.0024603266374352,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": 269.427725815,
       "reserveUsd": 3654.4271547279413,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
-      "rawBasisBps": 21.4888,
+      "rawBasisBps": -3.1068,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "GooGLMvZtJZXHdNZy95RUrAMCCKxV6ghK3qE5ddBgVm5": {
@@ -555,25 +551,25 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0005396121901573",
-      "t": 1797114097,
+      "unitMultiplier": 1.0005396121901573,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 272.2166195895,
-      "reserveUsd": 266997.5575724912,
-      "vol24Usd": 9595.3875361858,
-      "topPoolConcentrated": true,
-      "rawBasisBps": 125.223,
+      "pMid": 271.9494192877,
+      "reserveUsd": 273262.63255519094,
+      "vol24Usd": 15093.760660346,
+      "topPoolConcentrated": false,
+      "rawBasisBps": 109.8289,
       "exec": {
         "n": 10000,
-        "buyCostBps": 148.4047,
-        "sellProceedsBps": 14.7787,
-        "roundTripBps": 133.4289,
+        "buyCostBps": 123.2997,
+        "sellProceedsBps": 31.097,
+        "roundTripBps": 91.917,
         "routeOk": true,
-        "quoteT": 1797114169,
-        "priceImpactPct": 0.003677620871608534,
+        "quoteT": 1797162810,
+        "priceImpactPct": 0.0053396742176193245,
         "routeDexes": [
           "Whirlpool",
-          "Raydium CLMM",
           "Meteora DLMM"
         ]
       },
@@ -582,9 +578,7 @@
         "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "2qXFRgxeYUkc19JBAzRvZZReAhVTWFd31m9qM2C3a2GK": {
@@ -596,7 +590,8 @@
       "issuerName": "Securitize",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -605,13 +600,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ": {
@@ -623,26 +617,28 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0027250296551051",
-      "t": 1797114097,
+      "unitMultiplier": 1.0027250296551051,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 643.6353145392,
-      "reserveUsd": 1762595.4710537058,
-      "vol24Usd": 248201.25138549,
+      "pMid": 644.6860480823,
+      "reserveUsd": 1755991.332166023,
+      "vol24Usd": 219838.378583368,
       "topPoolConcentrated": true,
-      "rawBasisBps": 47.8529,
+      "rawBasisBps": 36.9052,
       "exec": {
         "n": 10000,
-        "buyCostBps": 101.5057,
-        "sellProceedsBps": 63.4421,
-        "roundTripBps": 37.8236,
+        "buyCostBps": 77.7034,
+        "sellProceedsBps": 39.7798,
+        "roundTripBps": 37.7734,
         "routeOk": true,
-        "quoteT": 1797114138,
-        "priceImpactPct": 0.0017001237914399984,
+        "quoteT": 1797162781,
+        "priceImpactPct": 0.001104916164593273,
         "routeDexes": [
           "Raydium CLMM",
           "GoonFi V2",
           "Whirlpool",
+          "PancakeSwap",
           "Byreal"
         ]
       },
@@ -652,8 +648,7 @@
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "HrYNm6jTQ71LoFphjVKBTdAE4uja7WsmLG8VxB8ondo": {
@@ -665,7 +660,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0040824301802083",
-      "t": 1797114097,
+      "unitMultiplier": 1.0040824301802083,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -674,13 +670,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "QQQvDYxG7g11Rr4rnaJqDddmP9ocH74YhE3mDaG37R9": {
@@ -692,25 +687,26 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 643.7495404638,
-      "reserveUsd": 469550.0345997542,
-      "vol24Usd": 10715.7876683598,
-      "topPoolConcentrated": false,
-      "rawBasisBps": 49.6361,
+      "pMid": 646.687349806,
+      "reserveUsd": 453904.43917125,
+      "vol24Usd": 25294.8104465621,
+      "topPoolConcentrated": true,
+      "rawBasisBps": 95.4985,
       "exec": {
         "n": 10000,
-        "buyCostBps": 76.9287,
-        "sellProceedsBps": 20.4459,
-        "roundTripBps": 56.3675,
+        "buyCostBps": 89.0706,
+        "sellProceedsBps": 31.9671,
+        "roundTripBps": 56.9215,
         "routeOk": true,
-        "quoteT": 1797114162,
-        "priceImpactPct": 0.001994515854865864,
+        "quoteT": 1797162806,
+        "priceImpactPct": 0.0018832317227753942,
         "routeDexes": [
-          "Meteora DLMM",
           "Raydium CLMM",
+          "Meteora DLMM",
           "Whirlpool"
         ]
       },
@@ -719,8 +715,8 @@
         "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH": {
@@ -732,22 +728,23 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.1107874769543729",
-      "t": 1797114097,
+      "unitMultiplier": 1.1107874769543729,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 103.3178283988,
-      "reserveUsd": 179493.85384904238,
-      "vol24Usd": 12646.4850923629,
+      "pMid": 102.7706245934,
+      "reserveUsd": 176664.65289294705,
+      "vol24Usd": 10927.8685221356,
       "topPoolConcentrated": true,
-      "rawBasisBps": 1235.0836,
+      "rawBasisBps": 60.9516,
       "exec": {
         "n": 10000,
-        "buyCostBps": 1316.6918,
-        "sellProceedsBps": 1137.7986,
-        "roundTripBps": 160.6181,
+        "buyCostBps": 154.6059,
+        "sellProceedsBps": -9.6913,
+        "roundTripBps": 164.4565,
         "routeOk": true,
-        "quoteT": 1797114173,
-        "priceImpactPct": 0.007996934561920658,
+        "quoteT": 1797162819,
+        "priceImpactPct": 0.006506580623609362,
         "routeDexes": [
           "Raydium CLMM"
         ]
@@ -759,8 +756,7 @@
       "flags": [
         "Concentration: one pool holds >90% of reserve",
         "Wide round trip (>150 bps)",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "y6kSRF4i9tfMMjZziPHtQE1PeUS6bWEHTzZMFgXondo": {
@@ -772,7 +768,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.077048554477006",
-      "t": 1797114097,
+      "unitMultiplier": 1.077048554477006,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -781,13 +778,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "STRCfnmWSabEJzhJdT1zNYv1Aub82Zf1JqeyzCHCsPT": {
@@ -799,7 +795,8 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -808,13 +805,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ": {
@@ -826,26 +822,27 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 62.7851120597,
-      "reserveUsd": 844395.4367445958,
-      "vol24Usd": 250613.806405942,
+      "pMid": 62.4157322306,
+      "reserveUsd": 852096.864579323,
+      "vol24Usd": 168303.094374065,
       "topPoolConcentrated": false,
-      "rawBasisBps": 436.3551,
+      "rawBasisBps": 374.9555,
       "exec": {
         "n": 10000,
-        "buyCostBps": 521.4153,
-        "sellProceedsBps": 381.1641,
-        "roundTripBps": 135.1016,
+        "buyCostBps": 399.5936,
+        "sellProceedsBps": 260.3788,
+        "roundTripBps": 135.6819,
         "routeOk": true,
-        "quoteT": 1797114151,
-        "priceImpactPct": 0.007178375803497339,
+        "quoteT": 1797162793,
+        "priceImpactPct": 0.0028845716518670415,
         "routeDexes": [
           "BisonFi",
-          "Raydium CLMM",
-          "Meteora DLMM"
+          "Meteora DLMM",
+          "Raydium CLMM"
         ]
       },
       "grade": "C",
@@ -853,8 +850,7 @@
         "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "FSz4ouiqXpHuGPcpacZfTzbMjScoj5FfzHkiyu2ondo": {
@@ -866,7 +862,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -875,13 +872,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz": {
@@ -893,22 +889,22 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 62.8065663488,
-      "reserveUsd": 143411.9462136349,
-      "vol24Usd": 271171.757617706,
+      "pMid": 63.0606568934,
+      "reserveUsd": 143011.61735614736,
+      "vol24Usd": 91305.4975471775,
       "topPoolConcentrated": false,
-      "rawBasisBps": 439.9213,
+      "rawBasisBps": 482.1571,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
@@ -920,25 +916,27 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 352.5709428485,
-      "reserveUsd": 2033384.251760798,
-      "vol24Usd": 1209655.40912081,
+      "pMid": 351.6133020168,
+      "reserveUsd": 2000161.0647470097,
+      "vol24Usd": 1281047.52753404,
       "topPoolConcentrated": true,
-      "rawBasisBps": 97.4008,
+      "rawBasisBps": 69.9746,
       "exec": {
         "n": 10000,
-        "buyCostBps": 71.9382,
-        "sellProceedsBps": 64.2093,
-        "roundTripBps": 7.6796,
+        "buyCostBps": 85.2136,
+        "sellProceedsBps": 76.9314,
+        "roundTripBps": 8.219,
         "routeOk": true,
-        "quoteT": 1797114136,
-        "priceImpactPct": 0.00042550161763430053,
+        "quoteT": 1797162779,
+        "priceImpactPct": 0.0005482189926662028,
         "routeDexes": [
           "GoonFi V2",
-          "Raydium CLMM",
+          "Meteora DLMM",
+          "Denali",
           "Whirlpool"
         ]
       },
@@ -948,8 +946,7 @@
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo": {
@@ -961,7 +958,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -970,14 +968,13 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S": {
@@ -989,28 +986,27 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 351.3063281837,
-      "reserveUsd": 764784.7958062638,
-      "vol24Usd": 49005.4242207647,
+      "pMid": 352.3445039802,
+      "reserveUsd": 758594.1451014007,
+      "vol24Usd": 61581.803214944,
       "topPoolConcentrated": true,
-      "rawBasisBps": 61.183,
+      "rawBasisBps": 90.9157,
       "exec": {
         "n": 10000,
-        "buyCostBps": 74.5218,
-        "sellProceedsBps": 44.8586,
-        "roundTripBps": 29.5307,
+        "buyCostBps": 89.7639,
+        "sellProceedsBps": 69.9677,
+        "roundTripBps": 19.6586,
         "routeOk": true,
-        "quoteT": 1797114153,
-        "priceImpactPct": 0.002298149888845297,
+        "quoteT": 1797162795,
+        "priceImpactPct": 0.0017484322975408,
         "routeDexes": [
           "GoonFi V2",
-          "Raydium CLMM",
-          "Whirlpool",
           "Meteora DLMM",
-          "Denali"
+          "Whirlpool"
         ]
       },
       "grade": "C",
@@ -1019,8 +1015,7 @@
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "HMgreFGFGZswE8L2zF2hNeWaSunwFAV93gWiTB9tjFUv": {
@@ -1032,7 +1027,8 @@
       "issuerName": "Securitize",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1041,13 +1037,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "Fz9edBpaURPPzpKVRR1A8PENYDEgHqwx5D5th28ondo": {
@@ -1059,24 +1054,24 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0012311616805454",
-      "t": 1797114097,
+      "unitMultiplier": 1.0012311616805454,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 771.0522102043,
-      "reserveUsd": 1513.5182708380096,
+      "pMid": 766.9296708164,
+      "reserveUsd": 1520.883669305553,
       "vol24Usd": 0,
       "topPoolConcentrated": true,
-      "rawBasisBps": 188.9952,
+      "rawBasisBps": 122.0564,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1": {
@@ -1088,24 +1083,26 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0001831862983042",
-      "t": 1797114097,
+      "unitMultiplier": 1.0001831862983042,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 770.7117004995,
-      "reserveUsd": 1431554.3673973999,
-      "vol24Usd": 905843.301292908,
+      "pMid": 767.6256338261,
+      "reserveUsd": 2879122.773536668,
+      "vol24Usd": 608964.922463988,
       "topPoolConcentrated": true,
-      "rawBasisBps": 184.4955,
+      "rawBasisBps": 141.8572,
       "exec": {
         "n": 10000,
-        "buyCostBps": 164.6194,
-        "sellProceedsBps": 124.0015,
-        "roundTripBps": 40.1204,
+        "buyCostBps": 162.6843,
+        "sellProceedsBps": 108.0022,
+        "roundTripBps": 54.0978,
         "routeOk": true,
-        "quoteT": 1797114140,
-        "priceImpactPct": 0.0007485146291375998,
+        "quoteT": 1797162779,
+        "priceImpactPct": 0.0011692577901328946,
         "routeDexes": [
-          "Meteora DLMM"
+          "Meteora DLMM",
+          "Raydium CLMM"
         ]
       },
       "grade": "C",
@@ -1114,8 +1111,7 @@
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsQLZycSZ7QnBBdBXQaTbQdiUcbRqjNJgyBGAMzhHav": {
@@ -1127,23 +1123,23 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0004015986353854",
-      "t": 1797114097,
+      "unitMultiplier": 1.0004015986353854,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 745.4738837963,
-      "reserveUsd": 3581.8325914144443,
-      "vol24Usd": 7.81827643395,
+      "pMid": 754.7911985126,
+      "reserveUsd": 3509.695612744939,
+      "vol24Usd": 10.54049838044,
       "topPoolConcentrated": false,
-      "rawBasisBps": -149.0072,
+      "rawBasisBps": -29.8884,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "isRSJECP9yFPv9YejzGUdjzAGHbF2x5DpVeDqAiondo": {
@@ -1155,7 +1151,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0004694120619337",
-      "t": 1797114097,
+      "unitMultiplier": 1.0004694120619337,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1164,13 +1161,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "SoXLRsBe4uEwGPqqXsyaWJe8ecTpf5YMYtFgxwRU88n": {
@@ -1182,7 +1178,8 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1191,13 +1188,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsdZDkoMdUb6iKDAKKappuM7C1Q2HmTqC8jNujbfmCu": {
@@ -1209,7 +1205,8 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1218,14 +1215,13 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL": {
@@ -1237,24 +1233,23 @@
       "issuerName": "xStocks",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 119.9673105233,
-      "reserveUsd": 69159.4381423456,
-      "vol24Usd": 30946.5804652083,
+      "pMid": 120.2716537684,
+      "reserveUsd": 69780.87772874578,
+      "vol24Usd": 31296.6087428605,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "5Kz7Xs8iWvEZFBsyAVDVKgEzNc8KTFxE7eX2Q9jondo": {
@@ -1266,10 +1261,11 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 127.2714639739,
+      "pMid": 141.5846161609,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
@@ -1277,12 +1273,10 @@
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM": {
@@ -1294,22 +1288,22 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 54.634473962,
-      "reserveUsd": 140194.9532857701,
-      "vol24Usd": 6530.399678622,
+      "pMid": 54.9456248384,
+      "reserveUsd": 142940.04937765657,
+      "vol24Usd": 10092.0732970471,
       "topPoolConcentrated": false,
-      "rawBasisBps": -2.841,
+      "rawBasisBps": 54.0942,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "cJpUMp5R7rZ6fGeLHbHhrRuJzK9mkyKDjZqNpT3ondo": {
@@ -1321,7 +1315,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1330,14 +1325,13 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "iNTCy1qTsUEZQe3DSocLz1ZXXai34Gdw8THQh5rxFaF": {
@@ -1349,24 +1343,24 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 54.7575866923,
-      "reserveUsd": 90150.82803352592,
-      "vol24Usd": 5351.9403412481,
+      "pMid": 54.9733793144,
+      "reserveUsd": 90638.76939951815,
+      "vol24Usd": 9148.8791995492,
       "topPoolConcentrated": true,
-      "rawBasisBps": 19.6865,
+      "rawBasisBps": 59.1728,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "CqW2pd6dCPG9xKZfAsTovzDsMmAGKJSDBNcwM96ondo": {
@@ -1378,7 +1372,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0103779569581912",
-      "t": 1797114097,
+      "unitMultiplier": 1.0103779569581912,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1387,13 +1382,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "DiRshqNDE68bWbGdLHm1GwQ76MvWQG3af6w1NdQondo": {
@@ -1405,7 +1399,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1414,13 +1409,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "NBiSF3UaVUFtRzHwAfxyHsBCAZWGEKnMpewAE4oh7BG": {
@@ -1432,22 +1426,23 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 86.0203373635,
-      "reserveUsd": 177380.1154853469,
-      "vol24Usd": 12210.3048562957,
+      "pMid": 86.1792031572,
+      "reserveUsd": 178244.10025677667,
+      "vol24Usd": 12521.3921795132,
       "topPoolConcentrated": false,
-      "rawBasisBps": 205.2838,
+      "rawBasisBps": 224.1314,
       "exec": {
         "n": 10000,
-        "buyCostBps": 738.9317,
-        "sellProceedsBps": -312.74,
-        "roundTripBps": 1085.6235,
+        "buyCostBps": 676.1718,
+        "sellProceedsBps": -438.4074,
+        "roundTripBps": 1165.6836,
         "routeOk": true,
-        "quoteT": 1797114178,
-        "priceImpactPct": 0.044180926108378885,
+        "quoteT": 1797162815,
+        "priceImpactPct": 0.04129405446529863,
         "routeDexes": [
           "Meteora DLMM",
           "Raydium CLMM",
@@ -1461,8 +1456,7 @@
       "flags": [
         "Wide round trip (>150 bps)",
         "Reference not live",
-        "Quote mismatch (>200 bps from mid)",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Quote mismatch (>200 bps from mid)"
       ]
     },
     "Xsii5eERa2sKFyTHQqdYxpxL5xoUSLVurzHeqBEMBho": {
@@ -1474,7 +1468,8 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1483,14 +1478,13 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp": {
@@ -1502,22 +1496,23 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0032690125398187",
-      "t": 1797114097,
+      "unitMultiplier": 1.0032690125398187,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 342.4167441492,
-      "reserveUsd": 461101.54446324706,
-      "vol24Usd": 52245.1685389308,
+      "pMid": 342.1146012541,
+      "reserveUsd": 462085.624140233,
+      "vol24Usd": 152472.317878956,
       "topPoolConcentrated": false,
-      "rawBasisBps": 111.2282,
+      "rawBasisBps": 69.3893,
       "exec": {
         "n": 10000,
-        "buyCostBps": 128.8015,
-        "sellProceedsBps": 56.4405,
-        "roundTripBps": 71.9549,
+        "buyCostBps": 92.5513,
+        "sellProceedsBps": 22.7316,
+        "roundTripBps": 69.6613,
         "routeOk": true,
-        "quoteT": 1797114165,
-        "priceImpactPct": 0.003397477341307071,
+        "quoteT": 1797162804,
+        "priceImpactPct": 0.004474571343591571,
         "routeDexes": [
           "Raydium CLMM",
           "Whirlpool"
@@ -1528,8 +1523,7 @@
         "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "123mYEnRLM2LLYsJW3K6oyYh8uP1fngj732iG638ondo": {
@@ -1541,7 +1535,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0039083015136119",
-      "t": 1797114097,
+      "unitMultiplier": 1.0039083015136119,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1550,14 +1545,13 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "AAPLEDt8RpzPgXyhvFzkMBofvFSQw9gpeMCoUdPdLnB8": {
@@ -1569,23 +1563,23 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0005319627819464",
-      "t": 1797114097,
+      "unitMultiplier": 1.0005319627819464,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 340.2578830499,
-      "reserveUsd": 111077.15279006319,
-      "vol24Usd": 1629.9545808038,
+      "pMid": 340.587246757,
+      "reserveUsd": 110460.91500667519,
+      "vol24Usd": 1403.370271016,
       "topPoolConcentrated": true,
-      "rawBasisBps": 47.4792,
+      "rawBasisBps": 51.8578,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "3J7XcwApkHKUKnNL6bbrA5pmFhCKZ3RB9VG63aAukBzD": {
@@ -1597,7 +1591,8 @@
       "issuerName": "Securitize",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1606,13 +1601,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "8jo8yuaQj2t48rKKUy5V7txxVihDo1Ayb2HvuBwSisS3": {
@@ -1624,7 +1618,8 @@
       "issuerName": "Republic",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
       "pMid": null,
@@ -1635,12 +1630,10 @@
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": {
@@ -1652,23 +1645,22 @@
       "issuerName": "PreStocks",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 1531.94010503,
-      "reserveUsd": 539561.7378453345,
-      "vol24Usd": 4920032.24293417,
+      "pMid": 1529.6487461484,
+      "reserveUsd": 524783.4495012987,
+      "vol24Usd": 1922715.79691757,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "oPAiAikWTaFj9RYoRFD35ccfwhnMcB3ThgBZRHSkjTZ": {
@@ -1680,24 +1672,23 @@
       "issuerName": "Tessera Tokenized Pre-IPO Assets",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 1015.8999607409,
-      "reserveUsd": 489607.0208779759,
-      "vol24Usd": 54036.9110109604,
+      "pMid": 1015.9050934137,
+      "reserveUsd": 490803.21379662445,
+      "vol24Usd": 37877.9317835242,
       "topPoolConcentrated": true,
       "rawBasisBps": null,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "fDxs5y12E7x7jBwCKBXGqt71uJmCWsAQ3Srkte6ondo": {
@@ -1709,7 +1700,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0028269183053495",
-      "t": 1797114097,
+      "unitMultiplier": 1.0028269183053495,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1718,14 +1710,13 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu": {
@@ -1737,22 +1728,23 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.002298265651938",
-      "t": 1797114097,
+      "unitMultiplier": 1.002298265651938,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 693.3838416568,
-      "reserveUsd": 706962.411685552,
-      "vol24Usd": 247708.756344899,
+      "pMid": 691.3329797245,
+      "reserveUsd": 703416.996598766,
+      "vol24Usd": 88117.0309785787,
       "topPoolConcentrated": true,
-      "rawBasisBps": 87.9309,
+      "rawBasisBps": 35.0301,
       "exec": {
         "n": 10000,
-        "buyCostBps": 111.1136,
-        "sellProceedsBps": 26.1408,
-        "roundTripBps": 84.7512,
+        "buyCostBps": 88.6586,
+        "sellProceedsBps": 6.9721,
+        "roundTripBps": 81.6296,
         "routeOk": true,
-        "quoteT": 1797114156,
-        "priceImpactPct": 0.004904139038569915,
+        "quoteT": 1797162797,
+        "priceImpactPct": 0.005564230236731767,
         "routeDexes": [
           "Raydium CLMM",
           "Whirlpool"
@@ -1764,8 +1756,7 @@
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "METAaH6MMZZgy2CTEJq3QdNi7AFVTV3NxHFBfFgLEDd": {
@@ -1777,22 +1768,23 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 690.7491440586,
-      "reserveUsd": 1124054.5716732217,
-      "vol24Usd": 30972.6425863945,
+      "pMid": 690.7836549928,
+      "reserveUsd": 1124847.0423417012,
+      "vol24Usd": 20738.7501659204,
       "topPoolConcentrated": false,
-      "rawBasisBps": 49.5991,
+      "rawBasisBps": 50.1012,
       "exec": {
         "n": 10000,
-        "buyCostBps": 81.4525,
-        "sellProceedsBps": 7.2428,
-        "roundTripBps": 74.1559,
+        "buyCostBps": 82.5445,
+        "sellProceedsBps": 10.6392,
+        "roundTripBps": 71.8288,
         "routeOk": true,
-        "quoteT": 1797114145,
-        "priceImpactPct": 0.005424466174565425,
+        "quoteT": 1797162786,
+        "priceImpactPct": 0.005002992774974586,
         "routeDexes": [
           "Whirlpool",
           "Raydium CLMM"
@@ -1803,8 +1795,7 @@
         "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "3jVWyof7Ks14Kpd4GmKk6c8ktErxPMEwD9XR2VfJKeu1": {
@@ -1816,7 +1807,8 @@
       "issuerName": "Securitize",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1825,13 +1817,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsnhgGRQwhExfS2bmWzR6EYddKGPRGDEjeJsatkmKqU": {
@@ -1843,25 +1834,23 @@
       "issuerName": "xStocks",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Non-US equity (KRX); no free US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 131.0799348398,
-      "reserveUsd": 2344.8480212603113,
-      "vol24Usd": 7.8591915314,
-      "topPoolConcentrated": true,
+      "pMid": 132.2244094709,
+      "reserveUsd": 2348.38120447245,
+      "vol24Usd": 15.9014233114,
+      "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3": {
@@ -1873,24 +1862,23 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Non-US equity (KRX); no free US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 131.5804358403,
-      "reserveUsd": 878775.7032262799,
-      "vol24Usd": 36067.0200020203,
+      "pMid": 131.5622953443,
+      "reserveUsd": 871403.566689244,
+      "vol24Usd": 156974.917922842,
       "topPoolConcentrated": true,
       "rawBasisBps": null,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "Huyb2fyDDjSuDKCRWsN9ci2rmcgPo6NFiLbx9ZDondo": {
@@ -1902,7 +1890,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Non-US equity (KRX); no free US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
       "pMid": null,
@@ -1913,12 +1902,10 @@
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg": {
@@ -1930,26 +1917,26 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 253.4306820226,
-      "reserveUsd": 517918.6223527884,
-      "vol24Usd": 363541.49695389,
+      "pMid": 253.7776900373,
+      "reserveUsd": 513383.4803968101,
+      "vol24Usd": 295793.529329267,
       "topPoolConcentrated": false,
-      "rawBasisBps": 41.2331,
+      "rawBasisBps": 54.982,
       "exec": {
         "n": 10000,
-        "buyCostBps": 80.443,
-        "sellProceedsBps": 0.8787,
-        "roundTripBps": 79.5573,
+        "buyCostBps": 110.1042,
+        "sellProceedsBps": 29.8222,
+        "roundTripBps": 80.0433,
         "routeOk": true,
-        "quoteT": 1797114160,
-        "priceImpactPct": 0.0013511600653926274,
+        "quoteT": 1797162801,
+        "priceImpactPct": 0.004166689654596739,
         "routeDexes": [
-          "Whirlpool",
           "Raydium CLMM",
-          "Byreal",
+          "Whirlpool",
           "Archer"
         ]
       },
@@ -1958,8 +1945,7 @@
         "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "14Tqdo8V1FhzKsE3W2pFsZCzYPQxxupXRcqw9jv6ondo": {
@@ -1971,7 +1957,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -1980,13 +1967,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "AMZNw7cwU9L9c7ewZXxTws2PwQYxBGm2Rxg3FLDBJz9B": {
@@ -1998,26 +1984,28 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 254.1721321625,
-      "reserveUsd": 156645.781626969,
-      "vol24Usd": 15382.0555275392,
+      "pMid": 254.5581235763,
+      "reserveUsd": 155994.6181495645,
+      "vol24Usd": 28930.4245433631,
       "topPoolConcentrated": true,
-      "rawBasisBps": 70.6103,
+      "rawBasisBps": 85.9037,
       "exec": {
         "n": 10000,
-        "buyCostBps": 105.1884,
-        "sellProceedsBps": -2.6307,
-        "roundTripBps": 107.8475,
+        "buyCostBps": 117.1604,
+        "sellProceedsBps": 63.5437,
+        "roundTripBps": 53.2782,
         "routeOk": true,
-        "quoteT": 1797114180,
-        "priceImpactPct": 0.004187535461582667,
+        "quoteT": 1797162821,
+        "priceImpactPct": 0.0019438800951221678,
         "routeDexes": [
           "Whirlpool",
+          "Raydium CLMM",
           "Archer",
-          "Raydium CLMM"
+          "Denali"
         ]
       },
       "grade": "C",
@@ -2026,8 +2014,7 @@
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "8kVtvtb8cj512xeweEchkNVUccvcXq2Yo7CvDPZpytBP": {
@@ -2039,7 +2026,8 @@
       "issuerName": "Securitize",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2048,13 +2036,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu": {
@@ -2066,26 +2053,27 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 100.0825650762,
-      "reserveUsd": 389597.47018991306,
-      "vol24Usd": 51463.657764689,
+      "pMid": 99.7580106643,
+      "reserveUsd": 420191.3608951622,
+      "vol24Usd": 58118.0141672897,
       "topPoolConcentrated": true,
-      "rawBasisBps": 261.721,
+      "rawBasisBps": 228.4436,
       "exec": {
         "n": 10000,
-        "buyCostBps": 326.6913,
-        "sellProceedsBps": 138.226,
-        "roundTripBps": 185.8958,
+        "buyCostBps": 360.0861,
+        "sellProceedsBps": 170.9424,
+        "roundTripBps": 185.9648,
         "routeOk": true,
-        "quoteT": 1797114167,
-        "priceImpactPct": 0.003934328846905493,
+        "quoteT": 1797162808,
+        "priceImpactPct": 0.009307205971931937,
         "routeDexes": [
-          "Raydium CLMM",
           "BisonFi",
-          "Whirlpool"
+          "Whirlpool",
+          "Raydium CLMM"
         ]
       },
       "grade": "C",
@@ -2095,8 +2083,7 @@
       "flags": [
         "Concentration: one pool holds >90% of reserve",
         "Wide round trip (>150 bps)",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "5u6KDiNJXxX4rGMfYT4BApZQC5CuDNrG6MHkwp1ondo": {
@@ -2108,7 +2095,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2117,13 +2105,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "CoiNzDC8qN2NiBy4ExBPHyVRFNq8J3Pvubq4HurSiVNq": {
@@ -2135,7 +2122,8 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": 101.2152701069,
@@ -2144,15 +2132,14 @@
       "topPoolConcentrated": true,
       "rawBasisBps": 377.8602,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsjQP3iMAaQ3kQScQKthQpx9ALRbjKAjQtHg6TFomoc": {
@@ -2164,25 +2151,24 @@
       "issuerName": "xStocks",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Quarantined: Token-2022 scaledUiAmountConfig multiplier=2.008976295242212 (split/ratio outlier)",
-      "t": 1797114097,
+      "unitMultiplier": 2.008976295242212,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 93.0395362589,
-      "reserveUsd": 44823.95490981922,
-      "vol24Usd": 1085.5043375395,
+      "pMid": 94.9209376004,
+      "reserveUsd": 45089.17761787136,
+      "vol24Usd": 94.5906734847,
       "topPoolConcentrated": true,
-      "rawBasisBps": 10261.2231,
+      "rawBasisBps": 289.2881,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "14W1itEkV7k1W819mLSknFTaMmkCtPokbF2tRkPUondo": {
@@ -2194,7 +2180,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0040316313703126",
-      "t": 1797114097,
+      "unitMultiplier": 1.0040316313703126,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2203,14 +2190,13 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "HjrN6ChZK2QRL6hMXayjGPLFvxhgjwKEy135VRjondo": {
@@ -2222,22 +2208,22 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0279479839285097",
-      "t": 1797114097,
-      "state": "INDICATIVE",
-      "reason": "market closed: indicative vs last regular close",
+      "unitMultiplier": 1.0279479839285097,
+      "t": 1797162724,
+      "state": "EXCLUDED",
+      "reason": "basis outlier (-550.6 bps after unit-multiplier adjustment), check units or corporate action",
       "pMid": 97.6686585892,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
-      "rawBasisBps": -286.5581,
+      "rawBasisBps": -550.6484,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsYD72ntjj7ZwoFDZCDmN2gamTcLpnywqvG7PQN5vCN": {
@@ -2249,7 +2235,8 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0170111502394308",
-      "t": 1797114097,
+      "unitMultiplier": 1.0170111502394308,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2258,14 +2245,13 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "iy11ytbSGcUnrjE6Lfv78TFqxKyUESfku1FugS9ondo": {
@@ -2277,23 +2263,23 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 46.0305606507,
-      "reserveUsd": 36255.99487217733,
-      "vol24Usd": 0.07472012025,
+      "pMid": 37.9901257536,
+      "reserveUsd": 36254.444157565136,
+      "vol24Usd": 0.6815487954,
       "topPoolConcentrated": false,
-      "rawBasisBps": 1706.6533,
+      "rawBasisBps": -338.2183,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsxAd6okt8y1RRK6gNg7iJaqiWNiq5Md5EDf3ZrF2dm": {
@@ -2305,23 +2291,23 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 39.7629847465,
-      "reserveUsd": 4418.945348488698,
-      "vol24Usd": 1.06254836755,
+      "pMid": 39.8601869993,
+      "reserveUsd": 4426.483930894403,
+      "vol24Usd": 0.77643246014,
       "topPoolConcentrated": false,
-      "rawBasisBps": 112.6614,
+      "rawBasisBps": 137.3822,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "keybg184d4vyXeQdFqs4o99YsMg7xBthxTJ6Ky3ondo": {
@@ -2333,7 +2319,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0113423361202458",
-      "t": 1797114097,
+      "unitMultiplier": 1.0113423361202458,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2342,13 +2329,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsafvsGtzFqqHgTnA3aPC83EAMkacU5mcGtcSayhpVV": {
@@ -2360,23 +2346,23 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.004065035082054",
-      "t": 1797114097,
+      "unitMultiplier": 1.004065035082054,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 337.4937819083,
-      "reserveUsd": 31487.651925230577,
-      "vol24Usd": 846.242844783,
+      "pMid": 336.409451053,
+      "reserveUsd": 31485.844000130994,
+      "vol24Usd": 543.339142937,
       "topPoolConcentrated": false,
-      "rawBasisBps": 197.111,
+      "rawBasisBps": 123.1976,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "hWfiw4mcxT8rnNFkk6fsCQSxoxgZ9yVhB6tyeVcondo": {
@@ -2388,7 +2374,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2397,14 +2384,13 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re": {
@@ -2416,25 +2402,27 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 343.4754852832,
-      "reserveUsd": 934117.8348679588,
-      "vol24Usd": 1719650.71838922,
+      "pMid": 339.7854111701,
+      "reserveUsd": 954864.6007864142,
+      "vol24Usd": 436412.065110859,
       "topPoolConcentrated": false,
-      "rawBasisBps": 78.8018,
+      "rawBasisBps": -29.4782,
       "exec": {
         "n": 10000,
-        "buyCostBps": 40.0805,
-        "sellProceedsBps": 2.3607,
-        "roundTripBps": 37.7108,
+        "buyCostBps": 40.7436,
+        "sellProceedsBps": 4.824,
+        "roundTripBps": 35.9023,
         "routeOk": true,
-        "quoteT": 1797114147,
-        "priceImpactPct": 0.0029282049524335173,
+        "quoteT": 1797162788,
+        "priceImpactPct": 0.0021454619480155757,
         "routeDexes": [
           "Whirlpool",
-          "Raydium CLMM"
+          "Raydium CLMM",
+          "BisonFi"
         ]
       },
       "grade": "C",
@@ -2442,8 +2430,7 @@
         "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX": {
@@ -2455,22 +2442,23 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0059033904787456",
-      "t": 1797114097,
+      "unitMultiplier": 1.0059033904787456,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 444.1894394452,
-      "reserveUsd": 649124.1580792391,
-      "vol24Usd": 37041.1336279215,
+      "pMid": 446.1510000548,
+      "reserveUsd": 654722.9014281564,
+      "vol24Usd": 225351.678462422,
       "topPoolConcentrated": false,
-      "rawBasisBps": 97.2799,
+      "rawBasisBps": 82.3499,
       "exec": {
         "n": 10000,
-        "buyCostBps": 171.8397,
-        "sellProceedsBps": 60.9555,
-        "roundTripBps": 110.2124,
+        "buyCostBps": 104.4559,
+        "sellProceedsBps": 16.36,
+        "roundTripBps": 87.952,
         "routeOk": true,
-        "quoteT": 1797114158,
-        "priceImpactPct": 0.006807245674217688,
+        "quoteT": 1797162799,
+        "priceImpactPct": 0.0017891463399864048,
         "routeDexes": [
           "Raydium CLMM",
           "BisonFi",
@@ -2482,8 +2470,7 @@
         "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "FRmH6iRkMr33DLG6zVLR7EM4LojBFAuq6NtFzG6ondo": {
@@ -2495,7 +2482,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.007075889996227",
-      "t": 1797114097,
+      "unitMultiplier": 1.007075889996227,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2504,14 +2492,13 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "6V4gLu7aC63e6CTEJXu71wtx5FMrZ3FQoST7UXXqgPuQ": {
@@ -2523,7 +2510,8 @@
       "issuerName": "Securitize",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2532,13 +2520,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "5VzwKkvynPJzcgwhBe7ESEyNgqMbo15yBu7Sehssd9ED": {
@@ -2550,7 +2537,8 @@
       "issuerName": "Securitize",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
-      "t": 1797114097,
+      "unitMultiplier": null,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
       "pMid": null,
@@ -2561,12 +2549,10 @@
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "FovBwhoV5KQjZCdhoM6jgXYwXLX3F8vgAfvmLH7ondo": {
@@ -2578,7 +2564,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0016371705128424",
-      "t": 1797114097,
+      "unitMultiplier": 1.0016371705128424,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2587,13 +2574,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsuxRGDzbLjnJ72v74b7p9VY6N66uYgTCyfwwRjVCJA": {
@@ -2605,23 +2591,23 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0016650410248724",
-      "t": 1797114097,
-      "state": "INDICATIVE",
-      "reason": "market closed: indicative vs last regular close",
+      "unitMultiplier": 1.0016650410248724,
+      "t": 1797162724,
+      "state": "EXCLUDED",
+      "reason": "basis outlier (624.9 bps after unit-multiplier adjustment), check units or corporate action",
       "pMid": 158.4249719949,
       "reserveUsd": 3490.6703481033915,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
-      "rawBasisBps": 642.5482,
+      "rawBasisBps": 624.8573,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo": {
@@ -2633,22 +2619,22 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0001218285163163",
-      "t": 1797114097,
+      "unitMultiplier": 1.0001218285163163,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 148.9214521041,
-      "reserveUsd": 107029.37334246912,
-      "vol24Usd": 121158.568686302,
+      "pMid": 151.495569264,
+      "reserveUsd": 106714.83439084677,
+      "vol24Usd": 31181.5590097148,
       "topPoolConcentrated": false,
-      "rawBasisBps": 4.1282,
+      "rawBasisBps": 175.8105,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "Xs2LakxmT2YycpcxRDCJ7crPbFf91JKdAAWnfzANFmt": {
@@ -2660,7 +2646,8 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2669,13 +2656,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo": {
@@ -2687,26 +2673,26 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0048837684862768",
-      "t": 1797114097,
+      "unitMultiplier": 1.0048837684862768,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 351.9083587538,
-      "reserveUsd": 219388.5574626461,
-      "vol24Usd": 63681.3564612638,
+      "pMid": 359.9113784823,
+      "reserveUsd": 215467.48533901043,
+      "vol24Usd": 69951.7829003506,
       "topPoolConcentrated": true,
-      "rawBasisBps": 31.5952,
+      "rawBasisBps": 209.8688,
       "exec": {
         "n": 10000,
-        "buyCostBps": 271.0587,
-        "sellProceedsBps": -50.7723,
-        "roundTripBps": 323.4734,
+        "buyCostBps": 258.7122,
+        "sellProceedsBps": -65.3503,
+        "roundTripBps": 326.1942,
         "routeOk": true,
-        "quoteT": 1797114171,
-        "priceImpactPct": 0.010967200613590035,
+        "quoteT": 1797162813,
+        "priceImpactPct": 0.006271907261748443,
         "routeDexes": [
           "Raydium CLMM",
-          "BisonFi",
-          "Whirlpool"
+          "BisonFi"
         ]
       },
       "grade": "C",
@@ -2716,9 +2702,7 @@
       "flags": [
         "Concentration: one pool holds >90% of reserve",
         "Wide round trip (>150 bps)",
-        "Reference not live",
-        "Quote mismatch (>200 bps from mid)",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "1FWZtdWN7y38BSXGzbs8D6Shk88oL9atDNgbVz9ondo": {
@@ -2730,7 +2714,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0064144944280127",
-      "t": 1797114097,
+      "unitMultiplier": 1.0064144944280127,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2739,13 +2724,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD": {
@@ -2757,24 +2741,24 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 348.7459537622,
-      "reserveUsd": 5175.805889955236,
-      "vol24Usd": 278.301969501,
+      "pMid": 356.4114070947,
+      "reserveUsd": 5222.385131697561,
+      "vol24Usd": 97.7001558951,
       "topPoolConcentrated": true,
-      "rawBasisBps": -58.5532,
+      "rawBasisBps": 159.9603,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "bdh3njeo19d2TBLAKTGvCWdSoArfVw8uZBAJHY4ondo": {
@@ -2786,7 +2770,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2795,13 +2780,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx": {
@@ -2813,22 +2797,22 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 13.0955405279,
-      "reserveUsd": 114681.50924743222,
-      "vol24Usd": 26577.3887080489,
+      "pMid": 13.1367506376,
+      "reserveUsd": 115322.69430445974,
+      "vol24Usd": 30121.8586016167,
       "topPoolConcentrated": false,
-      "rawBasisBps": 143.7185,
+      "rawBasisBps": 175.6395,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsprHSJzwz3qmHcEf7j7WcUk6hMUL4sPLuAdWaSY1oh": {
@@ -2840,7 +2824,8 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2849,13 +2834,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "KaSLSWByKy6b9FrCYXPEJoHmLpuFZtTCJk1F1Z9ondo": {
@@ -2867,22 +2851,22 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.05674564983064",
-      "t": 1797114097,
+      "unitMultiplier": 1.05674564983064,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": 80.0206262867,
       "reserveUsd": 0,
-      "vol24Usd": 0.4554135989,
+      "vol24Usd": 0.04747311677,
       "topPoolConcentrated": false,
-      "rawBasisBps": -215.135,
+      "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsXcJ6GZ9kVnjqGsjBnktRcuwMBmvKWh8S93RefZ1rF": {
@@ -2894,23 +2878,23 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 422.6750140943,
-      "reserveUsd": 9078.311267949495,
-      "vol24Usd": 197.4498766387,
+      "pMid": 426.9226350653,
+      "reserveUsd": 9057.846716241658,
+      "vol24Usd": 84.472101382419,
       "topPoolConcentrated": false,
-      "rawBasisBps": 56.9862,
+      "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "14diAn5z8kjrKwSC8WLqvBqqe5YmihJhjxRxd8Z6ondo": {
@@ -2922,7 +2906,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -2931,14 +2916,13 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES": {
@@ -2950,22 +2934,23 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 422.3675411213,
-      "reserveUsd": 178902.0485498248,
-      "vol24Usd": 21651.4447684289,
+      "pMid": 423.1213965581,
+      "reserveUsd": 177484.34069726436,
+      "vol24Usd": 33724.1588543788,
       "topPoolConcentrated": false,
-      "rawBasisBps": 49.6702,
+      "rawBasisBps": null,
       "exec": {
         "n": 10000,
-        "buyCostBps": 212.4578,
-        "sellProceedsBps": -103.721,
-        "roundTripBps": 319.4926,
+        "buyCostBps": null,
+        "sellProceedsBps": null,
+        "roundTripBps": 292.0965,
         "routeOk": true,
-        "quoteT": 1797114176,
-        "priceImpactPct": 0.015055540832653425,
+        "quoteT": 1797162817,
+        "priceImpactPct": 0.009769816546456865,
         "routeDexes": [
           "Raydium CLMM",
           "Archer",
@@ -2978,8 +2963,7 @@
       ],
       "flags": [
         "Wide round trip (>150 bps)",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "MYXqkDYbzr7vjXAz2BapR4AiYRXzoikGirrLoRzondo": {
@@ -2991,7 +2975,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -3000,13 +2985,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsrBCwaH8c46xiqXBChzobgufRKxQxAWUWbndgBNzFn": {
@@ -3018,23 +3002,23 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
+      "unitMultiplier": 1,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 11.8164568918,
-      "reserveUsd": 53986.54425854946,
-      "vol24Usd": 323.5289114296,
+      "pMid": 11.9864696351,
+      "reserveUsd": 54486.38877523818,
+      "vol24Usd": 1210.6294246857,
       "topPoolConcentrated": false,
-      "rawBasisBps": 447.7957,
+      "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "C9J9vZ8N79GzzxFoRkPWCkGtMKU8akg4FhUk4r9ondo": {
@@ -3046,7 +3030,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.024997734733862",
-      "t": 1797114097,
+      "unitMultiplier": 1.024997734733862,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -3055,13 +3040,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "XsjFwUPiLofddX5cWFHW35GCbXcSu1BCUGfxoQAQjeL": {
@@ -3073,24 +3057,24 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.009318667481834",
-      "t": 1797114097,
+      "unitMultiplier": 1.009318667481834,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
-      "pMid": 97.6226158919,
-      "reserveUsd": 3164.3212127322117,
-      "vol24Usd": 11.75910438319,
+      "pMid": 98.7636386627,
+      "reserveUsd": 3493.0822654509457,
+      "vol24Usd": 134.3659837704,
       "topPoolConcentrated": true,
-      "rawBasisBps": 45.546,
+      "rawBasisBps": 69.1285,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "GmDADFpfwjfzZq9MfCafMDTS69MgVjtzD7Fd9a4ondo": {
@@ -3102,7 +3086,8 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0105254076566088",
-      "t": 1797114097,
+      "unitMultiplier": 1.0105254076566088,
+      "t": 1797162724,
       "state": "INDICATIVE",
       "reason": "market closed: indicative vs last regular close",
       "pMid": null,
@@ -3111,13 +3096,12 @@
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "Xswbpc8UqU6e1j9QZEWCjBMjyvz4twqD7PCy6j2e7jj": {
@@ -3129,24 +3113,24 @@
       "issuerName": "xStocks",
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
-      "t": 1797114097,
-      "state": "INDICATIVE",
-      "reason": "market closed: indicative vs last regular close",
-      "pMid": 686.5085207742,
-      "reserveUsd": 3066.9408799314756,
-      "vol24Usd": 138.71410483689,
+      "unitMultiplier": 1,
+      "t": 1797162724,
+      "state": "EXCLUDED",
+      "reason": "basis outlier (72071.9 bps after unit-multiplier adjustment), check units or corporate action",
+      "pMid": 702.4534801176,
+      "reserveUsd": 2819.4424141071336,
+      "vol24Usd": 339.8514664592,
       "topPoolConcentrated": true,
-      "rawBasisBps": 70208.9638,
+      "rawBasisBps": 72071.9103,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
         "Concentration: one pool holds >90% of reserve",
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "EJmUVvDqAdfH5zEohkdS4234bi3c6iunqEMobjmondo": {
@@ -3158,23 +3142,22 @@
       "issuerName": "Ondo Finance",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Quarantined: Token-2022 scaledUiAmountConfig multiplier=8 (split/ratio outlier)",
-      "t": 1797114097,
+      "unitMultiplier": 8,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
       "pMid": 1298.8317771315,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
-      "rawBasisBps": 141750.4121,
+      "rawBasisBps": 8968.8015,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     },
     "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH": {
@@ -3186,23 +3169,22 @@
       "issuerName": "Backpack Securities",
       "unitStatus": "UNVERIFIED",
       "unitNote": "Quarantined: Token-2022 scaledUiAmountConfig multiplier=8.000000558310388 (split/ratio outlier)",
-      "t": 1797114097,
+      "unitMultiplier": 8.000000558310388,
+      "t": 1797162724,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 86.1278995002,
-      "reserveUsd": 253101.52755972018,
-      "vol24Usd": 29368.1291745448,
+      "pMid": 86.9124987665,
+      "reserveUsd": 241205.9074633423,
+      "vol24Usd": 53872.1323784298,
       "topPoolConcentrated": false,
-      "rawBasisBps": 62.8461,
+      "rawBasisBps": -8730.6856,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Excluded from rankings",
-        "Not executable via aggregator"
+        "Excluded from rankings"
       ],
       "flags": [
-        "Reference not live",
-        "Issuer-controlled Token-2022 features (transfer hook / pausable / permanent delegate)"
+        "Reference not live"
       ]
     }
   },
@@ -3312,12 +3294,36 @@
       "sourceUrl": "https://xstocks.com"
     },
     {
+      "mint": "HjrN6ChZK2QRL6hMXayjGPLFvxhgjwKEy135VRjondo",
+      "symbol": "sgovon",
+      "ticker": "SGOV",
+      "issuerId": "ondo-tokenized-assets",
+      "reason": "basis outlier (-550.6 bps after unit-multiplier adjustment), check units or corporate action",
+      "sourceUrl": "https://ondo.finance"
+    },
+    {
       "mint": "5VzwKkvynPJzcgwhBe7ESEyNgqMbo15yBu7Sehssd9ED",
       "symbol": "secz",
       "ticker": "SECZ",
       "issuerId": "securitize-ecosystem",
       "reason": "units unverified",
       "sourceUrl": "https://securitize.io"
+    },
+    {
+      "mint": "XsuxRGDzbLjnJ72v74b7p9VY6N66uYgTCyfwwRjVCJA",
+      "symbol": "mrvlx",
+      "ticker": "MRVL",
+      "issuerId": "xstocks-ecosystem",
+      "reason": "basis outlier (624.9 bps after unit-multiplier adjustment), check units or corporate action",
+      "sourceUrl": "https://xstocks.com"
+    },
+    {
+      "mint": "Xswbpc8UqU6e1j9QZEWCjBMjyvz4twqD7PCy6j2e7jj",
+      "symbol": "sndkx",
+      "ticker": "SNDK",
+      "issuerId": "xstocks-ecosystem",
+      "reason": "basis outlier (72071.9 bps after unit-multiplier adjustment), check units or corporate action",
+      "sourceUrl": "https://xstocks.com"
     },
     {
       "mint": "EJmUVvDqAdfH5zEohkdS4234bi3c6iunqEMobjmondo",
