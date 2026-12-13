@@ -62,7 +62,7 @@ export default async function OgImage({
         </div>
 
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 20, color: "#64748b" }}>
-          <span>Snapshot figure (not live) · Data by CoinGecko API · Finnhub · Jupiter</span>
+          <span>Basis · basis-beryl.vercel.app · Snapshot figure (not live) · Data by CoinGecko API · Finnhub · Jupiter</span>
           <span>{formatUtc(snapshot.updated)}</span>
         </div>
       </div>

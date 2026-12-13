@@ -95,6 +95,24 @@ Copy `.env.example` to `.env.local`. Keys: `COINGECKO_API_KEY`, `FINNHUB_API_KEY
 
 Live: https://basis-beryl.vercel.app/. Vercel. `node >=20.9.0+`. Skip branch `data` on deploy. See `docs/STATUS.md` for phase status and `docs/SPIKE-RESULTS.md`.
 
+## Roadmap (planned, not built)
+
+Basis is built to keep going after the hackathon. Planned, in rough order:
+
+- **Alerts & watchlists** — follow a token and get pinged when its grade,
+  state, or executable cost at your size moves.
+- **Historical basis charts** — the collector already records snapshots;
+  chart basis and round-trip cost over time per token and issuer.
+- **More issuers & coverage** — widen the tracked universe as new Solana
+  tokenized-stock issuers and pools appear, keeping the same unit
+  quarantine rules.
+- **Public API** — read-only endpoints for grades, basis, and executable
+  cost so other tools can embed the radar's numbers.
+- **Shareable findings** — richer share cards (this card, downloadable as
+  an image) and periodic "state of executable basis" reports.
+
+None of this is built yet; it is intent, not a promise of dates.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
