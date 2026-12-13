@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BpsCell, GradeChip, StateChip } from "@/components/Chips";
+import { FreshnessLine, StaleSnapshotBanner } from "@/components/Freshness";
 import { loadSnapshot } from "@/lib/snapshot";
 
 export const instant = false;
@@ -40,7 +41,9 @@ export default async function SharePage({
       <div className="rounded-2xl border border-border bg-card p-6 space-y-4">
         <div className="flex items-center justify-between">
           <div>
-            <div className="text-xs text-muted-foreground">Basis Share Card</div>
+            <div className="text-xs text-muted-foreground">
+            Basis Share Card · snapshot figure, not a live quote
+          </div>
             <h1 className="text-2xl font-semibold text-foreground mt-1">
               {tok.symbol} · ${notional.toLocaleString("en-US")}
             </h1>
@@ -65,17 +68,34 @@ export default async function SharePage({
           </div>
         </div>
 
-        <div className="pt-3 border-t border-border text-xs text-muted-foreground flex items-center justify-between">
-          <span>Snapshot: {new Date(snapshot.updated * 1000).toISOString().replace("T", " ").slice(0, 16)} UTC</span>
+        <div className="pt-3 border-t border-border text-xs text-muted-foreground flex items-center justify-between gap-3">
+          <FreshnessLine
+            updated={snapshot.updated}
+            marketOpen={snapshot.market.open}
+            lastCloseDate={snapshot.market.lastCloseDate}
+          />
           <span>CoinGecko · Finnhub · Jupiter</span>
         </div>
+        <p className="text-xs text-muted-foreground">
+          Figures are from the collector snapshot at the $10K reference size
+          {!snapshot.market.open && snapshot.market.lastCloseDate
+            ? `, INDICATIVE vs the last US close (${snapshot.market.lastCloseDate})`
+            : ""}
+          . Open the live ticket to re-quote now — it can differ.
+        </p>
       </div>
+
+      <StaleSnapshotBanner
+        updated={snapshot.updated}
+        marketOpen={snapshot.market.open}
+        lastCloseDate={snapshot.market.lastCloseDate}
+      />
 
       <div className="flex justify-center gap-4 text-xs">
         <Link href={`/ticket/${tok.mint}`} className="text-muted-foreground hover:underline">
           Open Live Ticket →
         </Link>
-        <Link href="/" className="text-muted-foreground hover:text-foreground">
+        <Link href="/radar" className="text-muted-foreground hover:text-foreground">
           Back to Radar
         </Link>
       </div>

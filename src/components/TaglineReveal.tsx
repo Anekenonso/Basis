@@ -31,7 +31,7 @@ export function TaglineReveal({ lines }: { lines: string[] }) {
               <span
                 key={i}
                 className="transition-opacity duration-700 ease-[cubic-bezier(0.32,0.72,0,1)]"
-                style={{ opacity: visible ? 1 : 0.3, transitionDelay: `${i * 60}ms` }}
+                style={{ opacity: visible ? 1 : 0.6, transitionDelay: `${i * 60}ms` }}
               >
                 {w}
                 {i < words.length - 1 ? " " : ""}

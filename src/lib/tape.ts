@@ -9,12 +9,15 @@ export function appendTapeRows(tape: Tape, newRows: TapeRow[], maxRows = 25000):
   return { v: 1, rows: combined };
 }
 
+/** Below this many tape rows a z-score is not shown (z stays null). */
+export const MIN_ZSCORE_N = 30;
+
 export function zscore(
   history: number[],
   current: number
 ): { z: number | null; n: number; label: string } {
   const n = history.length;
-  if (n < 30) {
+  if (n < MIN_ZSCORE_N) {
     return { z: null, n, label: "not enough history yet" };
   }
   const mean = history.reduce((a, b) => a + b, 0) / n;

@@ -16,6 +16,23 @@ function intEnv(name: string, fallback: number): number {
   return Number.isFinite(parsed) && parsed > 0 ? parsed : fallback;
 }
 
+/**
+ * Snapshot source resolution. The collector publishes snapshot.json/tape.json
+ * to the `data` branch; production must read them remotely or it serves the
+ * stale snapshot committed on main. Setting SNAPSHOT_REMOTE_URL alone is
+ * enough to select remote (DATA_SOURCE=local still wins explicitly), so a
+ * single missing env var cannot silently pin production to main's snapshot.
+ */
+export function resolveDataSource(
+  dataSourceRaw: string | undefined,
+  snapshotRemoteUrl: string | undefined
+): "local" | "remote" {
+  const raw = dataSourceRaw?.trim().toLowerCase();
+  if (raw === "local") return "local";
+  if (raw === "remote") return "remote";
+  return snapshotRemoteUrl?.trim() ? "remote" : "local";
+}
+
 export const CONFIG = {
   refSize: 10000,
   quarantineBps: intEnv("QUARANTINE_BPS", 500),
@@ -25,7 +42,7 @@ export const CONFIG = {
   slippageBps: 50,
   topKCollectorQuotes: 24,
   demoWallet: process.env.DEMO_WALLET?.trim() || DEFAULT_DEMO_WALLET,
-  dataSource: (process.env.DATA_SOURCE?.trim() || "local") as "local" | "remote",
+  dataSource: resolveDataSource(process.env.DATA_SOURCE, process.env.SNAPSHOT_REMOTE_URL),
   snapshotRemoteUrl: process.env.SNAPSHOT_REMOTE_URL?.trim() || "",
   coingeckoBase: process.env.COINGECKO_API_BASE?.trim() || "https://pro-api.coingecko.com/api/v3",
   jupiterBase: process.env.JUPITER_API_BASE?.trim() || "https://api.jup.ag/swap/v1",

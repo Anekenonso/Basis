@@ -1,14 +1,21 @@
 import { notFound } from "next/navigation";
 import { TicketClient } from "@/components/TicketClient";
-import { GET as getTicket } from "@/app/api/ticket/[mint]/route";
+import { loadSnapshot, loadTape, loadUniverseTokens } from "@/lib/snapshot";
+import { buildSnapshotTicket } from "@/lib/ticket-snapshot";
 
 export const instant = false;
 
+/**
+ * Renders instantly from the collector snapshot; TicketClient then fetches
+ * live quotes from /api/ticket/[mint] and swaps them in. The page must never
+ * block on Jupiter/CoinGecko/Finnhub round-trips.
+ */
 export default async function TicketPage({ params }: { params: Promise<{ mint: string }> }) {
   const { mint } = await params;
-  const req = new Request(`http://localhost/api/ticket/${mint}`);
-  const res = await getTicket(req, { params: Promise.resolve({ mint }) });
-  if (!res.ok) notFound();
-  const data = await res.json();
-  return <TicketClient initial={data} />;
+  const token = loadUniverseTokens().find((t) => t.mint === mint);
+  if (!token) notFound();
+
+  const [{ snapshot }, tape] = await Promise.all([loadSnapshot(), loadTape()]);
+  const initial = buildSnapshotTicket(token, snapshot, tape);
+  return <TicketClient initial={initial} />;
 }

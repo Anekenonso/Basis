@@ -1,9 +1,25 @@
 import { PublicKey } from "@solana/web3.js";
 import { SPL_TOKEN_PROGRAM_ID, TOKEN_2022_PROGRAM_ID, USDC_DECIMALS, USDC_MINT } from "./config";
 import { fetchWithRetry } from "./http";
+import { snapshotBasisBps } from "./basis";
 import { fetchJupiterQuote } from "./jupiter";
 import { loadSnapshot, loadUniverseTokens } from "./snapshot";
-import type { WalletExitResponse, WalletExitRow } from "./types";
+import type { WalletExitResponse, WalletExitRow, WalletProgressEvent, WalletSimulationInfo } from "./types";
+import {
+  capFraction,
+  DEMO_CAP_USD_PER_POSITION,
+  DEMO_MAX_POSITIONS,
+  scaleRawAmount,
+} from "./wallet-summary";
+
+export {
+  capFraction,
+  DEMO_CAP_USD_PER_POSITION,
+  DEMO_MAX_POSITIONS,
+  scaleRawAmount,
+  summarizeWalletRows,
+  type WalletSummary,
+} from "./wallet-summary";
 
 export interface ParsedTokenHolding {
   mint: string;
@@ -11,6 +27,13 @@ export interface ParsedTokenHolding {
   decimals: number;
   uiAmount: number;
   program: "spl-token" | "spl-token-2022";
+}
+
+export interface ScanWalletOptions {
+  /** Cap positions at DEMO_CAP_USD_PER_POSITION and quote at most DEMO_MAX_POSITIONS verified holdings. */
+  demoSimulation?: boolean;
+  onProgress?: (event: WalletProgressEvent) => void;
+  signal?: AbortSignal;
 }
 
 export function isValidSolanaAddress(address: string): boolean {
@@ -71,12 +94,15 @@ async function rpcCall(method: string, params: unknown[]) {
 
 export async function scanWalletExit(
   address: string,
-  sellPct = 100
+  sellPct = 100,
+  options: ScanWalletOptions = {}
 ): Promise<WalletExitResponse> {
   const cleanAddr = address.trim();
   if (!isValidSolanaAddress(cleanAddr)) {
     throw new Error("INVALID_ADDRESS");
   }
+  const demoSimulation = options.demoSimulation === true;
+  options.onProgress?.({ type: "phase", phase: "reading" });
 
   const [splRaw, t2022Raw] = await Promise.all([
     rpcCall("getTokenAccountsByOwner", [
@@ -125,7 +151,10 @@ export async function scanWalletExit(
   for (const [mint, val] of merged.entries()) {
     const snap = snapshot.tokens[mint];
     const pMid = snap?.pMid ?? null;
-    const valueMidUsd = pMid !== null ? val.uiAmount * pMid : null;
+    // uiAmount is scaled by the Token-2022 multiplier; pMid is per unscaled unit.
+    const mult = byMint.get(mint)?.unitMultiplier;
+    const unscaledQty = val.uiAmount / (mult && mult > 0 ? mult : 1);
+    const valueMidUsd = pMid !== null ? unscaledQty * pMid : null;
     if (valueMidUsd !== null && valueMidUsd < 5) {
       dustCount++;
       continue;
@@ -133,22 +162,85 @@ export async function scanWalletExit(
     candidates.push({ mint, ...val, valueMidUsd });
   }
 
-  const capped = candidates.length > 20;
-  const topCandidates = candidates
-    .sort((a, b) => (b.valueMidUsd ?? 0) - (a.valueMidUsd ?? 0))
-    .slice(0, 20);
-
   const pct = Math.min(100, Math.max(1, sellPct));
-  const rows: WalletExitRow[] = [];
-  const notes: string[] = [];
 
-  for (const item of topCandidates) {
+  // Real scan: top 20 by mid value, quoted at full size.
+  // Demo simulation: verified, non-excluded positions with a mid price,
+  // largest reserve first (most likely to have an executable route), at most
+  // DEMO_MAX_POSITIONS, each capped at DEMO_CAP_USD_PER_POSITION mid value
+  // before the sell percentage is applied.
+  const demoCandidates = demoSimulation
+    ? candidates
+        .filter((c) => {
+          const tok = byMint.get(c.mint);
+          const snap = snapshot.tokens[c.mint];
+          return (
+            tok?.unitStatus === "VERIFIED" &&
+            snap !== undefined &&
+            snap.state !== "EXCLUDED" &&
+            c.valueMidUsd !== null &&
+            c.valueMidUsd > 0
+          );
+        })
+        .sort(
+          (a, b) =>
+            (snapshot.tokens[b.mint]?.reserveUsd ?? 0) -
+            (snapshot.tokens[a.mint]?.reserveUsd ?? 0)
+        )
+        .slice(0, DEMO_MAX_POSITIONS)
+    : null;
+  const topCandidates =
+    demoCandidates ??
+    candidates.sort((a, b) => (b.valueMidUsd ?? 0) - (a.valueMidUsd ?? 0)).slice(0, 20);
+  const capped = demoSimulation || candidates.length > 20;
+
+  const simulation: WalletSimulationInfo | undefined = demoSimulation
+    ? {
+        capped: true,
+        capUsdPerPosition: DEMO_CAP_USD_PER_POSITION,
+        maxPositions: DEMO_MAX_POSITIONS,
+        selection:
+          "Up to 8 verified positions actually held by the public demo wallet, largest pool reserve first, each capped at $2,500 mid value before the sell % is applied.",
+        note: "Simulation at retail size — not this wallet's actual exit. Its real positions are far larger; paste the address manually to scan them uncapped.",
+      }
+    : undefined;
+
+  const counts = {
+    held: allHoldings.length,
+    inScope: merged.size,
+    dust: dustCount,
+    capped,
+  };
+  options.onProgress?.({
+    type: "phase",
+    phase: "quoting",
+    total: topCandidates.length,
+    address: cleanAddr,
+    sellPct: pct,
+    market: snapshot.market,
+    counts,
+    simulation,
+  });
+
+  const rows: WalletExitRow[] = [];
+  const notes: string[] = simulation ? [simulation.note] : [];
+
+  for (const [index, item] of topCandidates.entries()) {
+    if (options.signal?.aborted) {
+      throw new Error("ABORTED");
+    }
     const tok = byMint.get(item.mint)!;
     const snap = snapshot.tokens[item.mint];
     const pMid = snap?.pMid ?? null;
-    const rawToSell = (item.rawAmount * BigInt(pct)) / 100n;
-    const qtyToSell = (item.uiAmount * pct) / 100;
-    const valueMidUsd = pMid !== null ? qtyToSell * pMid : null;
+    const fraction = demoSimulation
+      ? capFraction(item.valueMidUsd, DEMO_CAP_USD_PER_POSITION)
+      : 1;
+    const rawCapped = scaleRawAmount(item.rawAmount, fraction);
+    const rawToSell = (rawCapped * BigInt(pct)) / 100n;
+    const qtyToSell = (item.uiAmount * fraction * pct) / 100;
+    const mult = tok.unitMultiplier && tok.unitMultiplier > 0 ? tok.unitMultiplier : 1;
+    const unscaledQtyToSell = qtyToSell / mult;
+    const valueMidUsd = pMid !== null ? unscaledQtyToSell * pMid : null;
 
     const quote = await fetchJupiterQuote(item.mint, USDC_MINT, rawToSell, USDC_DECIMALS);
     let exitUsd: number | null = null;
@@ -160,12 +252,12 @@ export async function scanWalletExit(
     if (quote.routeOk) {
       routeOk = true;
       exitUsd = quote.outUiAmount;
-      const pExit = qtyToSell > 0 ? exitUsd / qtyToSell : null;
+      const pExit = unscaledQtyToSell > 0 ? exitUsd / unscaledQtyToSell : null;
       if (pExit !== null && pMid !== null && pMid > 0) {
         exitImpactBps = Math.round((1 - pExit / pMid) * 1000000) / 100;
-        if (snap?.rawBasisBps !== null && snap?.rawBasisBps !== undefined) {
-          // Derive implied p_ref from p_mid and rawBasisBps without storing p_ref
-          const pRefImplied = pMid / (1 + snap.rawBasisBps / 10000);
+        const correctedBps = snapshotBasisBps(snap?.rawBasisBps, snap?.unitMultiplier, tok.unitMultiplier);
+        if (correctedBps !== null) {
+          const pRefImplied = pMid / (1 + correctedBps / 10000);
           exitGapBps = Math.round(((pExit / pRefImplied) - 1) * 1000000) / 100;
         }
       }
@@ -173,7 +265,7 @@ export async function scanWalletExit(
       note = "not executable right now";
     }
 
-    rows.push({
+    const row: WalletExitRow = {
       mint: item.mint,
       symbol: tok.symbol,
       ticker: tok.ticker,
@@ -187,24 +279,25 @@ export async function scanWalletExit(
       exitGapBps,
       exitImpactBps,
       state: snap?.state ?? "EXCLUDED",
-      grade: routeOk ? snap?.grade ?? "C" : "X",
+      // Quoted in this scan: failed quote is a real X; neutral snapshot
+      // grade ("—") becomes C once an exit route is proven.
+      grade: routeOk ? (snap?.grade && snap.grade !== "—" ? snap.grade : "C") : "X",
       flags: snap?.flags ?? [],
       routeOk,
       note,
-    });
+    };
+    rows.push(row);
+    options.onProgress?.({ type: "row", row, index, total: topCandidates.length });
   }
 
   return {
     address: cleanAddr,
     scannedAt: Math.floor(Date.now() / 1000),
+    sellPct: pct,
     market: snapshot.market,
     rows,
-    counts: {
-      held: allHoldings.length,
-      inScope: merged.size,
-      dust: dustCount,
-      capped,
-    },
+    counts,
+    simulation,
     notes,
   };
 }

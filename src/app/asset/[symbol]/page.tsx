@@ -2,6 +2,8 @@ export const instant = false;
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BpsCell, formatUsdCompact, GradeChip, StateChip } from "@/components/Chips";
+import { FreshnessLine, StaleSnapshotBanner } from "@/components/Freshness";
+import { formatBpsWithPct } from "@/lib/freshness";
 import { loadSnapshot } from "@/lib/snapshot";
 
 
@@ -31,7 +33,7 @@ export default async function AssetPage({ params }: { params: Promise<{ symbol: 
   return (
     <div className="space-y-6">
       <div>
-        <Link href="/" className="text-xs text-muted-foreground hover:underline">
+        <Link href="/radar" className="text-xs text-muted-foreground hover:underline">
           ← Back to Radar
         </Link>
         <h1 className="text-2xl font-semibold text-foreground mt-2">
@@ -39,14 +41,28 @@ export default async function AssetPage({ params }: { params: Promise<{ symbol: 
         </h1>
         <p className="text-sm text-muted-foreground mt-1">
           Comparing {matches.length} tokenized representations at ${snapshot.refSize.toLocaleString("en-US")} reference size.
+          Snapshot figures — each ticket re-quotes live and can differ.
+        </p>
+        <p className="text-xs text-muted-foreground mt-1 font-mono">
+          <FreshnessLine
+            updated={snapshot.updated}
+            marketOpen={snapshot.market.open}
+            lastCloseDate={snapshot.market.lastCloseDate}
+          />
         </p>
       </div>
+
+      <StaleSnapshotBanner
+        updated={snapshot.updated}
+        marketOpen={snapshot.market.open}
+        lastCloseDate={snapshot.market.lastCloseDate}
+      />
 
       {best && (
         <div className="rounded-xl border border-primary/40 bg-primary/10 px-4 py-3 text-sm text-primary">
           Best venue at ${snapshot.refSize.toLocaleString("en-US")}:{" "}
           <strong>{best.symbol}</strong> ({best.issuerName}, Grade {best.grade})
-          {marginBps !== null ? ` — ${marginBps.toFixed(1)} bps cheaper than ${second!.symbol}.` : "."}
+          {marginBps !== null ? ` — ${formatBpsWithPct(marginBps)} cheaper than ${second!.symbol} (snapshot).` : "."}
         </div>
       )}
 

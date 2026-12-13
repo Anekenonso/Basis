@@ -1,15 +1,16 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
-import { execMetrics, rawBasisBps, usableDepth, usdToRawBigInt } from "@/lib/basis";
+import { execMetrics, rawBasisBps, snapshotBasisBps, usableDepth, usdToRawBigInt } from "@/lib/basis";
 import { fetchTokensMulti } from "@/lib/coingecko";
 import { CONFIG, LADDER_SIZES, TOLERANCE_OPTIONS, USDC_DECIMALS, USDC_MINT } from "@/lib/config";
 import { fetchFinnhubMarketStatus, fetchFinnhubQuote } from "@/lib/finnhub";
 import { computeGrade, computeRiskFlags } from "@/lib/grade";
 import { fetchJupiterQuote } from "@/lib/jupiter";
-import { computeState, sessionFor } from "@/lib/market-state";
+import { computeState, resolveLastCloseDate, sessionFor } from "@/lib/market-state";
 import { loadSnapshot, loadTape, loadUniverseTokens } from "@/lib/snapshot";
 import { zscore } from "@/lib/tape";
-import type { BestVenueInfo, LadderPoint, TicketResponse } from "@/lib/types";
+import { bestVenueFromSnapshot } from "@/lib/ticket-snapshot";
+import type { LadderPoint, TicketResponse } from "@/lib/types";
 
 const QuerySchema = z.object({
   tol: z.coerce
@@ -51,47 +52,71 @@ export async function GET(
   let vol24Usd: number | null = snapRow?.vol24Usd ?? null;
   let decimals: number | null = token.decimals ?? 8;
   let topPoolConcentrated = snapRow?.topPoolConcentrated ?? false;
-  let tokenDataAgeSec: number | null = pMid !== null ? 30 : null;
+  // Real age of the snapshot row carrying pMid; refreshed below if live.
+  let tokenDataAgeSec: number | null =
+    pMid !== null && snapRow ? Math.max(0, Math.floor(Date.now() / 1000) - snapRow.t) : null;
 
-  if (process.env.COINGECKO_API_KEY) {
-    try {
-      const cg = await fetchTokensMulti([mint]);
-      if (cg[0]) {
+  // CoinGecko mid/reserve and Finnhub reference are independent: fetch in parallel.
+  const cgPromise = process.env.COINGECKO_API_KEY
+    ? fetchTokensMulti([mint]).catch(() => null)
+    : Promise.resolve(null);
+  const fhPromise =
+    process.env.FINNHUB_API_KEY && token.unitStatus !== "UNVERIFIED"
+      ? Promise.all([fetchFinnhubMarketStatus(), fetchFinnhubQuote(token.ticker)]).catch(() => null)
+      : Promise.resolve(null);
+  const [cg, fh] = await Promise.all([cgPromise, fhPromise]);
+
+  if (cg?.[0]) {
         pMid = cg[0].pMid;
         reserveUsd = cg[0].reserveUsd;
         vol24Usd = cg[0].vol24Usd;
         decimals = cg[0].decimals ?? decimals;
         topPoolConcentrated = cg[0].topPoolConcentrated;
-        tokenDataAgeSec = 5;
-      }
-    } catch {
-      notes.push("CoinGecko live refresh unavailable; using latest snapshot mid/reserve.");
-    }
+    tokenDataAgeSec = cg[0].fetchedAtSec
+      ? Math.max(0, Math.floor(Date.now() / 1000) - cg[0].fetchedAtSec)
+      : null;
+  } else if (process.env.COINGECKO_API_KEY) {
+    notes.push("CoinGecko live refresh unavailable; using latest snapshot mid/reserve.");
   }
 
   let pRef: number | null = null;
   let quoteAgeSec: number | null = null;
   let market = snapshot.market;
 
-  if (process.env.FINNHUB_API_KEY && token.unitStatus !== "UNVERIFIED") {
-    try {
-      const [fhStatus, fhQuote] = await Promise.all([
-        fetchFinnhubMarketStatus(),
-        fetchFinnhubQuote(token.ticker),
-      ]);
+  if (fh) {
+      const [fhStatus, fhQuote] = fh;
       const session = sessionFor(new Date(), fhStatus.isHoliday);
-      market = { open: fhStatus.isOpen, session, lastCloseDate: snapshot.market.lastCloseDate };
+      market = {
+        open: fhStatus.isOpen,
+        session,
+        lastCloseDate: resolveLastCloseDate({
+          session,
+          now: new Date(),
+          quoteTimesSec: [fhQuote.quoteT],
+          previous: snapshot.market.lastCloseDate,
+        }),
+      };
       pRef = fhQuote.price;
       quoteAgeSec = fhQuote.quoteAgeSec;
-    } catch {
-      notes.push("Finnhub live quote unavailable; using snapshot state.");
-    }
-  } else if (pMid !== null && snapRow?.rawBasisBps !== null && snapRow?.rawBasisBps !== undefined) {
-    pRef = pMid / (1 + snapRow.rawBasisBps / 10000);
-    quoteAgeSec = 30;
+  } else if (process.env.FINNHUB_API_KEY && token.unitStatus !== "UNVERIFIED") {
+    notes.push("Finnhub live quote unavailable; using snapshot state.");
+  }
+  if (pRef === null && pMid !== null && snapRow?.rawBasisBps !== null && snapRow?.rawBasisBps !== undefined) {
+    // Corrected snapshot basis is multiplier-adjusted, so the implied
+    // reference is the adjusted one; divide the multiplier back out.
+    const correctedBps = snapshotBasisBps(
+      snapRow.rawBasisBps,
+      snapRow.unitMultiplier,
+      token.unitMultiplier
+    )!;
+    const mult = token.unitMultiplier && token.unitMultiplier > 0 ? token.unitMultiplier : 1;
+    pRef = pMid / (1 + correctedBps / 10000) / mult;
+    quoteAgeSec = Math.max(0, Math.floor(Date.now() / 1000) - snapRow.t);
   }
 
-  const rawGap = rawBasisBps(pMid, pRef) ?? snapRow?.rawBasisBps ?? null;
+  const rawGap =
+    rawBasisBps(pMid, pRef, token.unitMultiplier) ??
+    snapshotBasisBps(snapRow?.rawBasisBps, snapRow?.unitMultiplier, token.unitMultiplier);
   const { state, reason: stateReason } = computeState({
     session: market.session,
     quoteAgeSec,
@@ -100,30 +125,35 @@ export async function GET(
     rawBasisBps: rawGap,
   });
 
-  const ladder: LadderPoint[] = [];
   const nowSec = Math.floor(Date.now() / 1000);
+  const liveLadder =
+    pMid !== null && pMid > 0 && decimals !== null && Boolean(process.env.JUPITER_API_KEY);
+  const ladder: LadderPoint[] = [];
 
-  if (pMid !== null && pMid > 0 && decimals !== null && process.env.JUPITER_API_KEY) {
-    for (const n of LADDER_SIZES) {
+  if (liveLadder) {
+    const points = await Promise.all(
+      LADDER_SIZES.map(async (n): Promise<LadderPoint> => {
       const usdcRaw = BigInt(n) * 10n ** BigInt(USDC_DECIMALS);
-      const tokenRaw = usdToRawBigInt(n, pMid, decimals);
-      const qSellTokens = Number(tokenRaw) / 10 ** decimals;
+      const tokenRaw = usdToRawBigInt(n, pMid!, decimals!);
+      const qSellTokens = Number(tokenRaw) / 10 ** decimals!;
 
       const [buyQ, sellQ] = await Promise.all([
-        fetchJupiterQuote(USDC_MINT, mint, usdcRaw, decimals),
+        fetchJupiterQuote(USDC_MINT, mint, usdcRaw, decimals!),
         fetchJupiterQuote(mint, USDC_MINT, tokenRaw, USDC_DECIMALS),
       ]);
 
       const routeOk = buyQ.routeOk && sellQ.routeOk;
+      const quoteDoneSec = Math.floor(Date.now() / 1000);
       const metrics = execMetrics({
         notionalUsd: n,
         qBuyTokens: buyQ.routeOk ? buyQ.outUiAmount : null,
         qSellTokens,
         uSellUsd: sellQ.routeOk ? sellQ.outUiAmount : null,
         pRef,
+        unitMultiplier: token.unitMultiplier,
       });
 
-      ladder.push({
+      return {
         n,
         routeOk,
         buyCostBps: metrics.buyCostBps,
@@ -133,10 +163,12 @@ export async function GET(
         routeDexes: Array.from(
           new Set([...(buyQ.routeOk ? buyQ.routeDexes : []), ...(sellQ.routeOk ? sellQ.routeDexes : [])])
         ),
-        quoteAgeSec: 0,
+        quoteAgeSec: Math.max(0, Math.floor(Date.now() / 1000) - quoteDoneSec),
         note: routeOk ? undefined : "not executable via the aggregator right now",
-      });
-    }
+      };
+      })
+    );
+    ladder.push(...points);
   } else {
     for (const n of LADDER_SIZES) {
       const isRef = n === CONFIG.refSize && snapRow?.exec?.routeOk;
@@ -160,11 +192,16 @@ export async function GET(
   );
 
   const refPoint = ladder.find((l) => l.n === CONFIG.refSize) ?? ladder[0];
+  // Quoted only if live Jupiter quotes ran or the snapshot carries a
+  // reference-size quote attempt for this token.
+  const quoted = Boolean(process.env.JUPITER_API_KEY && pMid !== null && pMid > 0) || Boolean(snapRow?.exec);
   const { grade, reasons } = computeGrade({
     state,
     unitStatus: token.unitStatus,
     roundTripBps: refPoint?.roundTripBps ?? null,
     routeOk: Boolean(refPoint?.routeOk),
+    quoted,
+    unitMultiplier: token.unitMultiplier,
   });
 
   const flags = computeRiskFlags({
@@ -175,33 +212,18 @@ export async function GET(
     pMid,
     smallestExecPrice: null,
     topPoolConcentrated,
-    issuerControlledFeatures: true,
+    issuerControlledFeatures: token.issuerControlledFeatures,
   });
 
-  // Best venue among peers of same underlying
-  const peers = Object.values(snapshot.tokens)
-    .filter((t) => t.ticker === token.ticker && t.state !== "EXCLUDED" && t.exec?.routeOk && t.exec.buyCostBps !== null)
-    .sort((a, b) => (a.exec!.buyCostBps ?? 999999) - (b.exec!.buyCostBps ?? 999999));
-
-  let bestVenue: BestVenueInfo | null = null;
-  if (peers[0]) {
-    const second = peers[1];
-    bestVenue = {
-      mint: peers[0].mint,
-      symbol: peers[0].symbol,
-      issuerId: peers[0].issuerId,
-      issuerName: peers[0].issuerName,
-      buyCostBps: peers[0].exec!.buyCostBps,
-      marginBps:
-        second && peers[0].exec!.buyCostBps !== null && second.exec!.buyCostBps !== null
-          ? Math.round((second.exec!.buyCostBps - peers[0].exec!.buyCostBps) * 100) / 100
-          : null,
-      grade: peers[0].grade,
-    };
-  }
+  const bestVenue = bestVenueFromSnapshot(snapshot, token.ticker);
 
   const tokenHistory = tape.rows.filter((r) => r.mint === mint).map((r) => r.raw);
-  const zScore = zscore(tokenHistory, rawGap ?? 0);
+  // No current gap -> no z-score; never score a fabricated 0. zscore()
+  // itself returns z=null below MIN_ZSCORE_N rows.
+  const zScore =
+    rawGap === null
+      ? { z: null, n: tokenHistory.length, label: "no current gap to score" }
+      : zscore(tokenHistory, rawGap);
 
   const payload: TicketResponse = {
     token,
@@ -219,8 +241,10 @@ export async function GET(
     flags,
     bestVenue,
     zScore,
-    asOf: nowSec,
+    asOf: liveLadder ? nowSec : snapshot.updated,
     notes,
+    source: liveLadder ? "live" : "snapshot",
+    snapshotUpdated: snapshot.updated,
   };
 
   ticketCache.set(cacheKey, { expiresAt: Date.now() + 30_000, data: payload });

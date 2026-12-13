@@ -1,6 +1,11 @@
 export type UnitStatus = "VERIFIED" | "ADJUSTED" | "UNVERIFIED";
 export type State = "LIVE" | "INDICATIVE" | "STALE" | "EXCLUDED";
-export type Grade = "A" | "B" | "C" | "X";
+/**
+ * "—" is the neutral not-quoted grade: the collector only quotes the top
+ * tokens by reserve, so executability is unknown. It is distinct from "X",
+ * which means quoted-and-not-executable, excluded, or stale.
+ */
+export type Grade = "A" | "B" | "C" | "X" | "—";
 export type MarketSession = "regular" | "pre" | "post" | "closed" | "holiday";
 
 export interface UniverseToken {
@@ -16,6 +21,13 @@ export interface UniverseToken {
   issuerName: string;
   unitStatus: UnitStatus;
   unitNote: string;
+  /** scaledUiAmountConfig multiplier; null when not audited/unknown. */
+  unitMultiplier: number | null;
+  /**
+   * Per-mint audited issuer-control flag (transfer hook / pausable /
+   * permanent delegate). Undefined = not audited per mint; never assume.
+   */
+  issuerControlledFeatures?: boolean;
   sourceUrl?: string;
 }
 
@@ -39,6 +51,8 @@ export interface TokenSnapshot {
   issuerName: string;
   unitStatus: UnitStatus;
   unitNote: string;
+  /** Multiplier the stored basis/exec figures were adjusted with. */
+  unitMultiplier?: number | null;
   t: number;
   state: State;
   reason: string | null;
@@ -132,6 +146,10 @@ export interface TicketResponse {
   zScore: { z: number | null; n: number; label: string };
   asOf: number;
   notes: string[];
+  /** "live" = ladder just re-quoted; "snapshot" = collector figures, live refresh pending/unavailable. */
+  source?: "live" | "snapshot";
+  /** Epoch seconds of the collector snapshot these figures came from / were compared against. */
+  snapshotUpdated?: number;
 }
 
 export interface WalletExitRow {
@@ -154,9 +172,21 @@ export interface WalletExitRow {
   note?: string;
 }
 
+export interface WalletSimulationInfo {
+  /** True when positions were capped for the demo instead of scanned at full size. */
+  capped: true;
+  capUsdPerPosition: number;
+  maxPositions: number;
+  /** How the simulated positions were chosen, in plain language for the UI. */
+  selection: string;
+  note: string;
+}
+
 export interface WalletExitResponse {
   address: string;
   scannedAt: number;
+  /** Sell percentage this result was quoted at (25 / 50 / 100). */
+  sellPct: number;
   market: Snapshot["market"];
   rows: WalletExitRow[];
   counts: {
@@ -165,5 +195,24 @@ export interface WalletExitResponse {
     dust: number;
     capped: boolean;
   };
+  /** Present only for the capped demo simulation; absent for a real wallet scan. */
+  simulation?: WalletSimulationInfo;
   notes: string[];
 }
+
+/** NDJSON events streamed by POST /api/wallet when `stream: true`. */
+export type WalletProgressEvent =
+  | { type: "phase"; phase: "reading" }
+  | {
+      type: "phase";
+      phase: "quoting";
+      total: number;
+      address: string;
+      sellPct: number;
+      market: Snapshot["market"];
+      counts: WalletExitResponse["counts"];
+      simulation?: WalletSimulationInfo;
+    }
+  | { type: "row"; row: WalletExitRow; index: number; total: number }
+  | { type: "done"; result: WalletExitResponse }
+  | { type: "error"; error: string; code: string };

@@ -50,6 +50,16 @@ export function computeState(input: ComputeStateInput): { state: State; reason: 
     return { state: "EXCLUDED", reason: "units unverified" };
   }
 
+  // Outlier quarantine applies in every session. Off-hours the reference is
+  // the last close, so a >500 bps multiplier-adjusted gap is a unit/pricing
+  // suspect (e.g. sndkx +72,479 bps), not an INDICATIVE opportunity.
+  if (input.rawBasisBps !== null && Math.abs(input.rawBasisBps) > quarantine) {
+    return {
+      state: "EXCLUDED",
+      reason: `basis outlier (${input.rawBasisBps.toFixed(1)} bps after unit-multiplier adjustment), check units or corporate action`,
+    };
+  }
+
   if (
     input.session === "closed" ||
     input.session === "holiday" ||
@@ -75,9 +85,39 @@ export function computeState(input: ComputeStateInput): { state: State; reason: 
     return { state: "STALE", reason: "reference or token data stale/missing" };
   }
 
-  if (input.rawBasisBps !== null && Math.abs(input.rawBasisBps) > quarantine) {
-    return { state: "EXCLUDED", reason: "basis outlier, check units or corporate action" };
-  }
-
   return { state: "LIVE", reason: null };
+}
+
+/**
+ * Date (America/New_York, YYYY-MM-DD) of the most recent regular-session
+ * close that the reference prices represent.
+ *
+ * Derived fresh from Finnhub quote timestamps on every run — never carried
+ * forward blindly. The previous logic only set it when empty, so it stuck
+ * at 2026-12-10 through Friday 2026-12-11's close and the weekend.
+ *
+ * - regular/post: today's close is the reference (post) or in progress.
+ * - pre/closed/holiday: latest quote timestamp before today NY; a
+ *   pre-market print today does not make today the last close.
+ * - No usable quote timestamps: keep the previous value (may be null).
+ */
+export function resolveLastCloseDate(input: {
+  session: MarketSession;
+  now: Date;
+  quoteTimesSec: Array<number | null | undefined>;
+  previous: string | null;
+}): string | null {
+  const todayNy = getNyParts(input.now).dateStr;
+  if (input.session === "regular" || input.session === "post") {
+    return todayNy;
+  }
+  let latest: string | null = null;
+  for (const t of input.quoteTimesSec) {
+    if (!t || t <= 0) continue;
+    const dateStr = getNyParts(new Date(t * 1000)).dateStr;
+    if (dateStr < todayNy && (latest === null || dateStr > latest)) {
+      latest = dateStr;
+    }
+  }
+  return latest ?? input.previous;
 }

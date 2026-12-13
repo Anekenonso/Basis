@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { Snapshot, TokenSnapshot } from "@/lib/types";
 import { BpsCell, formatUsdCompact, GradeChip, StateChip } from "./Chips";
+import { FreshnessLine, StaleSnapshotBanner } from "./Freshness";
 
 interface Props {
   snapshot: Snapshot;
@@ -17,16 +18,26 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
   const [useLastLive, setUseLastLive] = useState(false);
   const [query, setQuery] = useState("");
   const [sortBy, setSortBy] = useState<SortKey>("reserve");
-  const [onlyExecutable, setOnlyExecutable] = useState(false);
+  const [showAll, setShowAll] = useState(false);
 
   const activeMap = useLastLive && snapshot.lastLive ? snapshot.lastLive.tokens : snapshot.tokens;
   const activeUpdated = useLastLive && snapshot.lastLive ? snapshot.lastLive.at : snapshot.updated;
 
+  const tracked = useMemo(
+    () => Object.values(activeMap).filter((t) => t.state !== "EXCLUDED"),
+    [activeMap]
+  );
+  const quotedCount = tracked.filter((t) => t.exec?.routeOk).length;
+  const notQuotedCount = tracked.length - quotedCount;
+  const searching = query.trim().length > 0;
+
   const allTokens = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return Object.values(activeMap)
-      .filter((t) => t.state !== "EXCLUDED")
-      .filter((t) => (onlyExecutable ? Boolean(t.exec?.routeOk) : true))
+    return tracked
+      // Default view is quoted-only so the radar opens on executable rows,
+      // not a wall of not-quoted tokens. An explicit search overrides the
+      // filter so a searched token is never silently hidden.
+      .filter((t) => (showAll || q ? true : Boolean(t.exec?.routeOk)))
       .filter((t) => {
         if (!q) return true;
         return (
@@ -44,7 +55,7 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
         }
         return (b.reserveUsd ?? 0) - (a.reserveUsd ?? 0);
       });
-  }, [activeMap, query, sortBy, onlyExecutable]);
+  }, [tracked, query, sortBy, showAll]);
 
   const liveRows = useMemo(() => allTokens.filter((t) => t.state === "LIVE"), [allTokens]);
   const indicativeRows = useMemo(() => allTokens.filter((t) => t.state !== "LIVE"), [allTokens]);
@@ -106,7 +117,7 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
                   {t.exec?.routeOk ? (
                     <BpsCell bps={t.exec.buyCostBps} />
                   ) : (
-                    <span className="text-muted-foreground">Not quoted</span>
+                    <span className="text-muted-foreground">Not quoted at $10K</span>
                   )}
                 </td>
                 <td className="px-3 py-3">
@@ -151,7 +162,12 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
             Source: {source}
           </span>
           <span className="px-3 py-1 rounded-md bg-card border border-border text-muted-foreground font-mono">
-            Updated: {new Date(activeUpdated * 1000).toISOString().replace("T", " ").slice(0, 16)} UTC
+            <FreshnessLine
+              updated={activeUpdated}
+              marketOpen={snapshot.market.open && !useLastLive}
+              lastCloseDate={snapshot.market.lastCloseDate}
+              label={useLastLive ? "Last live session" : "Snapshot"}
+            />
           </span>
           <Link
             href="/coverage"
@@ -161,6 +177,20 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
           </Link>
         </div>
       </div>
+
+      <p className="text-xs text-muted-foreground -mt-3">
+        Radar figures are the collector <strong>snapshot</strong> at the $10K reference size.
+        Opening a ticket <strong>re-quotes live</strong>, so ticket numbers can differ from the
+        radar — they are from a later moment, not a correction.
+      </p>
+
+      {!useLastLive && (
+        <StaleSnapshotBanner
+          updated={snapshot.updated}
+          marketOpen={snapshot.market.open}
+          lastCloseDate={snapshot.market.lastCloseDate}
+        />
+      )}
 
       {fallbackNotice && (
         <div className="rounded-lg border border-primary/40 bg-primary/10 px-4 py-3 text-xs text-primary">
@@ -213,11 +243,11 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
           <label className="inline-flex items-center gap-2 text-muted-foreground cursor-pointer">
             <input
               type="checkbox"
-              checked={onlyExecutable}
-              onChange={(e) => setOnlyExecutable(e.target.checked)}
+              checked={showAll}
+              onChange={(e) => setShowAll(e.target.checked)}
               className="rounded border-slate-600 bg-card"
             />
-            Executable ($10K quoted) only
+            Show all {tracked.length} tracked (incl. {notQuotedCount} not quoted at $10K)
           </label>
           <select
             value={sortBy}
@@ -231,6 +261,14 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
           </select>
         </div>
       </div>
+
+      <p className="text-xs text-muted-foreground -mt-3" aria-live="polite">
+        {searching
+          ? `Search includes not-quoted tokens · ${allTokens.length} match${allTokens.length === 1 ? "" : "es"}`
+          : showAll
+            ? `Showing all ${tracked.length} tracked tokens · ${quotedCount} quoted at $10K, ${notQuotedCount} not quoted`
+            : `Showing ${quotedCount} tokens quoted at $10K · ${notQuotedCount} not-quoted tokens hidden`}
+      </p>
 
       {liveRows.length > 0 &&
         renderTable(
@@ -247,8 +285,17 @@ export function RadarClient({ snapshot, source, fallbackNotice }: Props) {
         )}
 
       {allTokens.length === 0 && (
-        <div className="rounded-xl border border-border bg-card p-8 text-center text-sm text-muted-foreground">
-          No tokens match your filter.
+        <div className="rounded-xl border border-border bg-card p-8 text-center text-sm text-muted-foreground space-y-3">
+          <p>No tokens match your filter.</p>
+          {!showAll && (
+            <button
+              type="button"
+              onClick={() => setShowAll(true)}
+              className="px-3 py-2 rounded border border-border bg-background text-foreground text-xs font-medium hover:bg-muted"
+            >
+              Show all tracked tokens
+            </button>
+          )}
         </div>
       )}
     </div>

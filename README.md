@@ -6,9 +6,13 @@
 
 **What it answers:** which tokens are healthy, what exposure really costs at each size, and what a wallet must sell to exit.
 
-Data by CoinGecko API.
+Data by CoinGecko API · derived basis & US market state via Finnhub · executable quotes via Jupiter · wallet holdings via Solana RPC.
 
-## Live session of Basis Walkthrough 
+## Live session of Basis Walkthrough
+
+> **Screenshots are stale:** captured 2026-12-10, before the current UI and
+> data refreshes. Treat them as layout references only — numbers and some
+> screens have changed. Refresh during a US session before submitting.
 
 ![Home](public/screenshots/home.png)
 **Home** — "what does your on-chain exposure really cost to exit?"
@@ -24,7 +28,7 @@ Real Jupiter quotes at $500/$2k/$10k/$25k/$50k with usable depth and round-trip 
 
 ![Wallet exit check](public/screenshots/wallet.png)
 **Wallet exit check** — Answers "what must my wallet sell to exit?" 
-Paste any Solana address (SPL or Token-2022) and see what each held tokenized stock clears at 25%/50%/100% exit versus the share price, including the slippage cost.
+Paste any Solana address (SPL or Token-2022) and see what each held tokenized stock clears at 25%/50%/100% exit versus the share price, including the slippage cost, with a portfolio summary (mid total, clearable total, slippage). The **demo simulation** button is not a real wallet exit: it takes up to 8 verified positions held by a public whale-scale wallet and caps each at $2,500 mid value before applying the sell %, quoted live on Jupiter — labelled as a simulation in the UI. Pasting that wallet's address manually scans its real, uncapped positions.
 
 ![Share card](public/screenshots/share.png)
 **Share card** — Answers "how do I share a finding?" 
@@ -32,11 +36,28 @@ A portable, linkable card (opengraph image) for a token and size, so a single nu
 
 ## How CoinGecko API is used
 
-Every data figure traces to CoinGecko (token info, RWA universe, onchain token data). No keys are needed for a clean-clone run: the seed snapshot in `data/snapshot.seed.json` powers the radar. See `/coverage` for the unit status (88 VERIFIED / 16 UNVERIFIED).
+CoinGecko is the source for the tokenized-stock universe and the onchain
+market data behind the radar: RWA/token discovery, and per-token pool mid
+price, reserve, and volume via the onchain `tokens/multi` endpoint in the
+collector (`scripts/collect.ts`). It is **not** the source of every figure:
+
+- **Finnhub** provides the US share reference quotes and market status.
+  Only derived values are shown or stored (basis in bps, market state) —
+  raw Finnhub reference prices are never displayed or persisted.
+- **Jupiter** provides the executable buy/sell quotes (ticket ladder and
+  wallet exit simulation).
+- **Solana RPC** (`getTokenAccountsByOwner`, SPL + Token-2022) provides
+  wallet holdings for the exit check.
+
+No keys are needed for a clean-clone run of the snapshot-backed pages: the
+seed snapshot in `data/snapshot.seed.json` powers the radar. Live features
+need keys/endpoints: the wallet check requires `SOLANA_RPC_URL`, and the
+collector requires CoinGecko + Finnhub keys (Jupiter key optional). See
+`/coverage` for the unit status (88 VERIFIED / 16 UNVERIFIED).
 
 ## How Solana is used
 
-Real DEX-routed quotes via Jupiter, wallet adapter + RPC reads for SPL and Token-2022 (exit simulation at 25/50/100%), mint-based token identity, and a demo wallet button.
+Real DEX-routed quotes via Jupiter, wallet adapter + RPC reads for SPL and Token-2022 (exit simulation at 25/50/100%, streamed with reading/quoting progress), mint-based token identity, and a clearly-labelled capped demo simulation (see Wallet exit check above).
 
 ## Scripts
 
@@ -44,8 +65,8 @@ Real DEX-routed quotes via Jupiter, wallet adapter + RPC reads for SPL and Token
 - `npm run build` / `npm run start` — production
 - `npm run lint` — ESLint
 - `npm run typecheck` — `tsc --noEmit`
-- `npm run test` — Vitest (10 suites, 22 tests)
-- `npm run verify` — typecheck + lint + test + build
+- `npm run test` — Vitest (11 suites, 25 tests)
+- `npm run verify` — build + typecheck + lint + test (build first: a clean clone has no Next-generated types until `next build` creates them)
 - `npm run collect` — run collector (`scripts/collect.ts`) to refresh snapshot/tape
 
 ## Routes
@@ -54,7 +75,7 @@ Real DEX-routed quotes via Jupiter, wallet adapter + RPC reads for SPL and Token
 - `/radar` — token radar
 - `/ticket/[mint]` — executable ticket (Jupiter ladder, usable depth, z-score, best venue)
 - `/asset/[symbol]` — asset comparison
-- `/wallet` — wallet exit check (SPL + Token-2022, 25/50/100% exit sim)
+- `/wallet` — wallet exit check (SPL + Token-2022, 25/50/100% exit sim, portfolio summary, capped demo simulation)
 - `/coverage`, `/methodology` — coverage and methodology
 - `/share/[symbol]/[size]` — share card (opengraph image)
 - API: `/api/radar`, `/api/state`, `/api/ticket/[mint]`, `/api/wallet`

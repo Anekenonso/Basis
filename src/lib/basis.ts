@@ -2,9 +2,77 @@ export function round4(n: number): number {
   return Math.round(n * 10000) / 10000;
 }
 
-export function rawBasisBps(pMid: number | null, pRef: number | null): number | null {
-  if (pMid === null || pRef === null || pMid <= 0 || pRef <= 0) return null;
-  return round4((pMid / pRef - 1) * 10000);
+/**
+ * Token-2022 scaledUiAmountConfig multiplier for a mint.
+ *
+ * Prices quoted per unscaled token unit (CoinGecko pool mid, Jupiter
+ * raw-amount quotes) embed the multiplier: one unscaled unit represents
+ * `multiplier` underlying shares (dividend reinvestment, splits). The
+ * equity reference must therefore be scaled by the multiplier before any
+ * gap is computed, otherwise e.g. TQQQx (multiplier 2.009) shows a
+ * fictitious +10,283 bps gap and STRCx (1.111) a fictitious +1,224 bps.
+ *
+ * Structured value wins; otherwise parse `multiplier=<number>` out of the
+ * audited unitNote in data/unit-status.json. Returns null when unknown.
+ */
+export function parseUnitMultiplier(
+  unitNote: string | null | undefined,
+  structured?: unknown
+): number | null {
+  const fromStructured =
+    typeof structured === "number" && Number.isFinite(structured) && structured > 0
+      ? structured
+      : null;
+  if (fromStructured !== null) return fromStructured;
+  if (!unitNote) return null;
+  const match = unitNote.match(/multiplier\s*=\s*([0-9]+(?:\.[0-9]+)?(?:[eE][+-]?[0-9]+)?)/);
+  if (!match) return null;
+  const value = Number(match[1]);
+  return Number.isFinite(value) && value > 0 ? value : null;
+}
+
+/** Equity reference price per unscaled token unit. */
+export function adjustedReferencePrice(
+  pRef: number | null,
+  unitMultiplier: number | null | undefined
+): number | null {
+  if (pRef === null || pRef <= 0) return null;
+  const mult =
+    unitMultiplier !== null && unitMultiplier !== undefined && unitMultiplier > 0
+      ? unitMultiplier
+      : 1;
+  return pRef * mult;
+}
+
+export function rawBasisBps(
+  pMid: number | null,
+  pRef: number | null,
+  unitMultiplier?: number | null
+): number | null {
+  const pRefAdj = adjustedReferencePrice(pRef, unitMultiplier);
+  if (pMid === null || pRefAdj === null || pMid <= 0) return null;
+  return round4((pMid / pRefAdj - 1) * 10000);
+}
+
+/**
+ * Basis stored in a snapshot row, corrected for multiplier adjustment.
+ * Rows written before the adjustment carry no unitMultiplier and their
+ * stored bps is unadjusted; divide the ratio by the multiplier. Rows
+ * written after carry unitMultiplier and are returned unchanged.
+ */
+export function snapshotBasisBps(
+  storedBps: number | null | undefined,
+  storedUnitMultiplier: number | null | undefined,
+  currentUnitMultiplier: number | null | undefined
+): number | null {
+  if (storedBps === null || storedBps === undefined) return null;
+  if (storedUnitMultiplier !== null && storedUnitMultiplier !== undefined) {
+    return storedBps;
+  }
+  const mult =
+    currentUnitMultiplier && currentUnitMultiplier > 0 ? currentUnitMultiplier : 1;
+  if (mult === 1) return storedBps;
+  return round4(((1 + storedBps / 10000) / mult - 1) * 10000);
 }
 
 export interface ExecMetricsInput {
@@ -12,7 +80,9 @@ export interface ExecMetricsInput {
   qBuyTokens: number | null;
   qSellTokens: number | null;
   uSellUsd: number | null;
+  /** Unadjusted equity reference price; scaled by unitMultiplier inside. */
   pRef: number | null;
+  unitMultiplier?: number | null;
 }
 
 export interface ExecMetricsResult {
@@ -24,7 +94,8 @@ export interface ExecMetricsResult {
 }
 
 export function execMetrics(input: ExecMetricsInput): ExecMetricsResult {
-  const { notionalUsd, qBuyTokens, qSellTokens, uSellUsd, pRef } = input;
+  const { notionalUsd, qBuyTokens, qSellTokens, uSellUsd } = input;
+  const pRef = adjustedReferencePrice(input.pRef, input.unitMultiplier);
   const pBuy = qBuyTokens && qBuyTokens > 0 ? notionalUsd / qBuyTokens : null;
   const pSell = qSellTokens && qSellTokens > 0 && uSellUsd !== null && uSellUsd > 0 ? uSellUsd / qSellTokens : null;
 

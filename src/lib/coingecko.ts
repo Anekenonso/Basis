@@ -57,6 +57,8 @@ export interface ParsedOnchainToken {
   vol24Usd: number | null;
   topPoolReserveUsd: number | null;
   topPoolConcentrated: boolean;
+  /** When this batch was fetched (epoch sec); null for parsed fixtures. */
+  fetchedAtSec: number | null;
 }
 
 function toNum(v: string | null | undefined): number | null {
@@ -91,6 +93,7 @@ export function parseTokensMultiResponse(raw: unknown): ParsedOnchainToken[] {
       vol24Usd: toNum(attr.volume_usd?.h24),
       topPoolReserveUsd: topRes,
       topPoolConcentrated: concentrated,
+      fetchedAtSec: null,
     };
   });
 }
@@ -115,7 +118,10 @@ export async function fetchTokensMulti(mints: string[]): Promise<ParsedOnchainTo
     const json = await cgFetchJson(
       `/onchain/networks/solana/tokens/multi/${batch.join(",")}?include=top_pools`
     );
-    out.push(...parseTokensMultiResponse(json));
+    const fetchedAtSec = Math.floor(Date.now() / 1000);
+    out.push(
+      ...parseTokensMultiResponse(json).map((t) => ({ ...t, fetchedAtSec }))
+    );
   }
   return out;
 }
