@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BpsCell, GradeChip, StateChip } from "@/components/Chips";
 import { FreshnessLine, StaleSnapshotBanner } from "@/components/Freshness";
+import ShareCardActions from "@/components/ShareCardActions";
 import { loadSnapshot } from "@/lib/snapshot";
 
 export const instant = false;
@@ -37,9 +38,9 @@ export default async function SharePage({
   const notional = Number(size) || snapshot.refSize;
 
   return (
-    <div className="max-w-xl mx-auto space-y-6">
+    <div className="mx-auto w-full min-w-0 max-w-xl space-y-6 px-4 sm:px-0">
       <div className="rounded-2xl border border-border bg-card p-6 space-y-4">
-        <div className="flex items-center justify-between">
+        <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
             <div className="text-xs text-muted-foreground">
             Basis Share Card · snapshot figure, not a live quote
@@ -74,7 +75,7 @@ export default async function SharePage({
             marketOpen={snapshot.market.open}
             lastCloseDate={snapshot.market.lastCloseDate}
           />
-          <span>CoinGecko · Finnhub · Jupiter</span>
+          <span className="text-right">Basis · basis-beryl.vercel.app<br />CoinGecko · Finnhub · Jupiter</span>
         </div>
         <p className="text-xs text-muted-foreground">
           Figures are from the collector snapshot at the $10K reference size
@@ -84,6 +85,13 @@ export default async function SharePage({
           . Open the live ticket to re-quote now — it can differ.
         </p>
       </div>
+
+      <ShareCardActions
+        title={`${tok.symbol} · $${notional.toLocaleString("en-US")} — Basis`}
+        text={`What does ${tok.symbol} really cost to exit at $${notional.toLocaleString("en-US")}? Executable basis, grade and state on Basis — basis-beryl.vercel.app`}
+        path={`/share/${encodeURIComponent(tok.symbol)}/${notional}`}
+        imageName={`basis-${tok.symbol}-${notional}.png`}
+      />
 
       <StaleSnapshotBanner
         updated={snapshot.updated}
