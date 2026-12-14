@@ -6,6 +6,9 @@
 
 Data by CoinGecko API · derived basis & US market state via Finnhub · executable quotes via Jupiter · wallet holdings via Solana RPC.
 
+- **Live app:** https://basis-beryl.vercel.app/
+- **Demo video (2:21):** https://youtu.be/7E7yB6AsPk4
+
 ## Live session of Basis Walkthrough
 
 Five core capabilities: executable cost at your size, a state label on every number, usable depth as a number, unit/corporate-action guard, and wallet exit check.
