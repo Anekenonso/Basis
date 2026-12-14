@@ -1,5 +1,3 @@
-![Walkthrough](public/screenshots/walkthrough.gif)
-
 # Basis
 
 **What does your on-chain exposure really cost to exit?** Basis is a Solana token radar that scores a curated universe of Solana tokenized stocks and ETFs (basis points, grade, market state), exposes executable Jupiter quotes per token, checks an SPL/Token-2022 wallet's exit cost, and renders share cards. Next.js 16 + React 19 + Tailwind 4 + TypeScript.
@@ -12,15 +10,15 @@ Data by CoinGecko API · derived basis & US market state via Finnhub · executab
 
 Five core capabilities: executable cost at your size, a state label on every number, usable depth as a number, unit/corporate-action guard, and wallet exit check.
 
-![Radar](public/screenshots/radar.png)
+![Radar](public/screenshots/Screenshot%202026-12-14%20rader.png)
 **Radar** — Answers "which tokens are healthy?" 
 At a glance: a scored universe (basis points, grade A–X, market state LIVE/INDICATIVE/STALE/EXCLUDED) so you stop guessing and see, per token, whether the on-chain price actually tracks the share.
 
-![Executable ticket](public/screenshots/ticket.png)
+![Executable ticket](public/screenshots/Screenshot%202026-12-14%20executable%20check.png)
 **Executable ticket** — Answers "what does a trade really cost at my size?" 
 Real Jupiter quotes at $500/$2k/$10k/$25k/$50k with usable depth and round-trip cost, exposing the gap between a mid-price quote and what you actually pay or receive.
 
-![Wallet exit check](public/screenshots/wallet.png)
+![Wallet exit check](public/screenshots/Screenshot%202026-12-14%20wallet%20section.png)
 **Wallet exit check** — Answers "what must my wallet sell to exit?" 
 Paste any Solana address (SPL or Token-2022) and see what each held tokenized stock clears at 25%/50%/100% exit versus the share price, including the slippage cost, with a portfolio summary (mid total, clearable total, slippage). The **demo simulation** button is not a real wallet exit: it takes up to 8 verified positions held by a public whale-scale wallet and caps each at $2,500 mid value before applying the sell %, quoted live on Jupiter — labelled as a simulation in the UI. Pasting that wallet's address manually scans its real, uncapped positions.
 
