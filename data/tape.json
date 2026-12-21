@@ -602,6 +602,314 @@
       "raw": 40.0408,
       "buy": null,
       "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "raw": -22.4185,
+      "buy": -0.2392,
+      "sell": -9.0242
+    },
+    {
+      "t": 1797866716,
+      "mint": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo",
+      "raw": -44.6402,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv",
+      "raw": 13.7957,
+      "buy": -28.121,
+      "sell": -43.6844
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+      "raw": -57.517,
+      "buy": 16.8307,
+      "sell": -24.8497
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+      "raw": 36.4566,
+      "buy": 41.6087,
+      "sell": 37.1842
+    },
+    {
+      "t": 1797866716,
+      "mint": "k18WJUULWheRkSpSquYGdNNmtuE2Vbw1hpuUi92ondo",
+      "raw": 40.7752,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "SPYBo66VJPFjh1pXMb9Le53kDYWTK1zzYVDeVRWtsbi",
+      "raw": 57.6946,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+      "raw": 6.0426,
+      "buy": 17.1849,
+      "sell": -40.468
+    },
+    {
+      "t": 1797866716,
+      "mint": "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo",
+      "raw": 9.2633,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "GooGLMvZtJZXHdNZy95RUrAMCCKxV6ghK3qE5ddBgVm5",
+      "raw": 7.4121,
+      "buy": 22.4878,
+      "sell": -93.7405
+    },
+    {
+      "t": 1797866716,
+      "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+      "raw": 34.2967,
+      "buy": 37.6227,
+      "sell": 0.3015
+    },
+    {
+      "t": 1797866716,
+      "mint": "QQQvDYxG7g11Rr4rnaJqDddmP9ocH74YhE3mDaG37R9",
+      "raw": 19.2845,
+      "buy": 44.9386,
+      "sell": -11.7868
+    },
+    {
+      "t": 1797866716,
+      "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
+      "raw": 18.4103,
+      "buy": 117.0975,
+      "sell": -38.4691
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+      "raw": -31.4914,
+      "buy": 45.0334,
+      "sell": -72.3912
+    },
+    {
+      "t": 1797866716,
+      "mint": "MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz",
+      "raw": 11.6415,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+      "raw": -31.5578,
+      "buy": -16.6064,
+      "sell": -23.5722
+    },
+    {
+      "t": 1797866716,
+      "mint": "TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S",
+      "raw": -31.5055,
+      "buy": -12.9272,
+      "sell": -24.0909
+    },
+    {
+      "t": 1797866716,
+      "mint": "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1",
+      "raw": -8.7118,
+      "buy": 14.8978,
+      "sell": -41.4355
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsQLZycSZ7QnBBdBXQaTbQdiUcbRqjNJgyBGAMzhHav",
+      "raw": 194.6966,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM",
+      "raw": -22.5405,
+      "buy": 172.3634,
+      "sell": -199.8722
+    },
+    {
+      "t": 1797866716,
+      "mint": "cJpUMp5R7rZ6fGeLHbHhrRuJzK9mkyKDjZqNpT3ondo",
+      "raw": 385.662,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "iNTCy1qTsUEZQe3DSocLz1ZXXai34Gdw8THQh5rxFaF",
+      "raw": -4.5286,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "NBiSF3UaVUFtRzHwAfxyHsBCAZWGEKnMpewAE4oh7BG",
+      "raw": 22.8829,
+      "buy": 213.5386,
+      "sell": -273.2647
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
+      "raw": 0.1193,
+      "buy": 27.597,
+      "sell": -54.0136
+    },
+    {
+      "t": 1797866716,
+      "mint": "AAPLEDt8RpzPgXyhvFzkMBofvFSQw9gpeMCoUdPdLnB8",
+      "raw": -45.1033,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+      "raw": -26.167,
+      "buy": 31.2189,
+      "sell": -40.6626
+    },
+    {
+      "t": 1797866716,
+      "mint": "METAaH6MMZZgy2CTEJq3QdNi7AFVTV3NxHFBfFgLEDd",
+      "raw": 1.7895,
+      "buy": 31.5012,
+      "sell": -36.0602
+    },
+    {
+      "t": 1797866716,
+      "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
+      "raw": 15.3531,
+      "buy": 34.7912,
+      "sell": -34.1204
+    },
+    {
+      "t": 1797866716,
+      "mint": "AMZNw7cwU9L9c7ewZXxTws2PwQYxBGm2Rxg3FLDBJz9B",
+      "raw": 4.2881,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
+      "raw": 43.2433,
+      "buy": 84.7726,
+      "sell": -99.907
+    },
+    {
+      "t": 1797866716,
+      "mint": "iy11ytbSGcUnrjE6Lfv78TFqxKyUESfku1FugS9ondo",
+      "raw": 4.1016,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsxAd6okt8y1RRK6gNg7iJaqiWNiq5Md5EDf3ZrF2dm",
+      "raw": 386.9961,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsafvsGtzFqqHgTnA3aPC83EAMkacU5mcGtcSayhpVV",
+      "raw": -21.1208,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+      "raw": -19.8108,
+      "buy": 28.6976,
+      "sell": -28.407
+    },
+    {
+      "t": 1797866716,
+      "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
+      "raw": 13.5309,
+      "buy": 62.9996,
+      "sell": -46.5931
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsuxRGDzbLjnJ72v74b7p9VY6N66uYgTCyfwwRjVCJA",
+      "raw": 59.0156,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo",
+      "raw": -69.7813,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo",
+      "raw": 6.9893,
+      "buy": 269.9493,
+      "sell": -63.117
+    },
+    {
+      "t": 1797866716,
+      "mint": "AVGoo4BQGsEfAmu4HU2deZTaTmLoqB3q3EzKXqAANGYD",
+      "raw": -129.6571,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "HiMSSzzwkZkrXJ4PGVJRdtfLaANeAztjjcgk5Dxe7Lwx",
+      "raw": -26.5814,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsXcJ6GZ9kVnjqGsjBnktRcuwMBmvKWh8S93RefZ1rF",
+      "raw": -70.058,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES",
+      "raw": -13.8811,
+      "buy": -18.9358,
+      "sell": -40.1078
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsrBCwaH8c46xiqXBChzobgufRKxQxAWUWbndgBNzFn",
+      "raw": -138.9996,
+      "buy": null,
+      "sell": null
+    },
+    {
+      "t": 1797866716,
+      "mint": "XsjFwUPiLofddX5cWFHW35GCbXcSu1BCUGfxoQAQjeL",
+      "raw": 17.1208,
+      "buy": null,
+      "sell": null
     }
   ]
 }
