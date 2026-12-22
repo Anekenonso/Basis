@@ -1,9 +1,9 @@
 {
   "v": 1,
-  "updated": 1797867511,
+  "updated": 1797900241,
   "market": {
-    "open": true,
-    "session": "regular",
+    "open": false,
+    "session": "post",
     "lastCloseDate": "2026-12-21"
   },
   "refSize": 10000,
@@ -18,38 +18,36 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.001701196801074",
       "unitMultiplier": 1.001701196801074,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 144.6007878658,
-      "reserveUsd": 4160787.026481212,
-      "vol24Usd": 6108265.99304568,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 141.70482069,
+      "reserveUsd": 4250717.503485422,
+      "vol24Usd": 7384168.35653763,
       "topPoolConcentrated": false,
-      "rawBasisBps": 30.2398,
+      "rawBasisBps": 1.7083,
       "exec": {
         "n": 10000,
-        "buyCostBps": 3.1085,
-        "sellProceedsBps": -5.2101,
-        "roundTripBps": 8.3229,
+        "buyCostBps": 3.6049,
+        "sellProceedsBps": -4.613,
+        "roundTripBps": 8.2217,
         "routeOk": true,
-        "quoteT": 1797867544,
-        "priceImpactPct": 0.0006811507719647009,
+        "quoteT": 1797900274,
+        "priceImpactPct": 0.0004012769208006539,
         "routeDexes": [
           "GoonFi V2",
-          "Meteora DLMM",
-          "Deriverse",
-          "Scorch",
+          "Whirlpool",
           "Raydium CLMM",
-          "Whirlpool"
+          "Manifest"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 8.3 bps <= 150 bps",
-        "basis adjusted for scaled-UI multiplier x1.0017"
+        "Market outside regular US session (indicative vs last close)"
       ],
-      "flags": []
+      "flags": [
+        "Reference not live"
+      ]
     },
     "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo": {
       "mint": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo",
@@ -61,21 +59,22 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0028331738274692",
       "unitMultiplier": 1.0028331738274692,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 142.8747998312,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 141.4624908166,
       "reserveUsd": 1628.8987217894876,
-      "vol24Usd": 96.7490202232,
+      "vol24Usd": 282.8616066788,
       "topPoolConcentrated": false,
-      "rawBasisBps": -100.6702,
+      "rawBasisBps": -26.6661,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Thin pool: size exceeds 10% of total reserve"
+        "Thin pool: size exceeds 10% of total reserve",
+        "Reference not live"
       ]
     },
     "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": {
@@ -88,37 +87,37 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.001117004322444",
       "unitMultiplier": 1.001117004322444,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 144.3772883645,
-      "reserveUsd": 820442.4832239113,
-      "vol24Usd": 912029.596437082,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 141.4252149469,
+      "reserveUsd": 850534.2864429248,
+      "vol24Usd": 885659.287243053,
       "topPoolConcentrated": false,
-      "rawBasisBps": 20.5808,
+      "rawBasisBps": -12.2017,
       "exec": {
         "n": 10000,
-        "buyCostBps": -17.5747,
-        "sellProceedsBps": -40.0916,
-        "roundTripBps": 22.6075,
+        "buyCostBps": -11.5195,
+        "sellProceedsBps": -26.8887,
+        "roundTripBps": 15.4106,
         "routeOk": true,
-        "quoteT": 1797867557,
-        "priceImpactPct": 0.000807716949334628,
+        "quoteT": 1797900287,
+        "priceImpactPct": 0,
         "routeDexes": [
           "GoonFi V2",
-          "Scorch",
           "Meteora DLMM",
+          "Manifest",
           "Whirlpool",
           "Raydium CLMM"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 22.6 bps <= 150 bps",
-        "basis adjusted for scaled-UI multiplier x1.0011"
+        "Market outside regular US session (indicative vs last close)"
       ],
-      "flags": []
+      "flags": [
+        "Reference not live"
+      ]
     },
     "6yqHep7MGiy3tTkQv54BkjiATGdVszWZCp36j1VPCsF3": {
       "mint": "6yqHep7MGiy3tTkQv54BkjiATGdVszWZCp36j1VPCsF3",
@@ -130,18 +129,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": null,
       "vol24Usd": null,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -157,35 +156,36 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 46.4973247754,
-      "reserveUsd": 2049155.2589940159,
-      "vol24Usd": 2060758.80471333,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 46.5181706961,
+      "reserveUsd": 2054826.499383718,
+      "vol24Usd": 2496171.68140789,
       "topPoolConcentrated": true,
-      "rawBasisBps": 23.1353,
+      "rawBasisBps": 73.2288,
       "exec": {
         "n": 10000,
-        "buyCostBps": 22.8732,
-        "sellProceedsBps": -20.5075,
-        "roundTripBps": 43.4698,
+        "buyCostBps": 95.3502,
+        "sellProceedsBps": 47.2064,
+        "roundTripBps": 47.9176,
         "routeOk": true,
-        "quoteT": 1797867544,
-        "priceImpactPct": 0.0006114857048410722,
+        "quoteT": 1797900274,
+        "priceImpactPct": 0.0015923818631754113,
         "routeDexes": [
-          "Scorch",
-          "BisonFi",
           "Raydium CLMM",
-          "Byreal"
+          "Scorch",
+          "Byreal",
+          "Whirlpool"
         ]
       },
-      "grade": "A",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session, verified 1:1 units, round-trip <= 50 bps"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "6xHEyem9hmkGtVq6XGCiQUGpPsHBaoYuYdFNZa5ondo": {
@@ -198,18 +198,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "EXCLUDED",
-      "reason": "basis outlier (-2040.2 bps after unit-multiplier adjustment), check units or corporate action",
-      "pMid": 36.9255544087,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 44.1764058727,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
-      "rawBasisBps": -2040.1909,
+      "rawBasisBps": -433.8662,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Excluded from rankings"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -225,18 +225,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": null,
       "vol24Usd": null,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -252,18 +252,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": null,
       "vol24Usd": null,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -279,12 +279,12 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 151.6221354742,
-      "reserveUsd": 1621974.5870003565,
-      "vol24Usd": 1143178.92376679,
+      "pMid": 151.8163641928,
+      "reserveUsd": 1609869.033171668,
+      "vol24Usd": 1457380.78610031,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
@@ -306,12 +306,12 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 157.9827100323,
+      "pMid": 194.1674037846,
       "reserveUsd": 0,
-      "vol24Usd": 0,
+      "vol24Usd": 5.9296451416,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
@@ -333,12 +333,12 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 152.6811115205,
-      "reserveUsd": 3907620.3729308317,
-      "vol24Usd": 11219160.0935408,
+      "pMid": 153.5447814062,
+      "reserveUsd": 3982355.877615976,
+      "vol24Usd": 13679944.3026916,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
@@ -360,7 +360,7 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
       "pMid": null,
@@ -387,35 +387,35 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0057321559499792",
       "unitMultiplier": 1.0057321559499792,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 739.5731165997,
-      "reserveUsd": 2539776.3091987297,
-      "vol24Usd": 1688428.00512513,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 736.5208228678,
+      "reserveUsd": 2560000.0858153673,
+      "vol24Usd": 1875384.33625303,
       "topPoolConcentrated": false,
-      "rawBasisBps": 55.2143,
+      "rawBasisBps": 11.525,
       "exec": {
         "n": 10000,
-        "buyCostBps": 44.0674,
-        "sellProceedsBps": 39.3813,
-        "roundTripBps": 4.6678,
+        "buyCostBps": 40.3149,
+        "sellProceedsBps": 35.451,
+        "roundTripBps": 4.8467,
         "routeOk": true,
-        "quoteT": 1797867544,
-        "priceImpactPct": 0.0002025475500122931,
+        "quoteT": 1797900274,
+        "priceImpactPct": 0.00012749600708688853,
         "routeDexes": [
           "GoonFi V2",
           "Raydium CLMM",
           "Byreal"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 4.7 bps <= 150 bps",
-        "basis adjusted for scaled-UI multiplier x1.0057"
+        "Market outside regular US session (indicative vs last close)"
       ],
-      "flags": []
+      "flags": [
+        "Reference not live"
+      ]
     },
     "k18WJUULWheRkSpSquYGdNNmtuE2Vbw1hpuUi92ondo": {
       "mint": "k18WJUULWheRkSpSquYGdNNmtuE2Vbw1hpuUi92ondo",
@@ -427,14 +427,14 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0094730727840426",
       "unitMultiplier": 1.0094730727840426,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": 740.7208628436,
       "reserveUsd": 364.77552558699057,
       "vol24Usd": 975.9919771814,
       "topPoolConcentrated": true,
-      "rawBasisBps": 33.4984,
+      "rawBasisBps": 31.3038,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
@@ -442,7 +442,8 @@
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "SPYBo66VJPFjh1pXMb9Le53kDYWTK1zzYVDeVRWtsbi": {
@@ -455,21 +456,21 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 735.0062618133,
-      "reserveUsd": 128053.60456800308,
-      "vol24Usd": 15995.7787945704,
-      "topPoolConcentrated": true,
-      "rawBasisBps": 50.4056,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 733.5568013123,
+      "reserveUsd": 129163.82333774911,
+      "vol24Usd": 88404.5341294028,
+      "topPoolConcentrated": false,
+      "rawBasisBps": 28.3918,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve"
+        "Reference not live"
       ]
     },
     "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN": {
@@ -482,36 +483,36 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0023772500603487",
       "unitMultiplier": 1.0023772500603487,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 297.1060397111,
-      "reserveUsd": 1456993.3596538051,
-      "vol24Usd": 1411462.17958021,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 291.4419517731,
+      "reserveUsd": 1495665.0003526027,
+      "vol24Usd": 1592687.53493184,
       "topPoolConcentrated": false,
-      "rawBasisBps": 22.026,
+      "rawBasisBps": 20.36,
       "exec": {
         "n": 10000,
-        "buyCostBps": 37.8262,
-        "sellProceedsBps": -19.8021,
-        "roundTripBps": 57.7426,
+        "buyCostBps": 62.4306,
+        "sellProceedsBps": 11.3013,
+        "roundTripBps": 51.0716,
         "routeOk": true,
-        "quoteT": 1797867548,
-        "priceImpactPct": 0.004026319591610989,
+        "quoteT": 1797900278,
+        "priceImpactPct": 0.0035212840177432053,
         "routeDexes": [
           "Scorch",
+          "Whirlpool",
           "Raydium CLMM",
-          "Byreal",
-          "Whirlpool"
+          "Deriverse"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 57.7 bps <= 150 bps",
-        "basis adjusted for scaled-UI multiplier x1.0024"
+        "Market outside regular US session (indicative vs last close)"
       ],
-      "flags": []
+      "flags": [
+        "Reference not live"
+      ]
     },
     "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo": {
       "mint": "bbahNA5vT9WJeYft8tALrH1LXWffjwqVoUbqYa1ondo",
@@ -523,21 +524,22 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0024603266374352",
       "unitMultiplier": 1.0024603266374352,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 296.5516009158,
-      "reserveUsd": 3541.121586249624,
-      "vol24Usd": 54.4024742224,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 291.8930677326,
+      "reserveUsd": 3724.4677552956327,
+      "vol24Usd": 174.4322049847,
       "topPoolConcentrated": false,
-      "rawBasisBps": 2.4946,
+      "rawBasisBps": 35.0385,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Thin pool: size exceeds 10% of total reserve"
+        "Thin pool: size exceeds 10% of total reserve",
+        "Reference not live"
       ]
     },
     "GooGLMvZtJZXHdNZy95RUrAMCCKxV6ghK3qE5ddBgVm5": {
@@ -550,35 +552,36 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0005396121901573",
       "unitMultiplier": 1.0005396121901573,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 295.9286649928,
-      "reserveUsd": 199542.52685210024,
-      "vol24Usd": 106151.203065269,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 291.5285772336,
+      "reserveUsd": 217134.6600220366,
+      "vol24Usd": 116532.234802362,
       "topPoolConcentrated": false,
-      "rawBasisBps": 0.6446,
+      "rawBasisBps": 41.7476,
       "exec": {
         "n": 10000,
-        "buyCostBps": 39.5168,
-        "sellProceedsBps": -94.2468,
-        "roundTripBps": 135.0363,
+        "buyCostBps": 70.9687,
+        "sellProceedsBps": -5.9821,
+        "roundTripBps": 76.9969,
         "routeOk": true,
-        "quoteT": 1797867579,
-        "priceImpactPct": 0.004116876669816856,
+        "quoteT": 1797900307,
+        "priceImpactPct": 0.0003837104711324475,
         "routeDexes": [
           "Scorch",
-          "Meteora DLMM",
           "Whirlpool",
+          "Meteora DLMM",
           "Raydium CLMM"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 135.0 bps <= 150 bps"
+        "Market outside regular US session (indicative vs last close)"
       ],
-      "flags": []
+      "flags": [
+        "Reference not live"
+      ]
     },
     "2qXFRgxeYUkc19JBAzRvZZReAhVTWFd31m9qM2C3a2GK": {
       "mint": "2qXFRgxeYUkc19JBAzRvZZReAhVTWFd31m9qM2C3a2GK",
@@ -590,18 +593,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": null,
       "vol24Usd": null,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -617,38 +620,37 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0027250296551051",
       "unitMultiplier": 1.0027250296551051,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 680.0478923189,
-      "reserveUsd": 1601254.380063766,
-      "vol24Usd": 561378.747729437,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 679.8349545786,
+      "reserveUsd": 1581915.9687910022,
+      "vol24Usd": 595990.217192279,
       "topPoolConcentrated": true,
-      "rawBasisBps": 34.4708,
+      "rawBasisBps": -0.0381,
       "exec": {
         "n": 10000,
-        "buyCostBps": 37.7068,
-        "sellProceedsBps": 0.7826,
-        "roundTripBps": 36.9213,
+        "buyCostBps": 31.2911,
+        "sellProceedsBps": -5.7689,
+        "roundTripBps": 37.0814,
         "routeOk": true,
-        "quoteT": 1797867546,
-        "priceImpactPct": 0.0009190436022538562,
+        "quoteT": 1797900276,
+        "priceImpactPct": 0.0028028660474708777,
         "routeDexes": [
           "Raydium CLMM",
           "GoonFi V2",
           "Whirlpool",
-          "Byreal",
-          "PancakeSwap"
+          "Manifest",
+          "Byreal"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 36.9 bps <= 150 bps",
-        "basis adjusted for scaled-UI multiplier x1.0027"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "HrYNm6jTQ71LoFphjVKBTdAE4uja7WsmLG8VxB8ondo": {
@@ -661,18 +663,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0040824301802083",
       "unitMultiplier": 1.0040824301802083,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -688,35 +690,36 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 676.3217424074,
-      "reserveUsd": 387295.1566765318,
-      "vol24Usd": 115154.16247203,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 679.8493558149,
+      "reserveUsd": 381014.7882803632,
+      "vol24Usd": 130285.195327454,
       "topPoolConcentrated": true,
-      "rawBasisBps": 6.6839,
+      "rawBasisBps": 27.4245,
       "exec": {
         "n": 10000,
-        "buyCostBps": 39.595,
-        "sellProceedsBps": -9.7825,
-        "roundTripBps": 49.4259,
+        "buyCostBps": 39.7247,
+        "sellProceedsBps": -16.8188,
+        "roundTripBps": 56.6388,
         "routeOk": true,
-        "quoteT": 1797867570,
-        "priceImpactPct": 0.001268222645360952,
+        "quoteT": 1797900300,
+        "priceImpactPct": 0.0035557454557848898,
         "routeDexes": [
-          "Meteora DLMM",
           "Raydium CLMM",
-          "Whirlpool",
-          "PancakeSwap"
+          "Manifest",
+          "Meteora DLMM",
+          "Whirlpool"
         ]
       },
-      "grade": "A",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session, verified 1:1 units, round-trip <= 50 bps"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH": {
@@ -729,32 +732,34 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.1107874769543729",
       "unitMultiplier": 1.1107874769543729,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 106.9716629282,
-      "reserveUsd": 252742.381385594,
-      "vol24Usd": 77222.7910457403,
-      "topPoolConcentrated": false,
-      "rawBasisBps": 53.5073,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 107.7509569774,
+      "reserveUsd": 249919.6796485683,
+      "vol24Usd": 220336.480191332,
+      "topPoolConcentrated": true,
+      "rawBasisBps": 33.5246,
       "exec": {
         "n": 10000,
-        "buyCostBps": 118.8847,
-        "sellProceedsBps": -36.6367,
-        "roundTripBps": 156.0933,
+        "buyCostBps": 84.2981,
+        "sellProceedsBps": -54.0121,
+        "roundTripBps": 139.0613,
         "routeOk": true,
-        "quoteT": 1797867575,
-        "priceImpactPct": 0.008335466911906278,
+        "quoteT": 1797900305,
+        "priceImpactPct": 0.005611326545291982,
         "routeDexes": [
-          "Raydium CLMM"
+          "Raydium CLMM",
+          "Byreal"
         ]
       },
       "grade": "C",
       "gradeReasons": [
-        "LIVE session with wide round-trip (156.1 bps > 150 bps)"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Wide round trip (>150 bps)"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "y6kSRF4i9tfMMjZziPHtQE1PeUS6bWEHTzZMFgXondo": {
@@ -767,18 +772,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.077048554477006",
       "unitMultiplier": 1.077048554477006,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -794,18 +799,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": null,
       "vol24Usd": null,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -821,35 +826,37 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 59.5239978584,
-      "reserveUsd": 955368.1626811245,
-      "vol24Usd": 1195746.93899472,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 58.6794274317,
+      "reserveUsd": 971987.1094916863,
+      "vol24Usd": 1471588.95958244,
       "topPoolConcentrated": false,
-      "rawBasisBps": 17.5022,
+      "rawBasisBps": 120.6325,
       "exec": {
         "n": 10000,
-        "buyCostBps": 56.8126,
-        "sellProceedsBps": -59.1304,
-        "roundTripBps": 116.6327,
+        "buyCostBps": 172.1956,
+        "sellProceedsBps": 53.8145,
+        "roundTripBps": 117.7474,
         "routeOk": true,
-        "quoteT": 1797867555,
-        "priceImpactPct": 0.001797662274163999,
+        "quoteT": 1797900285,
+        "priceImpactPct": 0.0018790608505553548,
         "routeDexes": [
           "BisonFi",
-          "Raydium CLMM",
           "Meteora DLMM",
-          "Archer"
+          "Raydium CLMM",
+          "Archer",
+          "Whirlpool"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 116.6 bps <= 150 bps"
+        "Market outside regular US session (indicative vs last close)"
       ],
-      "flags": []
+      "flags": [
+        "Reference not live"
+      ]
     },
     "FSz4ouiqXpHuGPcpacZfTzbMjScoj5FfzHkiyu2ondo": {
       "mint": "FSz4ouiqXpHuGPcpacZfTzbMjScoj5FfzHkiyu2ondo",
@@ -861,18 +868,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -888,21 +895,36 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 59.4740529989,
-      "reserveUsd": 156704.5351440695,
-      "vol24Usd": 536142.556274996,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 58.793095569,
+      "reserveUsd": 161137.36237801632,
+      "vol24Usd": 446549.239146553,
       "topPoolConcentrated": true,
-      "rawBasisBps": 9.0968,
-      "exec": null,
-      "grade": "—",
+      "rawBasisBps": 140.2372,
+      "exec": {
+        "n": 10000,
+        "buyCostBps": 219.7727,
+        "sellProceedsBps": 47.8692,
+        "roundTripBps": 171.0845,
+        "routeOk": true,
+        "quoteT": 1797900316,
+        "priceImpactPct": 0.009907530098352602,
+        "routeDexes": [
+          "BisonFi",
+          "Raydium CLMM",
+          "Archer"
+        ]
+      },
+      "grade": "C",
       "gradeReasons": [
-        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Wide round trip (>150 bps)",
+        "Reference not live"
       ]
     },
     "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB": {
@@ -915,36 +937,37 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 396.4757649475,
-      "reserveUsd": 1858869.2590680928,
-      "vol24Usd": 1624783.79805444,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 392.5802550394,
+      "reserveUsd": 1900468.1124414648,
+      "vol24Usd": 1943207.66726535,
       "topPoolConcentrated": true,
-      "rawBasisBps": -12.1986,
+      "rawBasisBps": 26.5683,
       "exec": {
         "n": 10000,
-        "buyCostBps": -8.453,
-        "sellProceedsBps": -15.3047,
-        "roundTripBps": 6.8622,
+        "buyCostBps": 21.2001,
+        "sellProceedsBps": 14.1424,
+        "roundTripBps": 7.0477,
         "routeOk": true,
-        "quoteT": 1797867544,
-        "priceImpactPct": 0.00041177432206584806,
+        "quoteT": 1797900274,
+        "priceImpactPct": 0.00033119214010883546,
         "routeDexes": [
           "GoonFi V2",
-          "Denali",
-          "Meteora DLMM",
+          "Scorch",
+          "Whirlpool",
           "Raydium CLMM",
           "Byreal"
         ]
       },
-      "grade": "A",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session, verified 1:1 units, round-trip <= 50 bps"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "KeGv7bsfR4MheC1CkmnAVceoApjrkvBhHYjWb67ondo": {
@@ -957,18 +980,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 1966.8259852315468,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
@@ -985,36 +1008,37 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 397.0014625834,
-      "reserveUsd": 565094.7523558259,
-      "vol24Usd": 496655.851459181,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 393.0029816489,
+      "reserveUsd": 581681.7484999438,
+      "vol24Usd": 561012.282806408,
       "topPoolConcentrated": true,
-      "rawBasisBps": 1.0445,
+      "rawBasisBps": 37.3648,
       "exec": {
         "n": 10000,
-        "buyCostBps": -7.2083,
-        "sellProceedsBps": -20.4891,
-        "roundTripBps": 13.308,
+        "buyCostBps": 22.8608,
+        "sellProceedsBps": 12.2512,
+        "roundTripBps": 10.5966,
         "routeOk": true,
-        "quoteT": 1797867566,
-        "priceImpactPct": 0.0013370224699679456,
+        "quoteT": 1797900296,
+        "priceImpactPct": 0,
         "routeDexes": [
           "GoonFi V2",
-          "Denali",
-          "Scorch",
           "Meteora DLMM",
-          "Whirlpool"
+          "Manifest",
+          "Denali",
+          "Raydium CLMM"
         ]
       },
-      "grade": "A",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session, verified 1:1 units, round-trip <= 50 bps"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "HMgreFGFGZswE8L2zF2hNeWaSunwFAV93gWiTB9tjFUv": {
@@ -1027,18 +1051,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": null,
       "vol24Usd": null,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -1054,14 +1078,14 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0012311616805454",
       "unitMultiplier": 1.0012311616805454,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
-      "reason": "basis outlier (929.2 bps after unit-multiplier adjustment), check units or corporate action",
+      "reason": "basis outlier (840.8 bps after unit-multiplier adjustment), check units or corporate action",
       "pMid": 868.3294373005,
       "reserveUsd": 1462.6192323177818,
       "vol24Usd": 0,
       "topPoolConcentrated": true,
-      "rawBasisBps": 929.1608,
+      "rawBasisBps": 840.7712,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
@@ -1083,34 +1107,35 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0001831862983042",
       "unitMultiplier": 1.0001831862983042,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 794.0882394538,
-      "reserveUsd": 1801878.2782775555,
-      "vol24Usd": 3605319.23777358,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 795.635664787,
+      "reserveUsd": 1777339.8246989327,
+      "vol24Usd": 4185642.89897213,
       "topPoolConcentrated": true,
-      "rawBasisBps": 5.2021,
+      "rawBasisBps": -56.3757,
       "exec": {
         "n": 10000,
-        "buyCostBps": 6.7921,
-        "sellProceedsBps": -50.2757,
-        "roundTripBps": 57.3562,
+        "buyCostBps": -24.55,
+        "sellProceedsBps": -74.4596,
+        "roundTripBps": 50.284,
         "routeOk": true,
-        "quoteT": 1797867544,
-        "priceImpactPct": 0.00011295507149041327,
+        "quoteT": 1797900274,
+        "priceImpactPct": 0.00452877652289217,
         "routeDexes": [
           "Meteora DLMM",
+          "Manifest",
           "Raydium CLMM"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 57.4 bps <= 150 bps"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "XsQLZycSZ7QnBBdBXQaTbQdiUcbRqjNJgyBGAMzhHav": {
@@ -1123,21 +1148,22 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0004015986353854",
       "unitMultiplier": 1.0004015986353854,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": 806.2423451268,
-      "reserveUsd": 7562.929919566887,
+      "reserveUsd": 7736.496093564041,
       "vol24Usd": 27.3659363108,
       "topPoolConcentrated": false,
-      "rawBasisBps": 156.1212,
+      "rawBasisBps": 73.9836,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Thin pool: size exceeds 10% of total reserve"
+        "Thin pool: size exceeds 10% of total reserve",
+        "Reference not live"
       ]
     },
     "isRSJECP9yFPv9YejzGUdjzAGHbF2x5DpVeDqAiondo": {
@@ -1150,18 +1176,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0004694120619337",
       "unitMultiplier": 1.0004694120619337,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -1177,18 +1203,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": null,
       "vol24Usd": null,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -1204,14 +1230,14 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
-      "reason": "basis outlier (6068.3 bps after unit-multiplier adjustment), check units or corporate action",
-      "pMid": 68.6757485608,
-      "reserveUsd": 0.12877137140042946,
+      "reason": "basis outlier (2639.8 bps after unit-multiplier adjustment), check units or corporate action",
+      "pMid": 55.9184602608,
+      "reserveUsd": 0.07399689080554078,
       "vol24Usd": 0,
       "topPoolConcentrated": true,
-      "rawBasisBps": 6068.2612,
+      "rawBasisBps": 2639.7966,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
@@ -1233,12 +1259,12 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 136.8482302869,
-      "reserveUsd": 74559.79467897714,
-      "vol24Usd": 241659.196544338,
+      "pMid": 148.0915110962,
+      "reserveUsd": 54200.202627759165,
+      "vol24Usd": 342944.727259488,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
@@ -1261,12 +1287,12 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 146.956168977,
+      "pMid": 146.985885134,
       "reserveUsd": 0,
-      "vol24Usd": 18.3408982089,
+      "vol24Usd": 23.105576143,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
@@ -1288,34 +1314,21 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 57.3968961934,
-      "reserveUsd": 158258.4171338443,
-      "vol24Usd": 69416.6189317719,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 58.5147307758,
+      "reserveUsd": 147617.55498263554,
+      "vol24Usd": 94597.0672831295,
       "topPoolConcentrated": false,
-      "rawBasisBps": -0.5407,
-      "exec": {
-        "n": 10000,
-        "buyCostBps": 159.2325,
-        "sellProceedsBps": -212.7428,
-        "roundTripBps": 380.0608,
-        "routeOk": true,
-        "quoteT": 1797867586,
-        "priceImpactPct": 0.015960219537614114,
-        "routeDexes": [
-          "Raydium CLMM",
-          "Whirlpool",
-          "Scorch"
-        ]
-      },
-      "grade": "C",
+      "rawBasisBps": -115.7549,
+      "exec": null,
+      "grade": "—",
       "gradeReasons": [
-        "LIVE session with wide round-trip (380.1 bps > 150 bps)"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Wide round trip (>150 bps)"
+        "Reference not live"
       ]
     },
     "cJpUMp5R7rZ6fGeLHbHhrRuJzK9mkyKDjZqNpT3ondo": {
@@ -1328,21 +1341,22 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": 59.3229015581,
       "reserveUsd": 50.349820051021815,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
-      "rawBasisBps": 335.0003,
+      "rawBasisBps": 20.7604,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Thin pool: size exceeds 10% of total reserve"
+        "Thin pool: size exceeds 10% of total reserve",
+        "Reference not live"
       ]
     },
     "iNTCy1qTsUEZQe3DSocLz1ZXXai34Gdw8THQh5rxFaF": {
@@ -1355,14 +1369,14 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 57.4751722056,
-      "reserveUsd": 85959.36724413074,
-      "vol24Usd": 34345.6928677221,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 58.5139340114,
+      "reserveUsd": 88741.2628266947,
+      "vol24Usd": 50430.3877673859,
       "topPoolConcentrated": true,
-      "rawBasisBps": 13.0962,
+      "rawBasisBps": -115.8895,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
@@ -1370,7 +1384,8 @@
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "CqW2pd6dCPG9xKZfAsTovzDsMmAGKJSDBNcwM96ondo": {
@@ -1383,18 +1398,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0103779569581912",
       "unitMultiplier": 1.0103779569581912,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -1410,18 +1425,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -1437,34 +1452,37 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 100.8107833396,
-      "reserveUsd": 187832.44996537894,
-      "vol24Usd": 102715.452992328,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 99.604060194,
+      "reserveUsd": 188391.54581381506,
+      "vol24Usd": 128140.544964401,
       "topPoolConcentrated": false,
-      "rawBasisBps": 22.9453,
+      "rawBasisBps": 23.5544,
       "exec": {
         "n": 10000,
-        "buyCostBps": 205.5774,
-        "sellProceedsBps": -265.4562,
-        "roundTripBps": 483.8785,
+        "buyCostBps": 225.6661,
+        "sellProceedsBps": -266.5056,
+        "roundTripBps": 505.6475,
         "routeOk": true,
-        "quoteT": 1797867581,
-        "priceImpactPct": 0.01973952074324755,
+        "quoteT": 1797900312,
+        "priceImpactPct": 0.021567650739813163,
         "routeDexes": [
           "Meteora DLMM",
           "Raydium CLMM",
+          "Archer",
           "Whirlpool"
         ]
       },
       "grade": "C",
       "gradeReasons": [
-        "LIVE session with wide round-trip (483.9 bps > 150 bps)"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Wide round trip (>150 bps)"
+        "Wide round trip (>150 bps)",
+        "Reference not live",
+        "Quote mismatch (>200 bps from mid)"
       ]
     },
     "Xsii5eERa2sKFyTHQqdYxpxL5xoUSLVurzHeqBEMBho": {
@@ -1477,18 +1495,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 1.598080412945326,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
@@ -1505,34 +1523,34 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0032690125398187",
       "unitMultiplier": 1.0032690125398187,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 342.3696355147,
-      "reserveUsd": 415506.21993899916,
-      "vol24Usd": 525497.378022894,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 342.9712073293,
+      "reserveUsd": 409534.03516661655,
+      "vol24Usd": 511056.756098672,
       "topPoolConcentrated": false,
-      "rawBasisBps": 10.9737,
+      "rawBasisBps": -4.5705,
       "exec": {
         "n": 10000,
-        "buyCostBps": 37.7794,
-        "sellProceedsBps": -43.6618,
-        "roundTripBps": 81.7983,
+        "buyCostBps": 58.6053,
+        "sellProceedsBps": -29.3087,
+        "roundTripBps": 88.1724,
         "routeOk": true,
-        "quoteT": 1797867568,
-        "priceImpactPct": 0.002876282268694478,
+        "quoteT": 1797900298,
+        "priceImpactPct": 0.004452010874774259,
         "routeDexes": [
           "Raydium CLMM",
           "Whirlpool"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 81.8 bps <= 150 bps",
-        "basis adjusted for scaled-UI multiplier x1.0033"
+        "Market outside regular US session (indicative vs last close)"
       ],
-      "flags": []
+      "flags": [
+        "Reference not live"
+      ]
     },
     "123mYEnRLM2LLYsJW3K6oyYh8uP1fngj732iG638ondo": {
       "mint": "123mYEnRLM2LLYsJW3K6oyYh8uP1fngj732iG638ondo",
@@ -1544,18 +1562,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0039083015136119",
       "unitMultiplier": 1.0039083015136119,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 624.0842401091143,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
@@ -1572,21 +1590,22 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0005319627819464",
       "unitMultiplier": 1.0005319627819464,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 340.5552288819,
-      "reserveUsd": 109540.50093386885,
-      "vol24Usd": 36614.2134290255,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 342.8729592308,
+      "reserveUsd": 104959.60330011995,
+      "vol24Usd": 47475.90067157,
       "topPoolConcentrated": true,
-      "rawBasisBps": -14.8392,
+      "rawBasisBps": 19.9018,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "3J7XcwApkHKUKnNL6bbrA5pmFhCKZ3RB9VG63aAukBzD": {
@@ -1599,18 +1618,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": null,
       "vol24Usd": null,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -1626,7 +1645,7 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
       "pMid": null,
@@ -1653,12 +1672,12 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 1826.7374356796,
-      "reserveUsd": 576710.437705806,
-      "vol24Usd": 6345304.61473891,
+      "pMid": 1848.0200940305,
+      "reserveUsd": 564910.040089567,
+      "vol24Usd": 6000368.30642293,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
@@ -1680,12 +1699,12 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 1015.5956458487,
-      "reserveUsd": 507563.79881640215,
-      "vol24Usd": 34294.8354322504,
+      "pMid": 1015.9741790238,
+      "reserveUsd": 508199.13249257766,
+      "vol24Usd": 36483.6334138141,
       "topPoolConcentrated": true,
       "rawBasisBps": null,
       "exec": null,
@@ -1708,18 +1727,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0028269183053495",
       "unitMultiplier": 1.0028269183053495,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0.38498541691551913,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
@@ -1736,35 +1755,34 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.002298265651938",
       "unitMultiplier": 1.002298265651938,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 736.6184407493,
-      "reserveUsd": 629146.475927995,
-      "vol24Usd": 349979.753983232,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 724.832588568,
+      "reserveUsd": 669502.8754656095,
+      "vol24Usd": 1409793.34455946,
       "topPoolConcentrated": true,
-      "rawBasisBps": 48.3925,
+      "rawBasisBps": 9.4195,
       "exec": {
         "n": 10000,
-        "buyCostBps": 61.1932,
-        "sellProceedsBps": -15.9697,
-        "roundTripBps": 77.2864,
+        "buyCostBps": 53.0668,
+        "sellProceedsBps": -10.9815,
+        "roundTripBps": 64.1187,
         "routeOk": true,
-        "quoteT": 1797867561,
-        "priceImpactPct": 0.0024245859867161627,
+        "quoteT": 1797900292,
+        "priceImpactPct": 0.005206097069044391,
         "routeDexes": [
           "Raydium CLMM",
           "Whirlpool"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 77.3 bps <= 150 bps",
-        "basis adjusted for scaled-UI multiplier x1.0023"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "METAaH6MMZZgy2CTEJq3QdNi7AFVTV3NxHFBfFgLEDd": {
@@ -1777,34 +1795,34 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 732.232530609,
-      "reserveUsd": 1013581.9487233699,
-      "vol24Usd": 259475.188218155,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 723.7712751252,
+      "reserveUsd": 1034675.100199608,
+      "vol24Usd": 317277.19878749,
       "topPoolConcentrated": true,
-      "rawBasisBps": 11.5196,
+      "rawBasisBps": 17.7342,
       "exec": {
         "n": 10000,
-        "buyCostBps": 53.1606,
-        "sellProceedsBps": -15.1027,
-        "roundTripBps": 68.3665,
+        "buyCostBps": 67.7032,
+        "sellProceedsBps": -1.6402,
+        "roundTripBps": 69.3548,
         "routeOk": true,
-        "quoteT": 1797867550,
-        "priceImpactPct": 0.004921855866372241,
+        "quoteT": 1797900280,
+        "priceImpactPct": 0.005092993886431455,
         "routeDexes": [
           "Whirlpool",
           "Raydium CLMM"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 68.4 bps <= 150 bps"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "3jVWyof7Ks14Kpd4GmKk6c8ktErxPMEwD9XR2VfJKeu1": {
@@ -1817,18 +1835,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": null,
       "vol24Usd": null,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -1844,12 +1862,12 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Non-US equity (KRX); no free US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 130.9028279438,
-      "reserveUsd": 2691.5695209485557,
-      "vol24Usd": 59.9989117427,
+      "pMid": 133.2175746809,
+      "reserveUsd": 2712.4156031626967,
+      "vol24Usd": 60.0160609368,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
@@ -1872,12 +1890,12 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Non-US equity (KRX); no free US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 130.2299592753,
-      "reserveUsd": 862954.0992431612,
-      "vol24Usd": 4773786.11214489,
+      "pMid": 131.2469905105,
+      "reserveUsd": 896657.7267316442,
+      "vol24Usd": 4466091.94506785,
       "topPoolConcentrated": true,
       "rawBasisBps": null,
       "exec": null,
@@ -1900,7 +1918,7 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Non-US equity (KRX); no free US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
       "pMid": null,
@@ -1927,35 +1945,35 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 269.0779245349,
-      "reserveUsd": 383898.6691541761,
-      "vol24Usd": 174172.368365183,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 268.7978472756,
+      "reserveUsd": 377292.51532965095,
+      "vol24Usd": 217332.493237959,
       "topPoolConcentrated": true,
-      "rawBasisBps": 41.7198,
+      "rawBasisBps": -30.493,
       "exec": {
         "n": 10000,
-        "buyCostBps": 31.6883,
-        "sellProceedsBps": -28.1207,
-        "roundTripBps": 59.9777,
+        "buyCostBps": -9.4211,
+        "sellProceedsBps": -41.7121,
+        "roundTripBps": 32.4262,
         "routeOk": true,
-        "quoteT": 1797867573,
-        "priceImpactPct": 0.00389108494756769,
+        "quoteT": 1797900303,
+        "priceImpactPct": 0.0028235026226103993,
         "routeDexes": [
           "Denali",
-          "Whirlpool",
-          "Raydium CLMM"
+          "Manifest",
+          "Whirlpool"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 60.0 bps <= 150 bps"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "14Tqdo8V1FhzKsE3W2pFsZCzYPQxxupXRcqw9jv6ondo": {
@@ -1968,14 +1986,14 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
-      "reason": "basis outlier (4150.4 bps after unit-multiplier adjustment), check units or corporate action",
-      "pMid": 379.1735598519,
+      "reason": "basis outlier (4058.8 bps after unit-multiplier adjustment), check units or corporate action",
+      "pMid": 379.0533853966,
       "reserveUsd": 0,
-      "vol24Usd": 0,
+      "vol24Usd": 4.9669938861,
       "topPoolConcentrated": false,
-      "rawBasisBps": 4150.3792,
+      "rawBasisBps": 4058.8007,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
@@ -1995,14 +2013,14 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 268.5351001244,
-      "reserveUsd": 95476.86428431947,
-      "vol24Usd": 30281.7415252451,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 268.9227486679,
+      "reserveUsd": 93679.42675647487,
+      "vol24Usd": 41934.1164811082,
       "topPoolConcentrated": true,
-      "rawBasisBps": 21.4622,
+      "rawBasisBps": -25.8605,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
@@ -2010,7 +2028,8 @@
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "8kVtvtb8cj512xeweEchkNVUccvcXq2Yo7CvDPZpytBP": {
@@ -2023,18 +2042,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": null,
       "vol24Usd": null,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -2050,36 +2069,37 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 96.7867355269,
-      "reserveUsd": 712791.9736242816,
-      "vol24Usd": 374594.549885154,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 97.0687838047,
+      "reserveUsd": 758499.7052402238,
+      "vol24Usd": 526076.869039499,
       "topPoolConcentrated": true,
-      "rawBasisBps": 33.8726,
+      "rawBasisBps": 24.6601,
       "exec": {
         "n": 10000,
-        "buyCostBps": 82.9258,
-        "sellProceedsBps": -102.3537,
-        "roundTripBps": 187.1955,
+        "buyCostBps": 106.0886,
+        "sellProceedsBps": -52.7695,
+        "roundTripBps": 159.7009,
         "routeOk": true,
-        "quoteT": 1797867559,
-        "priceImpactPct": 0.008757399612536573,
+        "quoteT": 1797900289,
+        "priceImpactPct": 0.005332367719641338,
         "routeDexes": [
-          "Raydium CLMM",
           "BisonFi",
           "Whirlpool",
-          "Deriverse"
+          "Raydium CLMM",
+          "Manifest"
         ]
       },
       "grade": "C",
       "gradeReasons": [
-        "LIVE session with wide round-trip (187.2 bps > 150 bps)"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
-        "Wide round trip (>150 bps)"
+        "Wide round trip (>150 bps)",
+        "Reference not live"
       ]
     },
     "5u6KDiNJXxX4rGMfYT4BApZQC5CuDNrG6MHkwp1ondo": {
@@ -2092,18 +2112,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -2119,18 +2139,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 1.6377519311148,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
@@ -2147,14 +2167,14 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Quarantined: Token-2022 scaledUiAmountConfig multiplier=2.008976295242212 (split/ratio outlier)",
       "unitMultiplier": 2.008976295242212,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 106.8802592136,
-      "reserveUsd": 50444.26831523192,
-      "vol24Usd": 2400.28508484492,
+      "pMid": 107.5178403408,
+      "reserveUsd": 50592.3489867736,
+      "vol24Usd": 709.1238332017,
       "topPoolConcentrated": true,
-      "rawBasisBps": -94.7023,
+      "rawBasisBps": -123.8752,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
@@ -2176,18 +2196,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0040316313703126",
       "unitMultiplier": 1.0040316313703126,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 4.0879031516325695,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
@@ -2204,18 +2224,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0279479839285097",
       "unitMultiplier": 1.0279479839285097,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -2231,18 +2251,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0170111502394308",
       "unitMultiplier": 1.0170111502394308,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0.2833889075654743,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
@@ -2259,21 +2279,22 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": 37.9055408141,
       "reserveUsd": 36308.5913025087,
-      "vol24Usd": 17.4532441508,
+      "vol24Usd": 4.0248541179,
       "topPoolConcentrated": false,
-      "rawBasisBps": -1.1763,
+      "rawBasisBps": 1.462,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Thin pool: size exceeds 10% of total reserve"
+        "Thin pool: size exceeds 10% of total reserve",
+        "Reference not live"
       ]
     },
     "XsxAd6okt8y1RRK6gNg7iJaqiWNiq5Md5EDf3ZrF2dm": {
@@ -2286,21 +2307,22 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 39.3563282512,
-      "reserveUsd": 4887.221840173688,
-      "vol24Usd": 1376.7818265711,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 38.9896615558,
+      "reserveUsd": 4182.274058006675,
+      "vol24Usd": 1572.7955367695,
       "topPoolConcentrated": false,
-      "rawBasisBps": 381.5163,
+      "rawBasisBps": 287.5096,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Thin pool: size exceeds 10% of total reserve"
+        "Thin pool: size exceeds 10% of total reserve",
+        "Reference not live"
       ]
     },
     "keybg184d4vyXeQdFqs4o99YsMg7xBthxTJ6Ky3ondo": {
@@ -2313,18 +2335,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0113423361202458",
       "unitMultiplier": 1.0113423361202458,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -2340,21 +2362,22 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.004065035082054",
       "unitMultiplier": 1.004065035082054,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 356.381591929,
-      "reserveUsd": 31622.693849490668,
-      "vol24Usd": 57.1490048762,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 355.8511903835,
+      "reserveUsd": 31656.669146673365,
+      "vol24Usd": 89.163497376,
       "topPoolConcentrated": false,
-      "rawBasisBps": -50.4919,
+      "rawBasisBps": -101.3714,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Thin pool: size exceeds 10% of total reserve"
+        "Thin pool: size exceeds 10% of total reserve",
+        "Reference not live"
       ]
     },
     "hWfiw4mcxT8rnNFkk6fsCQSxoxgZ9yVhB6tyeVcondo": {
@@ -2367,18 +2390,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 126.71779866804017,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
@@ -2395,35 +2418,35 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 330.7660596417,
-      "reserveUsd": 1005801.8831587026,
-      "vol24Usd": 990470.912088373,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 331.4400917445,
+      "reserveUsd": 1032204.8354244841,
+      "vol24Usd": 1503482.64782414,
       "topPoolConcentrated": false,
-      "rawBasisBps": -21.2369,
+      "rawBasisBps": 4.5305,
       "exec": {
         "n": 10000,
-        "buyCostBps": 26.0307,
-        "sellProceedsBps": -28.8965,
-        "roundTripBps": 55.0864,
+        "buyCostBps": 24.229,
+        "sellProceedsBps": -20.6212,
+        "roundTripBps": 44.9429,
         "routeOk": true,
-        "quoteT": 1797867553,
-        "priceImpactPct": 0.0018906883165507923,
+        "quoteT": 1797900283,
+        "priceImpactPct": 0.0026211120688506297,
         "routeDexes": [
           "Whirlpool",
           "Raydium CLMM",
-          "Scorch",
           "BisonFi"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 55.1 bps <= 150 bps"
+        "Market outside regular US session (indicative vs last close)"
       ],
-      "flags": []
+      "flags": [
+        "Reference not live"
+      ]
     },
     "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX": {
       "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
@@ -2435,35 +2458,35 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0059033904787456",
       "unitMultiplier": 1.0059033904787456,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 468.9708976566,
-      "reserveUsd": 609043.4773899071,
-      "vol24Usd": 258752.585300404,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 462.5832811147,
+      "reserveUsd": 620999.1150019061,
+      "vol24Usd": 291457.871688437,
       "topPoolConcentrated": false,
-      "rawBasisBps": 21.8965,
+      "rawBasisBps": 24.1629,
       "exec": {
         "n": 10000,
-        "buyCostBps": 59.5215,
-        "sellProceedsBps": -42.8543,
-        "roundTripBps": 102.8164,
+        "buyCostBps": 97.8071,
+        "sellProceedsBps": -8.6918,
+        "roundTripBps": 106.5916,
         "routeOk": true,
-        "quoteT": 1797867564,
-        "priceImpactPct": 0.006900102712791563,
+        "quoteT": 1797900294,
+        "priceImpactPct": 0.00586806111295151,
         "routeDexes": [
           "Raydium CLMM",
-          "Deriverse",
-          "BisonFi"
+          "BisonFi",
+          "Whirlpool"
         ]
       },
-      "grade": "B",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session",
-        "round-trip 102.8 bps <= 150 bps",
-        "basis adjusted for scaled-UI multiplier x1.0059"
+        "Market outside regular US session (indicative vs last close)"
       ],
-      "flags": []
+      "flags": [
+        "Reference not live"
+      ]
     },
     "FRmH6iRkMr33DLG6zVLR7EM4LojBFAuq6NtFzG6ondo": {
       "mint": "FRmH6iRkMr33DLG6zVLR7EM4LojBFAuq6NtFzG6ondo",
@@ -2475,18 +2498,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.007075889996227",
       "unitMultiplier": 1.007075889996227,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
-      "pMid": null,
+      "t": 1797900241,
+      "state": "EXCLUDED",
+      "reason": "basis outlier (9484.9 bps after unit-multiplier adjustment), check units or corporate action",
+      "pMid": 900.2121815859,
       "reserveUsd": 2.1838601575149665,
-      "vol24Usd": 0,
+      "vol24Usd": 2.0017766223,
       "topPoolConcentrated": false,
-      "rawBasisBps": null,
+      "rawBasisBps": 9484.8534,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Excluded from rankings"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
@@ -2503,18 +2526,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": null,
       "vol24Usd": null,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -2530,7 +2553,7 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Pre-IPO/private asset; no public US reference",
       "unitMultiplier": null,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
       "pMid": null,
@@ -2557,14 +2580,14 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0016371705128424",
       "unitMultiplier": 1.0016371705128424,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
-      "reason": "basis outlier (-705.7 bps after unit-multiplier adjustment), check units or corporate action",
+      "reason": "basis outlier (-834.3 bps after unit-multiplier adjustment), check units or corporate action",
       "pMid": 160.569948947,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
-      "rawBasisBps": -705.7341,
+      "rawBasisBps": -834.334,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
@@ -2584,21 +2607,22 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0016650410248724",
       "unitMultiplier": 1.0016650410248724,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 173.3333731879,
-      "reserveUsd": 3383.862080242956,
-      "vol24Usd": 88.4716025361,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 173.5811699573,
+      "reserveUsd": 3387.8982957868884,
+      "vol24Usd": 10.8678563057,
       "topPoolConcentrated": false,
-      "rawBasisBps": 32.7717,
+      "rawBasisBps": -91.9022,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Thin pool: size exceeds 10% of total reserve"
+        "Thin pool: size exceeds 10% of total reserve",
+        "Reference not live"
       ]
     },
     "MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo": {
@@ -2611,21 +2635,22 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0001218285163163",
       "unitMultiplier": 1.0001218285163163,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 170.6109323169,
-      "reserveUsd": 83065.16500667819,
-      "vol24Usd": 17993.2381284931,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 172.2020727521,
+      "reserveUsd": 81232.20925378437,
+      "vol24Usd": 26347.2561705592,
       "topPoolConcentrated": false,
-      "rawBasisBps": -109.5693,
+      "rawBasisBps": -155.4548,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Thin pool: size exceeds 10% of total reserve"
+        "Thin pool: size exceeds 10% of total reserve",
+        "Reference not live"
       ]
     },
     "Xs2LakxmT2YycpcxRDCJ7crPbFf91JKdAAWnfzANFmt": {
@@ -2638,18 +2663,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": null,
       "vol24Usd": null,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -2665,35 +2690,37 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0048837684862768",
       "unitMultiplier": 1.0048837684862768,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 394.3727929456,
-      "reserveUsd": 208323.13987454012,
-      "vol24Usd": 45723.8637172096,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 394.477166594,
+      "reserveUsd": 211516.2641528722,
+      "vol24Usd": 58583.7421232821,
       "topPoolConcentrated": true,
-      "rawBasisBps": -17.649,
+      "rawBasisBps": -180.8451,
       "exec": {
         "n": 10000,
-        "buyCostBps": 232.9626,
-        "sellProceedsBps": -92.6765,
-        "roundTripBps": 328.6853,
+        "buyCostBps": 84.5504,
+        "sellProceedsBps": -243.5824,
+        "roundTripBps": 336.325,
         "routeOk": true,
-        "quoteT": 1797867577,
-        "priceImpactPct": 0.023298233503651983,
+        "quoteT": 1797900309,
+        "priceImpactPct": 0.014806001736183575,
         "routeDexes": [
           "Raydium CLMM",
-          "BisonFi",
-          "Whirlpool"
+          "Scorch",
+          "Whirlpool",
+          "PancakeSwap"
         ]
       },
       "grade": "C",
       "gradeReasons": [
-        "LIVE session with wide round-trip (328.7 bps > 150 bps)"
+        "Market outside regular US session (indicative vs last close)"
       ],
       "flags": [
         "Concentration: one pool holds >90% of reserve",
         "Wide round trip (>150 bps)",
+        "Reference not live",
         "Quote mismatch (>200 bps from mid)"
       ]
     },
@@ -2707,18 +2734,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0064144944280127",
       "unitMultiplier": 1.0064144944280127,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -2734,14 +2761,14 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 386.7002935343,
-      "reserveUsd": 5581.686417491128,
-      "vol24Usd": 1848.7583124582,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 397.8607639265,
+      "reserveUsd": 5612.254152552279,
+      "vol24Usd": 2504.466062564,
       "topPoolConcentrated": true,
-      "rawBasisBps": -164.0521,
+      "rawBasisBps": -48.2562,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
@@ -2749,7 +2776,8 @@
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "bdh3njeo19d2TBLAKTGvCWdSoArfVw8uZBAJHY4ondo": {
@@ -2762,18 +2790,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -2789,20 +2817,22 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 13.5119890768,
-      "reserveUsd": 157335.616826166,
-      "vol24Usd": 51994.0560063685,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 13.5300117985,
+      "reserveUsd": 159783.5022520004,
+      "vol24Usd": 56295.2342218896,
       "topPoolConcentrated": false,
-      "rawBasisBps": 8.8808,
+      "rawBasisBps": 22.231,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
-      "flags": []
+      "flags": [
+        "Reference not live"
+      ]
     },
     "XsprHSJzwz3qmHcEf7j7WcUk6hMUL4sPLuAdWaSY1oh": {
       "mint": "XsprHSJzwz3qmHcEf7j7WcUk6hMUL4sPLuAdWaSY1oh",
@@ -2814,18 +2844,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -2841,18 +2871,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.05674564983064",
       "unitMultiplier": 1.05674564983064,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -2868,21 +2898,22 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 497.0432454853,
-      "reserveUsd": 10793.661574003414,
-      "vol24Usd": 227.2978920011,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 501.2216186855,
+      "reserveUsd": 10807.364752573065,
+      "vol24Usd": 362.2682758511,
       "topPoolConcentrated": false,
-      "rawBasisBps": -118.2281,
+      "rawBasisBps": -73.6401,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
         "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
-        "Thin pool: size exceeds 10% of total reserve"
+        "Thin pool: size exceeds 10% of total reserve",
+        "Reference not live"
       ]
     },
     "14diAn5z8kjrKwSC8WLqvBqqe5YmihJhjxRxd8Z6ondo": {
@@ -2895,18 +2926,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 649.4864223329554,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
@@ -2923,33 +2954,35 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 503.2694053504,
-      "reserveUsd": 172094.26543959917,
-      "vol24Usd": 98075.8304789932,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 500.0152790624,
+      "reserveUsd": 169861.6298143619,
+      "vol24Usd": 125605.779055589,
       "topPoolConcentrated": false,
-      "rawBasisBps": 5.5549,
+      "rawBasisBps": -97.5308,
       "exec": {
         "n": 10000,
-        "buyCostBps": 2.6394,
-        "sellProceedsBps": -25.1344,
-        "roundTripBps": 27.8437,
+        "buyCostBps": -91.072,
+        "sellProceedsBps": -142.9042,
+        "roundTripBps": 52.5836,
         "routeOk": true,
-        "quoteT": 1797867584,
-        "priceImpactPct": 0.00008577095667373094,
+        "quoteT": 1797900314,
+        "priceImpactPct": 0.0026480909448232622,
         "routeDexes": [
           "Denali",
           "Raydium CLMM",
           "Archer"
         ]
       },
-      "grade": "A",
+      "grade": "C",
       "gradeReasons": [
-        "LIVE session, verified 1:1 units, round-trip <= 50 bps"
+        "Market outside regular US session (indicative vs last close)"
       ],
-      "flags": []
+      "flags": [
+        "Reference not live"
+      ]
     },
     "MYXqkDYbzr7vjXAz2BapR4AiYRXzoikGirrLoRzondo": {
       "mint": "MYXqkDYbzr7vjXAz2BapR4AiYRXzoikGirrLoRzondo",
@@ -2961,18 +2994,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -2988,14 +3021,14 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 12.6220805258,
-      "reserveUsd": 5952.1379519305765,
-      "vol24Usd": 1967.7790424056,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 12.8628192048,
+      "reserveUsd": 5952.533147438565,
+      "vol24Usd": 656.2585527572,
       "topPoolConcentrated": true,
-      "rawBasisBps": -61.3539,
+      "rawBasisBps": 104.3356,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
@@ -3003,7 +3036,8 @@
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "C9J9vZ8N79GzzxFoRkPWCkGtMKU8akg4FhUk4r9ondo": {
@@ -3016,18 +3050,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.024997734733862",
       "unitMultiplier": 1.024997734733862,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -3043,14 +3077,14 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.009318667481834",
       "unitMultiplier": 1.009318667481834,
-      "t": 1797867511,
-      "state": "LIVE",
-      "reason": null,
-      "pMid": 122.9736105987,
-      "reserveUsd": 10570.272143897908,
-      "vol24Usd": 4150.8980621975,
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
+      "pMid": 122.0160778829,
+      "reserveUsd": 10716.640212252416,
+      "vol24Usd": 4295.8736077902,
       "topPoolConcentrated": true,
-      "rawBasisBps": -17.3502,
+      "rawBasisBps": -7.4766,
       "exec": null,
       "grade": "—",
       "gradeReasons": [
@@ -3058,7 +3092,8 @@
       ],
       "flags": [
         "Thin pool: size exceeds 10% of total reserve",
-        "Concentration: one pool holds >90% of reserve"
+        "Concentration: one pool holds >90% of reserve",
+        "Reference not live"
       ]
     },
     "GmDADFpfwjfzZq9MfCafMDTS69MgVjtzD7Fd9a4ondo": {
@@ -3071,18 +3106,18 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1.0105254076566088",
       "unitMultiplier": 1.0105254076566088,
-      "t": 1797867511,
-      "state": "STALE",
-      "reason": "reference or token data stale/missing",
+      "t": 1797900241,
+      "state": "INDICATIVE",
+      "reason": "post-market: indicative vs last regular close",
       "pMid": null,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
       "rawBasisBps": null,
       "exec": null,
-      "grade": "X",
+      "grade": "—",
       "gradeReasons": [
-        "Data stale during regular session"
+        "Not quoted at reference size in the latest snapshot (outside top tokens by reserve); executability unknown"
       ],
       "flags": [
         "Reference not live"
@@ -3098,14 +3133,14 @@
       "unitStatus": "VERIFIED",
       "unitNote": "1:1 underlying backing; Token-2022 scaledUiAmountConfig multiplier=1",
       "unitMultiplier": 1,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
-      "reason": "basis outlier (70026.0 bps after unit-multiplier adjustment), check units or corporate action",
-      "pMid": 710.0708235082,
-      "reserveUsd": 4035.1151354825424,
-      "vol24Usd": 1034.1295644641,
+      "reason": "basis outlier (70133.5 bps after unit-multiplier adjustment), check units or corporate action",
+      "pMid": 736.0261297966,
+      "reserveUsd": 4188.743448070465,
+      "vol24Usd": 1039.113294723,
       "topPoolConcentrated": true,
-      "rawBasisBps": 70026.0141,
+      "rawBasisBps": 70133.4926,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
@@ -3127,14 +3162,14 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Quarantined: Token-2022 scaledUiAmountConfig multiplier=8 (split/ratio outlier)",
       "unitMultiplier": 8,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
       "pMid": 769.4325409073,
       "reserveUsd": 0,
       "vol24Usd": 0,
       "topPoolConcentrated": false,
-      "rawBasisBps": 839.5207,
+      "rawBasisBps": 471.3193,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
@@ -3154,14 +3189,14 @@
       "unitStatus": "UNVERIFIED",
       "unitNote": "Quarantined: Token-2022 scaledUiAmountConfig multiplier=8.000000558310388 (split/ratio outlier)",
       "unitMultiplier": 8.000000558310388,
-      "t": 1797867511,
+      "t": 1797900241,
       "state": "EXCLUDED",
       "reason": "units unverified",
-      "pMid": 708.9295740339,
-      "reserveUsd": 257420.99652121044,
-      "vol24Usd": 196430.679087491,
+      "pMid": 729.0884512249,
+      "reserveUsd": 276355.3781896919,
+      "vol24Usd": 236645.812530426,
       "topPoolConcentrated": false,
-      "rawBasisBps": -12.8265,
+      "rawBasisBps": -77.73,
       "exec": null,
       "grade": "X",
       "gradeReasons": [
@@ -3173,14 +3208,6 @@
     }
   },
   "excluded": [
-    {
-      "mint": "6xHEyem9hmkGtVq6XGCiQUGpPsHBaoYuYdFNZa5ondo",
-      "symbol": "crclon",
-      "ticker": "CRCL",
-      "issuerId": "ondo-tokenized-assets",
-      "reason": "basis outlier (-2040.2 bps after unit-multiplier adjustment), check units or corporate action",
-      "sourceUrl": "https://ondo.finance"
-    },
     {
       "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
       "symbol": "spcxx",
@@ -3218,7 +3245,7 @@
       "symbol": "muon",
       "ticker": "MU",
       "issuerId": "ondo-tokenized-assets",
-      "reason": "basis outlier (929.2 bps after unit-multiplier adjustment), check units or corporate action",
+      "reason": "basis outlier (840.8 bps after unit-multiplier adjustment), check units or corporate action",
       "sourceUrl": "https://ondo.finance"
     },
     {
@@ -3226,7 +3253,7 @@
       "symbol": "soxlx",
       "ticker": "SOXL",
       "issuerId": "xstocks-ecosystem",
-      "reason": "basis outlier (6068.3 bps after unit-multiplier adjustment), check units or corporate action",
+      "reason": "basis outlier (2639.8 bps after unit-multiplier adjustment), check units or corporate action",
       "sourceUrl": "https://xstocks.com"
     },
     {
@@ -3298,7 +3325,7 @@
       "symbol": "amznon",
       "ticker": "AMZN",
       "issuerId": "ondo-tokenized-assets",
-      "reason": "basis outlier (4150.4 bps after unit-multiplier adjustment), check units or corporate action",
+      "reason": "basis outlier (4058.8 bps after unit-multiplier adjustment), check units or corporate action",
       "sourceUrl": "https://ondo.finance"
     },
     {
@@ -3308,6 +3335,14 @@
       "issuerId": "xstocks-ecosystem",
       "reason": "units unverified",
       "sourceUrl": "https://xstocks.com"
+    },
+    {
+      "mint": "FRmH6iRkMr33DLG6zVLR7EM4LojBFAuq6NtFzG6ondo",
+      "symbol": "msfton",
+      "ticker": "MSFT",
+      "issuerId": "ondo-tokenized-assets",
+      "reason": "basis outlier (9484.9 bps after unit-multiplier adjustment), check units or corporate action",
+      "sourceUrl": "https://ondo.finance"
     },
     {
       "mint": "5VzwKkvynPJzcgwhBe7ESEyNgqMbo15yBu7Sehssd9ED",
@@ -3322,7 +3357,7 @@
       "symbol": "mrvlon",
       "ticker": "MRVL",
       "issuerId": "ondo-tokenized-assets",
-      "reason": "basis outlier (-705.7 bps after unit-multiplier adjustment), check units or corporate action",
+      "reason": "basis outlier (-834.3 bps after unit-multiplier adjustment), check units or corporate action",
       "sourceUrl": "https://ondo.finance"
     },
     {
@@ -3330,7 +3365,7 @@
       "symbol": "sndkx",
       "ticker": "SNDK",
       "issuerId": "xstocks-ecosystem",
-      "reason": "basis outlier (70026.0 bps after unit-multiplier adjustment), check units or corporate action",
+      "reason": "basis outlier (70133.5 bps after unit-multiplier adjustment), check units or corporate action",
       "sourceUrl": "https://xstocks.com"
     },
     {
